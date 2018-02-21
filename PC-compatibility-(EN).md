@@ -41,3 +41,4 @@ If you had any problem or any comment, put it in the note section too.
 | Intel® Iris™ Pro Graphics 580 | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters |
 | NVIDIA GeForce GT1030 | :x: | 4.1              | Not work (menu very slow and unplayable) |
 | Intel® UHD Graphics 630 | :x: | 4.1              | Not work (menu very slow and unplayable) |
+| NVIDIA GeForce 750TI | :x: | 4.1              | Not work (menu very slow and unplayable) |
