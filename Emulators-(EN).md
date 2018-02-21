@@ -1,3 +1,4 @@
+## Introduction 
 The recalboxOs would be nothing without the open source emulators it uses.  
 We would like to thank everyone in the open source emulation community for giving us the possibility to play all these classic games again :)
 
