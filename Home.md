@@ -1,5 +1,5 @@
 ***
-![Recalbox Logo](https://storage.cloud.google.com/mons54/logo.png)
+![Recalbox Logo](https://raw.githubusercontent.com/mons54/recalbox-assets/master/logo.png)
 ***
 
 Welcome to the recalboxOS wiki! : [[English Wiki|Home-(EN)]]
