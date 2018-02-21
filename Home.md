@@ -1,3 +1,5 @@
+![Recalbox Logo](http://resizeimage.net/mypic/v2xEMdxVGQdZJKpB/zxyGm/recalbox.png)
+
 Welcome to the recalboxOS wiki! : [[English Wiki|Home-(EN)]]
 
 Bienvenue sur le wiki de recalboxOS! : [[Wiki Français|Home-(FR)]]
