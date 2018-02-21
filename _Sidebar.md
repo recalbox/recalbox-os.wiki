@@ -18,7 +18,7 @@
 - [[Credits|Credits-(EN)]]
 
 **Français**
-- [[Accueil|Accueil-(FR)]]
+- [[Accueil|Home-(FR)]]
 - [[Installation|Installation-(FR)]]
 - [[Notice|Notice-(FR)]]
 - [[recalbox.conf|recalbox.conf-(FR)]]
