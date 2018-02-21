@@ -15,4 +15,4 @@ Benvenuti nella wiki di recalboxOS! : [[Wiki italiana|Home-(IT)]]
 
 Feel free to help us translate recalbox by adding your native language : https://poeditor.com/join/project/hEp5Khj4Ck
 ***
-![Recalbox Logo](https://raw.githubusercontent.com/mons54/recalbox-assets/master/logo.png)
+![Recalbox Logo](https://www.recalbox.com/assets/images/diy/diy2.png)
