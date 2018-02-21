@@ -1,3 +1,4 @@
+## Introduction 
 RecalboxOS n'existerait pas sans les émulateurs Open Source qu'il utilise.  
 Nous tenons à remercier toutes les personnes qui contribuent à fournir des émulateurs Open Source. Grâce à qui on a eu la chance de jouer, à nouveau, à tous ces classiques du jeu vidéo :)
 
