@@ -6,7 +6,7 @@ We would like to thank everyone in the open source emulation community for givin
 Here is the list of recalboxOS systems with available emulators: 
 - **retroarch** created by twinaphex and  (https://github.com/libretro/RetroArch)
  - **Atari 2600** : libretro-stella (https://github.com/libretro/stella-libretro)
- - **NES** :  libretro-fceu-next (https://github.com/libretro/fceu-next)
+ - **NES** : libretro-fceumm (https://github.com/libretro/libretro-fceumm)
  - **Game Boy/Game Boy color** : libretro-gambatte (https://github.com/libretro/gambatte-libretro)
  - **Game Boy Advance** : libretro-gpsp (https://github.com/libretro/gpsp)
  - **Super Nintendo** : libretro-pocketsnes (https://github.com/libretro/pocketsnes-libretro) / CATSFC-libretro (https://github.com/libretro/CATSFC-libretro) / snes9x-next (https://github.com/libretro/snes9x-next)
