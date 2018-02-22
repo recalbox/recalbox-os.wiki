@@ -6,7 +6,12 @@ La PlayStation (プレイステーション, Purei Sutēshon) est une console ci
 
 ## BIOS
 
-Le fichier BIOS **SCPH1001.BIN** n'est pas inclus dans la version de base de recalbox. Bien que les jeux fonctionne sans, il est conseillé d'ajouter ce ficher à vos BIOS afin d'améliorer les performances.
+Le fichier SCPH1001.BIN n'est pas inclus dans la version de base de recalbox. Bien que les jeux fonctionne sans, il est conseillé d'ajouter ce ficher à vos BIOS afin d'améliorer les performances.
+
+Placer le fichier **SCPH1001.BIN** dans
+```
+/recalbox/share/bios
+```
 
 ## Emulateur
 
