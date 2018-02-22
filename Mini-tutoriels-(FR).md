@@ -44,6 +44,7 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[Retroarch : Configurer des overlays (4.1)|Retroarch-setup-overlays-(FR)]]
 - [[Comment utiliser DOSBox pour émuler des jeux DOS|Comment utiliser DOSBox pour émuler des jeux DOS]]
 - [[Amiga sur Recalbox (FR)]]
+- [Playstation](/recalbox/recalbox-os/wiki/Playstation-(FR))
 
 #### Audio / Vidéo
 - [[Connectez votre recalbox à un écran CRT en utilisant le composite | Connectez-votre-recalbox à un CRT-avec-composite- (FR)]]
