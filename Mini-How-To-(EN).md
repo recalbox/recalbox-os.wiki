@@ -40,6 +40,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[PSX : Definitive PSX Guide|Definitive-PSX-Guide-(EN)]]
 - [[Amiga on Recalbox (EN)]]
 - [[ATARI ST buttons configuration|ATARI-ST-(EN)]]
+- [Playstation](/recalbox/recalbox-os/wiki/Playstation-(EN))
 
 #### Audio / Video
 - [[Connect your recalbox to a CRT with composite|Connect-your-recalbox-to-a-CRT-with-composite-(EN)]]
