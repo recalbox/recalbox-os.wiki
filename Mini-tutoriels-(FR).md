@@ -103,6 +103,7 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[Attendre le réseau avant le démarrage de Kodi|Attendre le réseau avant le démarrage de Kodi (FR)]]
 - [[Blacklist wifi intégré du RPI 3|blacklist-wifi-rpi3-(FR)]]
 - [[Windows 10 - impossible d'accéder à Recalbox depuis le partage réseau|Windows-10---impossible-d'accéder-à-Recalbox-depuis-le-partage-réseau]]
+- [[[4.1.0]Partager un disque dur externe sur le réseau (FR)|Partager-un-disque-dur-externe-sur-le-réseau-(4.1)-(FR)]]
 
 #### Informations de dépannage
 - [[Dmesg | Dépannage-dmesg-output- (FR)]]
