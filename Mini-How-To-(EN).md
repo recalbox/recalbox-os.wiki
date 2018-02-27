@@ -108,7 +108,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Blacklist RPI 3 wifi module|Blacklist-rpi3-wifi-module-(EN)]]
 - [[Emulator interactions via GPIO mapping|Emulator-interactions-via-GPIO-mapping-(EN)]]
 - [[Windows 10 - cannot access Recalbox from network share|Windows-10---cannot-access-Recalbox-from-network-share]]
-- [[[4.1.0] Sharing a external usb hard drive on samba network|%5B4.1.0%5D-Sharing-a-external-usb-hard-drive-on-samba-network]]
+- [[[4.1.0] Sharing a external usb hard drive on samba network|[4.1.0]-Sharing-a-external-usb-hard-drive-on-samba-network]]
 
 #### Troubleshooting Information
 - [[dmesg output|Troubleshooting-dmesg-output-(EN)]]
