@@ -89,7 +89,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Backup your scrape|Backup your scrape (EN)]]
 - [[Clone your SD card|Clone your SD card (EN)]]
 - [[Scrape your games with your PC|Scrape your games with your PC (EN)]]
-- [[Access in Read-Only to the recalbox's partitions using Windows|Acces-in-RO-recalbox-partitions-Windows-(EN)]]
+- [[Access in Read-Only to the recalbox's partitions using Windows|Access in RO recalbox partitions Windows (EN)]]
 - [[RPI2 more power to usb ports| RPI2-more power to usb ports (EN)]]
 - [[Recalbox-Manager web interface | recalbox-manager-web-interface (EN)]]
 - [[[4.0.0] Make a partition writable|Make-a-partition-writable-(EN)]]
