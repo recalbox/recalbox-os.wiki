@@ -3,11 +3,11 @@ BIOS
 Pour utiliser l'émulateur amiga, vous aurez besoin des BIOS suivants, renommez les comme indiqué et copier les fichies dans `/recalbox/share/bios`.
 Il est crucial d'utiliser les BIOS avec le bon MD5, ou l'émulateur pourrait ne pas démarrer correctement.
 
-| MD5   | nom du fichier à utiliser   | utilisé par le système   |
-| ---   | ---   | ---   |
-| 82a21c1890cae844b3df741f2762d48d    | kick13.rom      | ADF sur Amiga 600   |
-| dc10d7bdd1b6f450773dfb558477c230    | kick20.rom      | WHDL sur Amiga 600   |
-| 646773759326fbac3b2311fd8c8793ee    | kick31.rom      | ADF & WHDL sur Amiga 1200   |
+| MD5   | nom original   | nom du fichier à utiliser sur Recalbox  | utilisé par le système   |
+| ---   | ---   | ---   | ---   |
+| 82a21c1890cae844b3df741f2762d48d    | Kickstart v1.3 (Rev 34.005)      | kick13.rom      | ADF sur Amiga 600   |
+| dc10d7bdd1b6f450773dfb558477c230    | Kickstart v2.0      | kick20.rom      | WHDL sur Amiga 600   |
+| 646773759326fbac3b2311fd8c8793ee    | Kickstart v3.1 (Rev 40.68)      | kick31.rom      | ADF & WHDL sur Amiga 1200   |
 
 Utilisation
 -------
