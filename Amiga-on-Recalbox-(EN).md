@@ -3,7 +3,7 @@ BIOS
 To use the amiga emulator you'll need the following BIOS, rename them to the given name and copy the file to `/recalbox/share/bios`.
 It is critical to use the BIOS with the right MD5, otherwise the emulator might not start
 
-| MD5   | original name   | name to use   | for system   |
+| MD5   | original name   | name to use on Recalbox  | for system   |
 | ---   | ---   | ---   | ---   |
 | 82a21c1890cae844b3df741f2762d48d    | Kickstart v1.3 (Rev 34.005)      | kick13.rom      | ADF on Amiga 600   |
 | dc10d7bdd1b6f450773dfb558477c230    | Kickstart v2.0      | kick20.rom      | WHDL on Amiga 600   |
