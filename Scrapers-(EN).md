@@ -7,7 +7,7 @@ Work in progress... trying to gather all scraper tools in one place.
 | [sselph's scraper](https://github.com/recalbox/recalbox-os/wiki/Scrapers-(EN)#sselphs-scraper) | ✔️  | ✔️ | ✔️ | 🎮 | 👾 | [ScreenScraper](https://screenscraper.fr/), [TheGamesDB](http://thegamesdb.net/), [MameDB-mirror](http://mamedb.blu-ferret.co.uk/), [ArcadeItalia](http://adb.arcadeitalia.net/), [OpenVGDB](https://github.com/OpenVGDB/OpenVGDB/) |
 | [Skraper](https://github.com/recalbox/recalbox-os/wiki/Scrapers-(EN)#skraper) | ✔️  | planned | planned | 🎮 | 👾 | [ScreenScraper](https://screenscraper.fr/)|
 | [GameList Editor](https://github.com/recalbox/recalbox-os/wiki/Scrapers-(EN)#gamelist-editor) | ✔️ |  |  | 🎮  | 👾 | [ScreenScraper](https://screenscraper.fr/) |
-| [ARRM](https://github.com/recalbox/recalbox-os/wiki/Scrapers-(EN)#another-recalbox-roms-manager-arrm) | ✔️ |  |  | 🎮 | 👾 | [TheGamesDB](http://thegamesdb.net/), [MameDB-mirror](http://mamedb.blu-ferret.co.uk/) |
+| [ARRM](https://github.com/recalbox/recalbox-os/wiki/Scrapers-(EN)#another-recalbox-roms-manager-arrm) | ✔️ |  |  | 🎮 | 👾 |[ScreenScraper](https://screenscraper.fr/), [TheGamesDB](http://thegamesdb.net/), [MameDB-mirror](http://mamedb.blu-ferret.co.uk/) |
 | [mamescraper](https://github.com/recalbox/recalbox-os/wiki/Scrapers-(EN)#mamescraper) | ✔️ | ✔️ | ✔️ |  | 👾 | bigode, [ArcadeItalia](http://adb.arcadeitalia.net/) |
 
 # ES scraper
