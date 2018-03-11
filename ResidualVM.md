@@ -10,9 +10,9 @@ Indeed, the way to add new games is the same as for ScummVM. The only difference
 Once your game inside the `/recalbox/roms/scummvm` folder, you have to name your shortcut file as **gameShortName.residualvm** instead of gameShortName.scummvm (for example grim.residualvm to add Grim Fandango).
 Recalbox will automatically select and use the right emulator.
 
-If you need more information about this new emulator, please read the ResidualVM documentation: <http://www.residualvm.org/documentation/>.
+If you need more information about this new emulator, please read the [ResidualVM documentation](http://www.residualvm.org/documentation/).
 
 ### Which games are compatible ?
-You will find the complete **compatibility list** on the ResidualVM site: <http://www.residualvm.org/compatibility/>.
+You will find the complete [compatibility list](http://www.residualvm.org/compatibility/) on the ResidualVM site.
 
 But note that, for the moment, **Escape from Monkey Island** stuck after the introduction on RPI plateforms.
