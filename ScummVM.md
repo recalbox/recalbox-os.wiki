@@ -30,3 +30,16 @@ You can quit the game and get Scummvm options by using the *Ctrl* + *F5* shortcu
 ### Are all SCUMM Games compatible?
 Please see the [Compatibility List](<http://scummvm.org/compatibility/>) on the ScummVM website that contains an up to date list of which games work, and how well they work.
 
+### How to configure Roland MT-32 emulation for ScummVM games ?
+First, you have to copy MT32 ROMs (**MT32_CONTROL.ROM** and **MT32_PCM.ROM**) in one directory, say for instance /recalbox/share/bios.
+Then, edit your ScummVM configuration file (scummvm.ini or .scummvmrc) and add following lines in `[scummvm]` section:
+```
+extrapath=/recalbox/share/bios
+mt32_device=mt32
+```
+
+You have to use ROM files supported by ScummVM, for instance with following MD5 signature:
+```
+5626206284b22c2734f3e9efefcd2675  MT32_CONTROL.ROM
+89e42e386e82e0cacb4a2704a03706ca  MT32_PCM.ROM
+```
