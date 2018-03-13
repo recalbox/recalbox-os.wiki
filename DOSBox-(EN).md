@@ -18,7 +18,7 @@ Read this [page](https://github.com/recalbox/recalbox-os/wiki/How-to-use-DOSBox-
 
 ### How to use the virtual keyboard ?
 By default, the virtual keyboard opens with Ctrl-F2.  
-But a new button is now available in the mapper (see Ctrl-F1) to associate it to another event (keyboard, mouse or joystick).
+But a new button is now available in the mapper (Ctrl-F1 > _Virt Keyb_) to associate it to another event (keyboard, mouse or joystick).
 
 Once opened, use the mouse or joystick to select and click on keys:  
 * Using the left mouse button or the first joystick button simulates a simple press-and-release of the key.  
