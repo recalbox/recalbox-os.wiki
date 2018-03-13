@@ -18,7 +18,7 @@ Lisez cette [page](https://github.com/recalbox/recalbox-os/wiki/Comment-utiliser
 
 ### Comment utiliser le clavier virtuel ?
 Par défaut, le clavier virtuel s'ouvre avec Ctrl-F2.  
-Mais un nouveau bouton est disponible dans le mapper (voir Ctrl-F1) pour l'associer à une autre événement (clavier, souris ou joystick).
+Mais un nouveau bouton est disponible dans le mapper (Ctrl-F1 > _Virt Keyb_) pour l'associer à une autre événement (clavier, souris ou joystick).
 
 Une fois ouvert, utilisez la souris ou le joystick pour sélectionner et actionner les touches:
 * Utiliser le bouton gauche de la souris ou le premier bouton du joystick simule une simple pression-relâcher de la touche.
