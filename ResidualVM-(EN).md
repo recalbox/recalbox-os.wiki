@@ -7,7 +7,7 @@ Three games are currently compatible with this emulator:
 ### How do I play ResidualVM games in Recalbox ?
 ResidualVM has been added as a second emulator of ScummVM system. The switch between ScummVM and ResidualVM is automatic.  
 Indeed, the way to add new games is the same as for ScummVM. The only difference is the file extension to use.  
-Once your game inside the `/recalbox/roms/scummvm` folder, you have to name your shortcut file as **gameShortName.residualvm** instead of gameShortName.scummvm (for example grim.residualvm to add Grim Fandango).
+Once your game inside the `/recalbox/share/roms/scummvm` folder, you have to name your shortcut file as **gameShortName.residualvm** instead of gameShortName.scummvm (for example grim.residualvm to add Grim Fandango).
 Recalbox will automatically select and use the right emulator.
 
 If you need more information about this new emulator, please read the [ResidualVM documentation](http://www.residualvm.org/documentation/).
