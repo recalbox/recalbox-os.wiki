@@ -5,7 +5,7 @@ Trois jeux sont pour le moment supportés par cet émulateur: **Grim Fandango**,
 ### Comment jouer à des jeux ResidualVM sur Recalbox ?
 ResidualVM a été ajouté comme un second émulateur au système ScummVM. Le changement entre ScummVM et ResidualVM est automatique.  
 En effet, la façon d’ajouter des jeux dans votre Recalbox est la même que pour ScummVM. La seule différence concerne l'extension du fichier à utiliser.  
-Une fois votre jeu copié dans le répertoire `/recalbox/roms/scummvm`, vous devez nommer le fichier de raccourci **gameShortName.residualvm** à la place de gameShortName.scummvm (par exemple, grim.residualvm pour Grim Fandango). Recalbox sélectionnera alors automatiquement le bon émulateur.
+Une fois votre jeu copié dans le répertoire `/recalbox/share/roms/scummvm`, vous devez nommer le fichier de raccourci **gameShortName.residualvm** à la place de gameShortName.scummvm (par exemple, grim.residualvm pour Grim Fandango). Recalbox sélectionnera alors automatiquement le bon émulateur.
 
 Si vous désirez plus d'informations, merci de consulter la [documentation ResidualVM](http://www.residualvm.org/documentation/).
 
