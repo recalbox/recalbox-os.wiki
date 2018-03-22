@@ -20,7 +20,7 @@ Clavier et souris sont plus ou moins obligatoire, car de nombreux jeux amiga ont
 Commandes spéciales
 -----------------
 - Afficher le GUI : Start ou F12
-- Quitter l'émulateur : Hotkey oruF12 puis Q
+- Quitter l'émulateur : Hotkey ou F12 puis Q
 
 Jeux au format ADF
 ------------------
