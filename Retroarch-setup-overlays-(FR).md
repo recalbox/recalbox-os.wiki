@@ -70,6 +70,9 @@ Nous venons de voir les prérequis de base. Vous pouvez bien entendu ajouter des
 Bien souvent vous aurez à forcer les viewports.   
 Point abordé en section C du wiki.   
 
+- Exception pour o2em, l'émulateur Videopac/Odyssée² :
+
+Le fichier `<systemName>.cfg` doit s'appeler `odyssey2.cfg`. 
 
 # C - Viewports personnalisés:  
 
