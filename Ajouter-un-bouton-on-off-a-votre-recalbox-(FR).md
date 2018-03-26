@@ -40,7 +40,7 @@ Depuis [la mise à jour 18.02.09](https://www.recalbox.com/blog/fr/post/blog-201
 * **Pression courte** _(allumé)_ : quitter l’émulateur en cours et revenir au menu principal
 * **Pression longue** _(allumé)_ : éteindre proprement votre Recalbox _(équivaut à faire START > Quitter > Éteindre normalement)_
 
-## Avec Bouton RESET
+## Avec le Bouton RESET
 * **Pression courte** _(éteint)_ : -
 * **Pression courte** _(allumé)_ : Reset le jeu, comme à l'époque sur la console
 * **Pression longue** _(allumé)_ : Redémarrer votre Recalbox _(équivaut à faire START > Quitter > Redémarrer)_
