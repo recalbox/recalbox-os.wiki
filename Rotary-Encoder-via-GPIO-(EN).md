@@ -25,7 +25,7 @@ The script below works as the following: it listens on the specified pins, and w
 *(1) To install the script into your recalbox: First you need to connect to your recalbox via [ssh](https://github.com/digitalLumberjack/recalbox-os/wiki/Root-access-on-terminal-%28EN%29).*
 
 *(2) Remount partition on read-write:* 
-                    `mount -o remount, rw /recalbox`
+                    `mount -o remount, rw /`
 
 *(3) Create/Edit your volume-monitor.py script in /recalbox/scripts via nano:*
                     `nano /recalbox/scripts/volume-monitor.py`
