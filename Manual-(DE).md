@@ -343,7 +343,7 @@ Du hast Zugriff auf alle freigegebenen _**recalbox**_ Ordner :
 
 ### <a name='network-add'></a>A - Deine Spiele hinzufügen
 Kopiere einfach die Dateien in den entsprechenden Ordner. Du kannst entweder *.zip* Dateien oder unkomprimierte Roms benutzen.
-Um die Spiele-Bibliothek zu aktualisieren, gehe auf **Menü**, dann **Spiel-Einstellungen** dann **Spieleliste aktualisieren**
+Um die Spiele-Bibliothek zu aktualisieren, gehe auf **Menü**, dann **UI Einstellungen** dann **Spieleliste aktualisieren**
 
 Zögere nicht und rede über Deine Lieblingsspiele im _**recalbox**_ Forum !
 https://forum.recalbox.com/category/22/deutsch
