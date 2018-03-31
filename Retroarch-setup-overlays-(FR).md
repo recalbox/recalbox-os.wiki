@@ -213,4 +213,5 @@ Pour faire afficher un aspect ratio prédéfini, un rapport 4:3 ou 16:9 par exem
 21: Core Provided
 22: Custom
 ```
-Donc pour forcer un rendu 4:3 au lieu du custom ("22"), il suffit d'écrire `aspect_ratio_index = "0"`.
+Donc pour forcer un rendu 4:3 au lieu du custom ("22"), il suffit d'écrire
+`aspect_ratio_index = "0"`.
