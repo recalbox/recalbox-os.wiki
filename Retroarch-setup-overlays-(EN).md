@@ -33,6 +33,7 @@ What you need :
 - create the `overlays` folder  
 - add there your `.png` + `systemName_overlay.cfg` inside `/recalbox/share/system/configs/retroarch/overlays` folder
 - add your `systemName.cfg` inside `/recalbox/share/system/configs/retroarch` folder
+- `systemName.cfg` is named like the folder's name in `/recalbox/share/roms/...`. For instance, sega 32 X file is called sega32x.cfg. There is an exception for odysee². The file must be called `odyssey2.cfg` (so not o2em.cfg)
 
 **So here is the basic info through an example**
 
@@ -95,6 +96,35 @@ custom_viewport_width = "992"
 custom_viewport_height = "720"
 aspect_ratio_index = "22"
 ```
+
+If you want to display a predefined ratio, here are the aspect ratio codes:
+```
+0: 4:3
+1: 16:9
+2: 16:10
+3: 16:15
+4: 1:1
+5: 2:1
+6: 3:2
+7: 3:4
+8: 4:1
+9: 4:4
+10: 5:4
+11: 6:5
+12: 7:9
+13: 8:3
+14: 8:7
+15: 19:12
+16: 19:14
+17: 30:17
+18: 32:9
+19: config (video_aspect_ratio setting)
+20: 10:9 (1:1 PAR)
+21: Core Provided
+22: Custom
+```
+
+So to force, for instance, a 4:3 aspect ratio you have write in the cfg file: `aspect_ratio_index = "0"`
 
 - Save your file and exit.   
 - Start a game to test.   
