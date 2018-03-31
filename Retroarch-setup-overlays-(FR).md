@@ -186,3 +186,31 @@ custom_viewport_height = "728"
   - Have fun.   
 
 Personnellement, post réglages, je règle l'opacité des overlays au maximum: `input_overlay_opacity = "1.0000000"` et j'ajuste la position des messages retroarch avec `video_message_pos_x` et `video_message_pos_y` pour qu'ils s'affichent dans le viewport.   
+
+Pour faire afficher un aspect ratio prédéfini, un rapport 4:3 ou 16:9 par exemple, voici les correspondances des code `aspect_ratio_index`:
+```
+0: 4:3
+1: 16:9
+2: 16:10
+3: 16:15
+4: 1:1
+5: 2:1
+6: 3:2
+7: 3:4
+8: 4:1
+9: 4:4
+10: 5:4
+11: 6:5
+12: 7:9
+13: 8:3
+14: 8:7
+15: 19:12
+16: 19:14
+17: 30:17
+18: 32:9
+19: config (video_aspect_ratio setting)
+20: 10:9 (1:1 PAR)
+21: Core Provided
+22: Custom
+```
+Donc pour forcer un rendu 4:3 au lieu du custom ("22"), il suffit d'écrire `aspect_ratio_index = "0"`.
