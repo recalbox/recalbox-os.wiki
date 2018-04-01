@@ -19,6 +19,7 @@ Path to the folder is `recalbox/share/system/configs/mupen64/`
 
 Open the _mupen64plus.cfg_ file with an editor and change the following line:
 
+**Option 1 (not for x86 Systems):**
 from   
 
 ```
@@ -33,13 +34,49 @@ to
 LoadHiResTextures = True
 ```
 
+**Option 2 (x86 Systems):**
+
+from
+
+```
+# Hi-res texture pack format (0 for none, 1 for Rice)
+ghq_hirs = 0
+```
+
+to
+
+```
+# Hi-res texture pack format (0 for none, 1 for Rice)
+ghq_hirs = 1
+```
+
+**and**
+
+from
+
+```
+# Compress hi-res texture cache
+ghq_hirs_gz = True
+```
+
+to
+
+```
+# Compress hi-res texture cache
+ghq_hirs_gz = False
+```
+
+
 #### Copy your hi-res textures to _recalbox_:
 
 Location is `recalbox/share/system/.local/share/mupen64plus/hires_texture/GAMENAME/`
 
-When the hires_texture folder doesn’t exist, create one.   
+When the hires_texture folder doesn’t exist, create one. 
+If the .../.local Folder not exist:
+    
+The `.local` folder will be created if you start a N64 Game after changing the lines in the `mupen64plus.cfg`.    
 
-#### Enable Mupen64Plus emulator with RICE core:
+#### Enable Mupen64Plus emulator with RICE core (on x86 Systems use the default settings):
 
 You have copied the hi-res texture pack and the right rom (the rom in your n64 rom folder)?   
 Ok, then reboot the system.   
@@ -50,8 +87,7 @@ Ok, then reboot the system.
 - Change Core from DEFAULT to RICE.
 - Save
 
-When the hi-res texture pack and the rom are good ones, the game started in hi-res.
-
+When the hi-res texture pack and the rom are good ones, the game started in hi-res.     
 
 ## Troubleshooting:
 
