@@ -71,8 +71,8 @@ ghq_hirs_gz = False
 
 Location is `recalbox/share/system/.local/share/mupen64plus/hires_texture/GAMENAME/`
 
-When the hires_texture folder doesn’t exist, create one. 
-If the .../.local Folder not exist:
+When the hires_texture folder doesn’t exist, create one.      
+If the .../.local Folder not exist:     
     
 The `.local` folder will be created if you start a N64 Game after changing the lines in the `mupen64plus.cfg`.    
 
