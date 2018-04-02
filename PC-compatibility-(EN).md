@@ -39,6 +39,6 @@ If you had any problem or any comment, put it in the note section too.
 | Intel® HD Graphics 4600        | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters |
 | NVIDIA Zotac GeForce GTX 980        | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters |
 | Intel® Iris™ Pro Graphics 580 | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters |
-| NVIDIA GeForce GT1030 | :x: | 4.1              | Not work (menu very slow and unplayable) |
-| Intel® UHD Graphics 630 | :x: | 4.1              | Not work (menu very slow and unplayable) |
-| NVIDIA GeForce 750TI | :x: | 4.1              | Not work (menu very slow and unplayable) |
+| NVIDIA GeForce GT1030 | :x: | 4.1              | Not working (menu is very slow and unplayable) |
+| Intel® UHD Graphics 630 | :x: | 4.1              | Not working (menu is very slow and unplayable) |
+| NVIDIA GeForce 750TI | :x: | 4.1              | Not working (menu is very slow and unplayable) |
