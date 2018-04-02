@@ -17,10 +17,15 @@ optional:
 d552d8b577faa079e580659cd3517f86  dc_boot.bin (region free)
 74e3f69c2bb92bc1fc5d9a53dcf6ffe2  dc_flash.bin (region free)
 
-- Sega MEGA CD :
+- Sega MEGA CD  (picodrive):
 854b9150240a198070150e4566ae1290  us_scd2_9306.bin
 d8b8b720dea6c6ba25c309ed633930f4  eu_mcd2_9306.bin
 bdeb4c47da613946d422d97d98b21cda  jp_mcd1_9112.bin
+
+- Sega MEGA CD  (genesisplusgx):
+bios_CD_U.bin
+bios_CD_E.bin
+bios_CD_J.bin
 
 
 - FAMICOM DISK SYSTEM :
