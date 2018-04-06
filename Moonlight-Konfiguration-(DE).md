@@ -7,7 +7,7 @@ Moonlight ist eine Open-Source Version von Nvidias GameStream-Technologie. Falls
 * Anzeige bis zu 1080p/60fps
 * Hardwarebeschleunigte H264-Decodierung auf jeder beliebigen Version des Raspberry Pis
 * Unterstützung für Tastatur und Maus
-* Unterstützung bis zu GFE 2.11  
+* Unterstützung bis zu GFE  3.13
   
 ##Anforderungen
 ***recalbox*** und PC-Anforderungen um Moonlight zu benutzen:
@@ -26,7 +26,7 @@ Prüfe zuerst deine ***recalbox***-Version und fahre dann beim jeweiligen Kapite
   
 * Gamepads werden automatisch für Moonlight konfiguriert
 * Einfache Konfiguration: Du musst keine Computer IP-Adresse mehr spezifizieren
-* Moonlight-Parameter können in der folgenden Datei verändert werden: `/recalbox/share/sysem/configs/moonlight/moonlight.conf`.  
+* Moonlight-Parameter können in der folgenden Datei verändert werden: `/recalbox/share/system/configs/moonlight/moonlight.conf`.  
 Oder über das Netzwerk: `\\recalbox\User Data\system\configs\moonlight\moonlight.conf`  
   
 **Bitte beachten**: 
