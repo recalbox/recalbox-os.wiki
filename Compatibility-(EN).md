@@ -48,6 +48,7 @@ ROMs
 | CSL - Gamepad USB SNES | :white_check_mark: | | 
 | CSL – USB Wireless Gamepad (Modell 2016) | :white_check_mark: | | 
 | CronusMAX Adapter (Xbox360 Out) | :white_check_mark: | v3.3beta17 | 
+| EasySMX (USB wired) | :white_check_mark: | ESM 9100 | Has a home button for configuration (see attached manual) Requires Android 4.0 or higher
 | Freebox controller | :white_check_mark: | | analogique mode
 | Gen Game S3 | :white_check_mark: | v4.0.2 | Works with cable, require a bluetooth dongle for bt mode
 | Gen Game S5 | :x: | 17.13.02 | Can be paired, but is acting weird in the configuration. Recognized as a keyboard, if both analog stick are pressed. In the configurations, it doubles the pressed button for every entry. Does not work in a game, just in the main menu
