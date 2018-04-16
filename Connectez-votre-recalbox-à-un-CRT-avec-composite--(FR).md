@@ -19,6 +19,12 @@ Pour avoir un meilleur son par la sortie composite, activez le driver audio expe
 ```
 audio_pwm_mode=2
 ```
+Attention, ce mode peu créer un ralentissement global de la recalbox, si c'est le cas, passer la ligne en commentaire et forcer la sortie audio sur le jack
+
+```
+#audio_pwm_mode=2
+hdmi_drive=1
+```
 
 Finalement, ajoutez ``` hdmi_ignore_hotplug=1``` pour forcer le composite.
 
@@ -42,5 +48,6 @@ et décommenter celle-ci :
 n64.videomode=default
 ```
 Pour finir, désactivez le lissage des jeux et tous les shaders dans le menu ES (START -> OPTIONS DES JEUX) ce qui vous permettra d'avoir le rendu original sur tous les systèmes !
+
 
 Enjoy !
