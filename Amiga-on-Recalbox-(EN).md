@@ -5,9 +5,9 @@ It is critical to use the BIOS with the right MD5, otherwise the emulator might 
 
 | MD5   | original name   | name to use on Recalbox  | for system   |
 | ---   | ---   | ---   | ---   |
-| 82a21c1890cae844b3df741f2762d48d    | Kickstart v1.3 (Rev 34.005)      | kick13.rom      | ADF on Amiga 600   |
-| dc10d7bdd1b6f450773dfb558477c230    | Kickstart v2.0      | kick20.rom      | WHDL on Amiga 600   |
-| 646773759326fbac3b2311fd8c8793ee    | Kickstart v3.1 (Rev 40.68)      | kick31.rom      | ADF & WHDL on Amiga 1200   |
+| 82a21c1890cae844b3df741f2762d48d    | Kickstart v1.3  (Rev. 34.005)      | kick13.rom     | ADF on Amiga 600    |
+| dc10d7bdd1b6f450773dfb558477c230    | Kickstart v2.04 (Rev. 37.175)      | kick20.rom     | WHDL on Amiga 600   |
+| 646773759326fbac3b2311fd8c8793ee    | Kickstart v3.1  (Rev. 40.68)       | kick31.rom     | ADF & WHDL on Amiga 1200   |
 
 Usage
 -------
