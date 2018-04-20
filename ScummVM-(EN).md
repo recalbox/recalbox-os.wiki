@@ -32,7 +32,7 @@ Please see the [Compatibility List](<http://scummvm.org/compatibility/>) on the 
 
 ### How to configure Roland MT-32 emulation for ScummVM games ?
 First, you have to copy MT32 ROMs (**MT32_CONTROL.ROM** and **MT32_PCM.ROM**) in one directory, say for instance /recalbox/share/bios.
-Then, edit your ScummVM configuration file (scummvm.ini or .scummvmrc) and add following lines in `[scummvm]` section:
+Then, edit your ScummVM configuration file (`/recalbox/share/system/.config/scummvm/scummvm.ini` or .scummvmrc) and add following lines in `[scummvm]` section:
 ```
 extrapath=/recalbox/share/bios
 mt32_device=mt32
