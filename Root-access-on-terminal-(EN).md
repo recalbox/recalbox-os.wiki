@@ -7,7 +7,7 @@ In order to get a terminal with root access on the recalbox, you have two option
 * For Linux systems you can use the internal shell resp. terminal.  
 Type: `ssh root@your_recalbox_ip`  
 
-To connect through SHH to your ***recalbox***, the following credentials are used:  
+To connect through SSH to your ***recalbox***, the following credentials are used:  
 * Hostname (***recalbox***) or IP 
 * `root` as username
 * `recalboxroot` as password
