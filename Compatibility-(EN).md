@@ -64,6 +64,7 @@ ROMs
 | MadCatz wireless FightPad for PlayStation 3 (with 2.4GHz RF USB dongle) | :white_check_mark: | | 
 | NGS Maverick PS3/PC | :white_check_mark: | | 
 | Official Wii Classic Controller Pro w/ Mayflash USB Converter | :white_check_mark: | | 
+| Official GameCube Classic Controller w/ Mayflash GameCube Controller Adapter for PC USB  | :white_check_mark: | | 
 | Orange Controller (Big Ben BB5033, with 2.4GHz RF USB dongle) | :white_check_mark: | v17.11.10.2 | [Vendor](https://boutique.orange.fr/accessoires/Manette-GAMER-de-jeu-fil) | 
 | PlayStation 3 Afterglow Wireless Controller (with 2.4GHz RF USB dongle) | :white_check_mark: | | 
 | PlayStation 3 BigBen interactive BB4259 | :white_check_mark: | | 
