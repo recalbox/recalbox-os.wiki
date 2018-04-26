@@ -27,7 +27,7 @@ Pour résumer:
 - _Power+_ sur **GPIO 3** (**PIN 5**)
 - _Reset+_ sur **GPIO 2** (**PIN 3**)
 - _LED+_ sur **GPIO 14** (**PIN 8**)
-- _Power-_, _Reset-_ et _Led-_ sur **Ground** (**PIN 6**)
+- _Power-_, _Reset-_ et _Led-_ sur l'un des **Ground** (**PIN 6, 9, 14, 20, 25, 30, 34 ou 39**)
 
 Notez que cela ne fonctionne qu'avec un bouton poussoir pour le reset et un bouton ON/OFF pour l'alimentation.
 
@@ -35,12 +35,12 @@ Notez que cela ne fonctionne qu'avec un bouton poussoir pour le reset et un bout
 # Mise à jour Recalbox > 18.02.09
 Depuis [la mise à jour 18.02.09](https://www.recalbox.com/blog/fr/post/blog-2018-02-09-recalbox-18.02.09/), les power scripts ont évolué, pour vous offrir plus de possibilités ! Désormais, en suivant la même méthode expliquée précédemment, vous allez pouvoir…
 
-## Avec le Bouton POWER
+## Avec le Bouton POWER (PIN 5 + GROUND)
 * **Pression courte** _(éteint)_ : allumer votre Recalbox
 * **Pression courte** _(allumé)_ : quitter l’émulateur en cours et revenir au menu principal
 * **Pression longue** _(allumé)_ : éteindre proprement votre Recalbox _(équivaut à faire START > Quitter > Éteindre normalement)_
 
-## Avec le Bouton RESET
+## Avec le Bouton RESET (PIN 3 + GROUND)
 * **Pression courte** _(éteint)_ : -
 * **Pression courte** _(allumé)_ : Reset le jeu, comme à l'époque sur la console
 * **Pression longue** _(allumé)_ : Redémarrer votre Recalbox _(équivaut à faire START > Quitter > Redémarrer)_
