@@ -3,8 +3,8 @@ Dies ist ein Projekt, dass von mehreren Mitgliedern der Community geleitet wird,
 
 ***
 ### SD-KARTEN
-| Marke | Serie | Modell | Speicher | Klasse | 	 |
-| :--------------: | :--------------: | :--------------: | :--------------: | :--------------: | :--------------: | :--------------: | :--------------: |
+| Marke | Serie | Modell | Speicher | Klasse | Status |
+| :--------------: | :--------------: | :--------------: | :--------------: | :--------------: | :--------------: |
 | ADATA | Premier | AUSDH32GUICL10-RA1 | 32GB | Class-10 | :x: |
 | Lexar | ----- | 633x (LSDMI16GBB1EU633R) | 16GB | Class-10 | :x: |
 | PNY | Elite | P-SDU128U185EL-GE | 128GB | Class-10 | :white_check_mark: |
