@@ -28,13 +28,13 @@ Look tutorial  [here](https://github.com/recalbox/recalbox-os/wiki/Network-acces
     
 ### Arcade : 
 
-* Liste [BestArcade4Recalbox](https://docs.google.com/spreadsheets/d/1F5tBguhRxpj1AQcnDWF6AVSx4av_Gm3cDQedQB7IECk/edit)
-liste la compatibilité des romsets arcade pour recalboxOS    
+* List [BestArcade4Recalbox](https://docs.google.com/spreadsheets/d/1F5tBguhRxpj1AQcnDWF6AVSx4av_Gm3cDQedQB7IECk/edit)
+lists the compatibility of Arcade romsets for recalboxOS    
 * [ClrmamePro](http://mamedev.emulab.it/clrmamepro/) : Check your roms version  [wiki](https://github.com/recalbox/recalbox-os/wiki/Check-your-roms-version-with-clrmamepro-%28EN%29)  
     
     
 ### Softwares romsets CD FORMAT (iso, img, bin)    
-pour SegaCD, PCengineCD, PSX   
+For SegaCD, PCengineCD, PSX   
    
 * [Daemon Tools Lite](https://github.com/recalbox/recalbox-os/wiki/Convertir-iso-track-wav-bin-en-bin-cue-%28FR%29): mount iso images.
 * [IMGBurn](https://github.com/recalbox/recalbox-os/wiki/Convertir-iso-track-wav-bin-en-bin-cue-%28FR%29): create image bin+cue   
