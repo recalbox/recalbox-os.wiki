@@ -117,5 +117,3 @@ Autre exemple, avec les commandes avancées :
 ```
 sharenetwork_cmd1=mount -o port=2049,nolock,proto=tcp 192.168.0.1:/Documents/recalbox /recalbox/share
 ```
-
-**Attention** cela ne fonctionne pas si votre pi est connecté en wifi ! (pour le moment du moins)
