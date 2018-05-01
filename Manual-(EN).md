@@ -215,7 +215,7 @@ By pressing start, you will be able to change some system settings.
 #### <a name='es-settings-sys'></a>1 - SYSTEM SETTINGS
 You will access **system information**, **language selection**, **overclock settings**, **updates settings** and **kodi settings**.  
 You can change the overclock of your RPI. The overclock speed order for RPI1 is :  
-*NONE* < *HIGH* < *TURBO* < *EXTREM*  
+*NONE* < *HIGH* < *TURBO* < *EXTREME*  
 Extreme may void your warranty but is **the only one** that will give you really good performance for all emulators on RPi1.
 
 It is also recommended to overclock your RPi2, if you want emulate the N64 and have the best gaming experience.
