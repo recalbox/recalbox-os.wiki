@@ -1,7 +1,5 @@
 ## EDIT
-By default, /usr/share/mupen64plus is read-only, so this will not work unless you enable read-write mode.
-
-CAN SOMEONE PLEASE POST HOW TO ENABLE READ-WRITE MODE?
+By default, /usr/share/mupen64plus is read-only, so this will not work unless you enable read-write mode by using this command `mount -o remount, rw /`
 
 ## EDIT FOR RECALBOX > V4.1
 jstest does not exit anymore -> use sdl2 jstest
