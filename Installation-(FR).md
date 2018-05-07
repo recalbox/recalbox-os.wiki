@@ -7,7 +7,7 @@ Utilisez le logiciel de formatage disponible à cette adresse : https://www.sdc
    
 _Cartes SD de 64Go et + : le programme risque de formater la carte en exFat. Utiliser cet autre programme,  [FAT32 Format](http://www.ridgecrop.demon.co.uk/index.htm?guiformat.htm), au lieu de SDFormatter._
 
-* Téléchargez le fichier recalboxOS.zip dans sa dernière version à l'adresse suivante : https://github.com/digitalLumberjack/recalbox-os/releases  
+* Téléchargez le fichier recalboxOS.zip dans sa dernière version à l'adresse suivante : https://archive.recalbox.com/  
 
 * Décompressez ensuite le fichier recalboxOS.zip directement à la racine de votre carte SD.  
 
