@@ -11,7 +11,7 @@ Activer le mode Pixel Perfect qui consiste à obtenir le rendu exact des jeux su
 Done !
 
 **Attention !**
-Dans ce mode, l'image ne peut plus être en plein écran.
+Dans ce mode, l'image peut ne plus être en plein écran.
 
 Configuration dans le menu principal d'Emulation Station
 
