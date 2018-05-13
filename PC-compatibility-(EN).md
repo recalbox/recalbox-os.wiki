@@ -26,6 +26,7 @@ If you had any problem or any comment, put it in the note section too.
 | Intel Core i7-6770HQ | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters |
 | Intel Core i7-7700HQ | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters |
 | Intel Core i5 2400 3.10 GHz | :white_check_mark: | 4.1              | Working fine for all emulators except for gamecube's and wii's emulators (i think it needs a graphics card)|
+| Intel G4600 | :white_check_mark: | 18.04.20              | Around 60 FPS for all console on x64 version with defaults parameters |
 
 
 # GPU
