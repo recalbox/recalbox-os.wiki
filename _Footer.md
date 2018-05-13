@@ -1,0 +1,1 @@
+WAKFU est un MMORPG édité par Ankama. Method est un site non-officiel sans aucun lien avec Ankama.
