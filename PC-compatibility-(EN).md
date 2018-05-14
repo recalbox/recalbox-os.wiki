@@ -30,6 +30,12 @@ If you had any problem or any comment, put it in the note section too.
 
 
 # GPU
+A few notes as of Recalbox 18.04.20 (at the time this is written):
+* **NVIDIA**: According to the [nouveau features page](https://nouveau.freedesktop.org/wiki/FeatureMatrix/) ([NVidia codenames](https://nouveau.freedesktop.org/wiki/CodeNames/)) + Recalbox current Nouveau driver (1.0.13), GPUs up to Maxwell (I.E. Geforce 750 - 900) _should_ be supported
+* **Intel**: their [source code website](https://cgit.freedesktop.org/xorg/driver/xf86-video-intel/tree/?id=b57abe20e81f4b8e4dd203b6a9eda7ff441bc8ce) at the current Recalbox version isn't very explicit regarding supported GPUs
+* **AMD**: same problem as the Intel driver, have fun [browsing their source code](https://cgit.freedesktop.org/xorg/driver/xf86-video-amdgpu/tree/?h=xf86-video-amdgpu-1.4.0)
+
+Please keep in mind a GPU driver is not enough, the kernel must also be able to handle the device.
 
 | Name                           | Status             | Recalbox version | Notes                                        |
 | :----------------------------: | :--------------:   | :--------------: | :------------------------------------------: |
