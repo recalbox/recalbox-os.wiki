@@ -1,4 +1,4 @@
-Since version 18.05.xx, you can change the wifi country code in recalbox.conf to enable more wifi channels regarding your country.
+Since version 18.xx.xx, you can change the wifi country code in recalbox.conf to enable more wifi channels regarding your country.
 
 Some channels are disabled in some countries:
 
