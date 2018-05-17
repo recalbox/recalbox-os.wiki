@@ -49,4 +49,4 @@ Please keep in mind a GPU driver is not enough, the kernel must also be able to 
 | NVIDIA GeForce GT1030 | :x: | 4.1              | Not working (menu is very slow and unplayable) |
 | Intel® UHD Graphics 630 | :x: | 4.1              | Not working (menu is very slow and unplayable) |
 | NVIDIA GeForce 750TI | :x: | 4.1              | Not working (menu is very slow and unplayable) |
-| NVIDIA GeForce GTX 460 | :x: | 18.04.20              | Not working (menu is very slow and unplayable) |
+| NVIDIA GeForce GTX 460 | :x: | 18.04.20              | Not Working. Can't even boot. Add Grub Option nodemoset but the menu is very slow and unplayable |
