@@ -18,6 +18,7 @@ The **;** at line start means the line is disabled. Remove the **;** to enable t
 
 - **A - System Options**
   - set system power switch option
+  - set splash screen duration
   - enable / disable fbcp (framebuffer for TFT screens on gpio/spi)
   - enable / disable recalbox-manager auto start
   - set recalbox-manager version
@@ -261,6 +262,12 @@ example : `snes.configfile=/path/to/my/configfile.cfg`
 ## See https://github.com/recalbox/recalbox-os/wiki/TFT-Screen-SPI-Bus-%28EN%29
 ## for support and configuration details needed by /boot/config.txt
 system.fbcp.enabled=0
+
+## Splash screen duration
+## 0: Video will be played for 20 seconds (default)
+## -1: All the video will be played (it won't be stopped automatically)
+## >0 : Time before the video will be stopped (in seconds)
+system.splash.length=0
 
 ## Recalbox Manager (http manager)
 system.manager.enabled=1
