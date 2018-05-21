@@ -18,6 +18,7 @@ Le **;** au début d'une ligne, signifie que celle-ci est désactivée. Retirez 
 
 - **A - Options Système**
   - définir la gestion d'alimentation
+  - définir le temps des vidéos de démarrage
   - activer / désactiver fbcp (framebuffer utilisé pour les écrans gpio/spi)
   - activer / désactiver le démarrage automatique de recalbox-manager
   - définir la version du recalbox-manager utilisée
@@ -259,6 +260,12 @@ exemple : `snes.configfile=/path/to/my/configfile.cfg`
 ## See https://github.com/recalbox/recalbox-os/wiki/TFT-Screen-SPI-Bus-%28EN%29
 ## for support and configuration details needed by /boot/config.txt
 system.fbcp.enabled=0
+
+## Splash screen duration
+## 0: Video will be played for 20 seconds (default)
+## -1: All the video will be played (it won't be stopped automatically)
+## >0 : Time before the video will be stopped (in seconds)
+system.splash.length=0
 
 ## Recalbox Manager (http manager)
 system.manager.enabled=1
