@@ -1,9 +1,9 @@
-### Qu'est-ce que DOSBox ?
+## Qu'est-ce que DOSBox ?
 DOSBox est un émulateur capable d'émuler un ordinateur **PC compatible IBM** tournant sous le système d'exploitation **DOS**. Plusieurs types de cartes graphiques ou sonores peuvent être émulées.
 
 Cela permet de jouer à d'anciens jeux PC sur Recalbox.
 
-### Quelle version de DOSBox est fournie avec Recalbox ?
+## Quelle version de DOSBox est fournie avec Recalbox ?
 Bonne question: la dernière version officielle de DOSBox est la 0.74 (datant de mai 2010).  
 Heureusement, les développements continuent dans une version SVN pour corriger les bugs ou améliorer l'émulateur.
 
@@ -13,10 +13,10 @@ La version comprise dans Recalbox est la **version SVN**, complétée par certai
 * Permet d'émuler une souris (mouvements et boutons) à partir du clavier ou d'un joystick
 * Permet l'affichage d'un clavier virtuel (pour des systèmes sans clavier ni souris)
 
-### Comment émuler des jeux DOS dans Recalbox ?
+## Comment émuler des jeux DOS dans Recalbox ?
 Lisez cette [page](https://github.com/recalbox/recalbox-os/wiki/Comment-utiliser-DOSBox-pour-%C3%A9muler-des-jeux-DOS) du Wiki.
 
-### Comment utiliser le clavier virtuel ?
+## Comment utiliser le clavier virtuel ?
 Par défaut, le clavier virtuel s'ouvre avec Ctrl-F2.  
 Mais un nouveau bouton est disponible dans le mapper (Ctrl-F1 > _Virt Keyb_) pour l'associer à une autre événement (clavier, souris ou joystick).
 
