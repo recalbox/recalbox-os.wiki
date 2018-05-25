@@ -12,7 +12,7 @@ Recalbox chose Hypseus for LaserDisc arcade games emulation.
 ## What is a LaserDisc game ?
 A LaserDisc video game is a game that uses pre-recorded video (either movie or animation) played from a LaserDisc, either as the entirety of the graphics, or as part of the graphics.<br/>
 Some games featured live-action videos over which sprites (cars, space-ships, ...) were superimposed.<br/>
-But the most popular LaserDisc games were interactive movies or cartoons, in which the player had to press a specific button or move the joystick in the right direction to advance to the next scene.
+But the most popular LaserDisc games were interactive movies or cartoons, in which the player had to press a specific button or move the joystick in the right direction at the right moment to advance to the next scene.
 
 ## How do I play LaserDisc Games in Recalbox?
 To add a LaserDisc game, you need the two components of the game:
