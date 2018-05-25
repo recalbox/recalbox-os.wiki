@@ -48,7 +48,7 @@ daphne
 
 ### What is the commands file ?
 As explained before, this file must be created in the directory of the game, with the same name than the ROM file but with a `.commands` extension.<br/>
-It allows you to pass additionnal parameters to the emulator for a specific game.<br/>
+It allows you to pass additional parameters to the emulator for a specific game.<br/>
 Most of the time, it is filled with the `-bank` option, which defines settings of the game (also known as DIP switch):
 - number of credit for a game
 - number of lives for one credit
@@ -60,9 +60,9 @@ Recommended values for popular games are described below, but you can consult th
 
 Other parameters are also possible. Check [Daphne Wiki](<http://www.daphne-emu.com/mediawiki/index.php/CmdLine>) for more details.
 
-Example for Dragon's Lair (DLE 2.x):
-`-bank 1 00110111 -bank 0 10011000`
-using this page http://www.dragons-lair-project.com/tech/dips/dle20.asp, indicates:
+Example for Dragon's Lair (DLE 2.x):<br/>
+`-bank 1 00110111 -bank 0 10011000`<br/>
+using this page http://www.dragons-lair-project.com/tech/dips/dle20.asp, indicates:<br/>
 - sound is always on, with narrator voice (even when not playing)
 - 1 coin = 1 credit
 - 1 credit = 5 lives
