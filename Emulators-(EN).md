@@ -21,8 +21,10 @@ Here is the list of recalboxOS systems with available emulators:
  - **Sega 32x** : libretro-picodrive (https://github.com/libretro/picodrive)
  - **Famicom Disk System** : libretro-nestopia (https://github.com/libretro/nestopia)
  - **Virtual Boy** : TODO
+ - **FBA** : 
+   - piFBA ported to raspberry pi by Squid (https://code.google.com/p/pifba/) and modified by digitalLumberjack (https://github.com/digitalLumberjack/pifba)  
+   - libretro-fba (https://github.com/libretro/libretro-fba)
+ - **ScummVM**: see also the [ScummVM Wiki page](../ScummVM-(EN))
+ - **ResidualVM**: see also the [ResidualVM Wiki page](../ResidualVM-(EN))
+ - **DosBox**: see also the [DosBox Wiki page](../DosBox-(EN))
  - ...
-
-- **FBA** : 
- - piFBA ported to raspberry pi by Squid (https://code.google.com/p/pifba/) and modified by digitalLumberjack (https://github.com/digitalLumberjack/pifba)  
- - libretro-fba (https://github.com/libretro/libretro-fba)
