@@ -22,5 +22,10 @@ Voici la liste, non exhaustive, des émulateurs disponibles sur les systèmes Re
  - **Sega CD** : [libretro-picodrive](https://github.com/libretro/picodrive)
  - **Sega 32x** : [libretro-picodrive](https://github.com/libretro/picodrive)
  - **Famicom Disk System** : [libretro-nestopia](https://github.com/libretro/nestopia)
- - **Arcarde** : PiFBA implémenté sur Raspberry Pi par [Squid](https://code.google.com/p/pifba/) et modifié par [DigitalLumberJack](https://github.com/digitalLumberjack/pifba)
- - **Romsets** : [libretro-fba](https://github.com/libretro/libretro-fba)
+ - **FBA** : 
+   - piFBA porté sur Raspberry Pi par Squid (https://code.google.com/p/pifba/) et modifié par digitalLumberjack (https://github.com/digitalLumberjack/pifba)  
+   - libretro-fba (https://github.com/libretro/libretro-fba)
+ - **ScummVM**: voir aussi la [page Wiki ScummVM](../ScummVM-(FR))
+ - **ResidualVM**: voir aussi la [page Wiki ResidualVM](../ResidualVM-(FR))
+ - **DosBox**: voir aussi la [page Wiki DosBox](../DosBox-(FR))
+ - ...
