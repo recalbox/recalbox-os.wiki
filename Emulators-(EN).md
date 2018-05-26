@@ -2,9 +2,11 @@
 The recalboxOs would be nothing without the open source emulators it uses.  
 We would like to thank everyone in the open source emulation community for giving us the possibility to play all these classic games again :)
 
+## RetroArch
+RecalboxOS uses [**RetroArch**](https://github.com/libretro/RetroArch), created by [Twinaphex](https://github.com/twinaphex), as interface for most emulators.
+
 ## Emulators 
 Here is the list of recalboxOS systems with available emulators: 
-- **retroarch** created by twinaphex and  (https://github.com/libretro/RetroArch)
  - **Atari 2600** : libretro-stella (https://github.com/libretro/stella-libretro)
  - **NES** : libretro-fceumm (https://github.com/libretro/libretro-fceumm)
  - **Game Boy/Game Boy color** : libretro-gambatte (https://github.com/libretro/gambatte-libretro)
