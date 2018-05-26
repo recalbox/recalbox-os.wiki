@@ -25,7 +25,7 @@ Voici la liste, non exhaustive, des émulateurs disponibles sur les systèmes Re
  - **FBA** : 
    - piFBA porté sur Raspberry Pi par Squid (https://code.google.com/p/pifba/) et modifié par digitalLumberjack (https://github.com/digitalLumberjack/pifba)  
    - libretro-fba (https://github.com/libretro/libretro-fba)
- - **ScummVM**: voir aussi la [page Wiki ScummVM](../ScummVM-(FR))
- - **ResidualVM**: voir aussi la [page Wiki ResidualVM](../ResidualVM-(FR))
- - **DosBox**: voir aussi la [page Wiki DosBox](../DosBox-(FR))
+ - **ScummVM**: voir aussi la [page Wiki ScummVM](ScummVM-(FR))
+ - **ResidualVM**: voir aussi la [page Wiki ResidualVM](ResidualVM-(FR))
+ - **DosBox**: voir aussi la [page Wiki DosBox](DosBox-(FR))
  - ...
