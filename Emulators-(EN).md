@@ -26,7 +26,7 @@ Here is the list of recalboxOS systems with available emulators:
  - **FBA** : 
    - piFBA ported to raspberry pi by Squid (https://code.google.com/p/pifba/) and modified by digitalLumberjack (https://github.com/digitalLumberjack/pifba)  
    - libretro-fba (https://github.com/libretro/libretro-fba)
- - **ScummVM**: see also the [ScummVM Wiki page](../ScummVM-(EN))
- - **ResidualVM**: see also the [ResidualVM Wiki page](../ResidualVM-(EN))
- - **DosBox**: see also the [DosBox Wiki page](../DosBox-(EN))
+ - **ScummVM**: see also the [ScummVM Wiki page](ScummVM-(EN))
+ - **ResidualVM**: see also the [ResidualVM Wiki page](ResidualVM-(EN))
+ - **DosBox**: see also the [DosBox Wiki page](DosBox-(EN))
  - ...
