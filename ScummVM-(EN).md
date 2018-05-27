@@ -30,7 +30,8 @@ You can quit the game and get Scummvm options by using the *Ctrl* + *F5* shortcu
 ## Are all SCUMM Games compatible?
 Please see the [Compatibility List](<http://scummvm.org/compatibility/>) on the ScummVM website that contains an up to date list of which games work, and how well they work.
 
-## How to configure Roland MT-32 emulation for ScummVM games ?
+## How to configure Roland MT-32 emulation for ScummVM games?
+### Global Option
 First, you have to copy MT32 ROMs (**MT32_CONTROL.ROM** and **MT32_PCM.ROM**) in one directory, say for instance /recalbox/share/bios.
 Then, edit your ScummVM configuration file (`/recalbox/share/system/.config/scummvm/scummvm.ini` or .scummvmrc) and add following lines in `[scummvm]` section:
 ```
@@ -38,7 +39,8 @@ extrapath=/recalbox/share/bios
 mt32_device=mt32
 ```
 
-Other solution: you can also simply the two ROMs files in the game directory. So, no need to change the configuration file but these files will be duplicated for each game you want Roland music !
+### Option per game
+Other solution: you can also simply copy the two ROM files in the game directory. So, no need to change the configuration file but these files will be duplicated for each game you want Roland music for!
 
 You have to use ROM files supported by ScummVM, for instance with following MD5 signature:
 ```
