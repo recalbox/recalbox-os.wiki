@@ -38,6 +38,8 @@ extrapath=/recalbox/share/bios
 mt32_device=mt32
 ```
 
+Other solution: you can also simply the two ROMs files in the game directory. So, no need to change the configuration file but these files will be duplicated for each game you want Roland music !
+
 You have to use ROM files supported by ScummVM, for instance with following MD5 signature:
 ```
 5626206284b22c2734f3e9efefcd2675  MT32_CONTROL.ROM
