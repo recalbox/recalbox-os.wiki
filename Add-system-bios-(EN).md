@@ -2,7 +2,7 @@ Some emulators need bios in order to emulate games properly. If you want to add 
 
 To check the md5sum of your bios see [[Check MD5 checksum|Check MD5 checksum-(EN)]]
 
-Your bios name and MD5 crc must correspond to the following list: 
+Your bios name and MD5 CRC must correspond to the following list: 
 
 ```
 - Sega 32X :
@@ -17,12 +17,12 @@ optional:
 d552d8b577faa079e580659cd3517f86  dc_boot.bin (region free)
 74e3f69c2bb92bc1fc5d9a53dcf6ffe2  dc_flash.bin (region free)
 
-- Sega MEGA CD  (picodrive):
+- Sega MEGA CD  (picodrive) :
 854b9150240a198070150e4566ae1290  us_scd2_9306.bin
 d8b8b720dea6c6ba25c309ed633930f4  eu_mcd2_9306.bin
 bdeb4c47da613946d422d97d98b21cda  jp_mcd1_9112.bin
 
-- Sega MEGA CD  (genesisplusgx):
+- Sega MEGA CD  (genesisplusgx) :
 bios_CD_U.bin
 bios_CD_E.bin
 bios_CD_J.bin
@@ -41,8 +41,17 @@ ca30b50f880eb660a320674ed365ef7a  disksys.rom
 32736f17079d0b2b7024407c39bd3050  scph5502.bin
 
 
-- GAMEBOY ADVANCE :
+- GAME BOY ADVANCE (mgba):
 a860e8c0b6d573d191e4ec7db1b1e4f6  gba_bios.bin
+
+- GAME BOY COLOR (mgba) :
+dbfce9db9deaa2567f6a84fde55f9680  gbc_bios.bin
+
+- GAME BOY (mgba):
+32fbbd84168d3482956eb3c5051637f5  gb_bios.bin
+
+- SUPER GAME BOY (mgba):
+d574d4f9c12f305074798f54c091a8b4  sgb_bios.bin
 
 
 - PCENGINE CD :
