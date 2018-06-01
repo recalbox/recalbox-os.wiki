@@ -1,5 +1,5 @@
-If you want to connect your recalbox on a CRT, you will need a mini-jack to RCA like this one :
-![](https://cms-assets.tutsplus.com/uploads/users/31/posts/21821/image/4poleAV2.png)
+If you want to connect your recalbox on a CRT, you will need a mini-jack to RCA like this one :  
+![RPi Audio/Video Socket](https://image.ibb.co/mQCKDJ/rpi_AV_socket.jpg)
 
 Be aware that on camcorders cables Video output might be on Right Audio plug (red).
 
