@@ -1,6 +1,6 @@
 Wenn die _**recalbox**_ mit einem CRT verbunden werden soll, benötigt man ein Mini-Klinke -> Cinch Kabel.
 
-![](https://cloud.githubusercontent.com/assets/21189571/18264283/a0b38416-740f-11e6-8710-7090e0304784.png)
+![RPi Audio/Video Socket](https://image.ibb.co/mQCKDJ/rpi_AV_socket.jpg)
 
 Beachtet, dass bei Kabeln von Videokameras der Video-Ausgang auf dem rechten Audio-Stecker sein könnte (rot).
 
