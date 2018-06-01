@@ -1,5 +1,5 @@
 Se você quiser conectar seu recalbox em um monitor CRT, você vai precisar de um cabo mini-jack para RCA(p2/rca) como este:
-![](https://cms-assets.tutsplus.com/uploads/users/31/posts/21821/image/4poleAV2.png)
+![RPi Audio/Video Socket](https://image.ibb.co/mQCKDJ/rpi_AV_socket.jpg)
 
 
 Em alguns modelos, a saída de vídeo padrão pode estar na faixa de áudio direito (vermelho)
