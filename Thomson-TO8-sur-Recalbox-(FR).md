@@ -13,7 +13,7 @@ Les jeux ne démarrent pas automatiquement au chargement de la machine. Sur les 
 
 Notes
 * Le BASIC 512 (touche "B") permet de démarrer la plupart des jeux. En cas d'échec, essayez le second BASIC (touche "C").
-* Le programme d'une cartouche démarre lui en appuyant sur la touche "A" du clavier.
+* Le programme d'une cartouche démarre lui en appuyant sur la touche "0" du clavier.
 
 # Manettes
 Mise à part le bouton "A" de la manette qui permet d'émuler l'unique bouton des joysticks pour Thomson, les autres boutons de la manette sont utilisés pour la fonctionnalité de "clavier virtuel". Cette fonctionnalité permet de jouer facilement à la plupart des jeux sans avoir besoin d'un clavier réel.
