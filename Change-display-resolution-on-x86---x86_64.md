@@ -24,7 +24,7 @@ From here you can edit the file with vi/nano from ssh with your existing connect
 
 
 
-Here below is a working example .xinitrc that forces 720p resolution (Recalbox Build 18.04.20) :
+Here below is a working example .xinitrc that forces 720p resolution (Recalbox Build 18.04.20)
 
     #!/bin/sh
 
