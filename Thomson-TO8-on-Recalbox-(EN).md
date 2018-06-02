@@ -14,7 +14,7 @@ Now it is time to start BASIC that will run the program on the media currently i
 
 Notes
 * BASIC 512 ("B" key) allows to start most of the games. In case of failure, try the 2nd BASIC by pressing the "C" key.
-* Programs on a cartridge are generally loaded with the "A" key.
+* Programs on a cartridge are generally loaded with the "0" key.
 
 # Controllers
 Besides the "A" button used as the single button of the Thomson's joysticks, other buttons are used by the "virtual keyboard" feature. This feature allows to use the emulator and play most games without the need for a real keyboard.
