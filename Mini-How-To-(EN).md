@@ -59,6 +59,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Configure your cathodic screen on DPI Bus|Cathodic-Screen-DPI-Bus-(EN)]]
 - [[Analog Audio Output on Pi Zero|Analog-Audio-Pi-Zero-(EN)]]
 - [[Rotary Encoder via GPIO (Digital Volume Control)|Rotary-Encoder-via-GPIO-(EN)]]
+- [[Change display resolution on x86 / x86_64]]
 
 #### Controllers
 - [[PS3 controllers|PS3-controllers-drivers-(EN)]]
