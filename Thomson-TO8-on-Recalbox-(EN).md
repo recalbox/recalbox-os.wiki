@@ -10,10 +10,10 @@ The following file extensions are supported:
 
 # Usage
 Once the content and core are loaded the start screen is displayed.
-Now it is time to start BASIC that will run the program on the media currently presented. To do that you only have to press the "B" button of your controller that is conveniently mapped to the "B" key of the keyboard.
+Now it is time to start BASIC that will run the program on the media currently inserted. To do that you only have to press the "B" button of your controller that is conveniently mapped to the "B" key of the keyboard.
 
 Notes
-* BASIC 512 ("B" key") allows to start most of the games. In case of failure, try the 2nd BASIC by pressing the "C" key.
+* BASIC 512 ("B" key) allows to start most of the games. In case of failure, try the 2nd BASIC by pressing the "C" key.
 * Programs on a cartridge are generally loaded with the "A" key.
 
 # Controllers
@@ -27,4 +27,4 @@ X | Virtual keyboard: go up
 Y | Virtual keyboard: go down
 Start | Virtual keyboard: keystroke
 
-On controllers without Y/X keys, select can also be used to roll the virtual keyboard up. The order of the keys in the virtual keyboard is: digits (0->9) then letters (A->Z) then "Space" then "Enter".
+For controllers without Y/X keys (e.g. a NES controller), select can also be used to roll the virtual keyboard up. The order of the keys in the virtual keyboard is: digits (0->9) then letters (A->Z) then "Space" then "Enter".
