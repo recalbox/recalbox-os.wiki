@@ -10,7 +10,7 @@ Vous devez aller dans les paramètres réseau et mettre votre réseau en mode "p
 
 Depuis cette mise à jour, vous voyez Recalbox dans votre réseau, mais vous ne pouvez plus y accéder.
 
-Explication officielle (en anglais): https://tech.nicolonsky.ch/windows-10-1709-cannot-access-smb2-share-guest-access/
+Explication officielle (en anglais): https://tech.nicolonsky.ch/windows-10-1709-cannot-access-smb2-share-guest-access/ ou https://support.microsoft.com/fr-fr/help/4046019/guest-access-smb2-disabled-by-default-in-windows-10-server-2016
 
 Réparation rapide: Téléchargez et appliquez [ce patch](https://mega.nz/#!rUA3xDgI!a14w9TqQWinLriLANpk7BF_WkoNg8mw6fHloyPEZMPg)
 
