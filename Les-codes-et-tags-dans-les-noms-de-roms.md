@@ -34,8 +34,8 @@ Quelques explications sur les codes et tags que l’on trouve dans les noms des 
  **(Unk) Pays inconnu** 
  **(W) Monde (Genèsis)** 
   
- **(Bra) Brazilian/Portuguese               (Jap) Japanese** 
- **(Chi) Chinese                            (Kor) Korea** 
+(Bra) Brazilian/Portuguese               (Jap) Japanese 
+(Chi) Chinese                            (Kor) Korea
  **(Eng) English                            (Nor) Norwegian** 
  **(Dut) Dutch                              (Pol) Polish** 
  **(Fin) Finnish                            (Por) Portuguese** 
