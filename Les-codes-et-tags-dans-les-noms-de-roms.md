@@ -66,13 +66,12 @@ Quelques explications sur les codes et tags que l’on trouve dans les noms des 
  **[T] Translation** : Traduction faite par des fans  
  **[T+] Newer Translation** : Rom traduite, rom actuelle à utiliser  
  **[T-] Older Translation** : Traduction dépassé de la rom, une plus récente existe  
- **(Unl) Unlicensed** : Assez rare, c’est un jeu fini ou non qui n’a jamais été édité 
- **[x] Mauvais Checksum**
- **(ZZZ) non classifiée**
+ **(Unl) Unlicensed** : Assez rare, c’est un jeu fini ou non qui n’a jamais été édité  
+ **[x] Mauvais Checksum**  
+ **(ZZZ) non classifiée**  
  **(-) Unknown Year** : Année inconnue  
  **[!] Verified Good Dump** : Version vérifiée et parfaitement jouable, le must-have.  
  **[! p] Pending dump** : Il s'agit de la copie plus proche du jeu original à ce jour, mais sur est toujours en attente d'une copie correcte de la ROM.  
- **(ZZZ) Non classifiée**  
  **[###] Checksum**  
  **(?? k) Taille de la ROM**  
 
