@@ -29,13 +29,13 @@ Quelques explications sur les codes et tags que l’on trouve dans les noms des 
  **(RU) Royaume-Unis** 
  **(S) Espagne**  
  **(SW) Suède & Suisse**  
- **(U) USA & Etat-Unis **  
- **(UK) Angleterre**  
+ **(U) USA & Etat-Unis**
+ **(UK) Angleterre**
  **(Unk) Pays inconnu** 
  **(W) Monde (Genèsis)** 
   
-(Bra) Brazilian/Portuguese               (Jap) Japanese 
-(Chi) Chinese                            (Kor) Korea
+ **(Bra) Brazilian/Portuguese               (Jap) Japanese** 
+ **(Chi) Chinese                            (Kor) Korea** 
  **(Eng) English                            (Nor) Norwegian** 
  **(Dut) Dutch                              (Pol) Polish** 
  **(Fin) Finnish                            (Por) Portuguese** 
