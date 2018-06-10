@@ -81,8 +81,6 @@ Quelques explications sur les codes et tags que l’on trouve dans les noms des 
  **(REVXX)** Revision number (00 is earliest)  
  **(VX.X)** Version number (1.0 is earliest)  
  **(M#)** Multilanguage; # of languages (selectable by a menu)  
- **[T+XXX]** Most recent translation  
- **[T-XXX]** Obsolète translation  
  **(??-in-1)** Pirate multicart  
  **(Vol #)** Official multicart  
  **(GCN)** Nintendo GameCube rip  
