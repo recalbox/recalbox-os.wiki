@@ -69,7 +69,7 @@ Quelques explications sur les codes et tags que l’on trouve dans les noms des 
  **(?? k) Taille de la ROM**
 
 ### **Tags avancés :**
- **(NG-Dump Known)** No good dump has been found
+ **(NG-Dump Known) No good dump has been found
  **(REVXX)** Revision number (00 is earliest)
  **(VX.X)** Version number (1.0 is earliest)
  **(M#)** Multilanguage; # of languages (selectable by a menu)
