@@ -173,7 +173,7 @@ __Gameboy__
 **[BF] Bung Fix**: For modified physical cartridge (flash card type as on DS)  
 
 __Super Nintendo__  
-**(BS) BS ROMs**: Roma sent via satellite to TVs during Japanese TV show  
+**(BS) BS ROMs**: Rom sent via satellite to TVs during Japanese TV show  
 **(ST) Sufami Turbo**: To play with two GB cartridge at the same time on the snes  
 **(NP) Nintendo Power**: Privately Distributed Games (to Magazine Subscribers in Japan)  
 
