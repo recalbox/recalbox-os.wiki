@@ -24,7 +24,7 @@ Quelques explications sur les codes et tags que l’on trouve dans les noms des 
  **(K) Corée**  
  **(NL) Pays-Bas**  
  **(No) Norvège**  
- **(PD) Domaine Publique :  Logiciel gratuit et freeware**  
+ **(PD) Domaine Publique :**  Logiciel gratuit et freeware  
  **(R) Russie**  
  **(RU) Royaume-Unis**  
  **(S) Espagne**  
