@@ -14,6 +14,7 @@ This is a project led by several members of the community to share all the perip
 | Kingston SDC10/16GB Micro SD HC | :x: | 
 | Kingston SDC10G2/16GB | :white_check_mark: | Recalbox 4.0.2/RPi 3B| 16GB / 11GB free for games   
 | Lexar 633x UHC-i 16 GB | :x: | 
+| PNY Elite microSDXC CARD 64GB Class-10 UHS-I | :white_check_mark: | v18.04.20 | 56Gb free for games |   
 | PNY Elite microSDXC CARD 128GB | :white_check_mark: | v4.0 final | 106gb |     
 | QUMOX 64GB MICRO SD MEMORY CARD CLASS 10 UHS-I | :white_check_mark: |   
 | Samsung Evo MB-MP16D (UHS-I Grade 1 Class 10) | :white_check_mark: |     
@@ -111,6 +112,7 @@ ROMs
 | iNNEXT IN-Y-D002-024 | :white_check_mark: | v4.0.2 |
 | KONIX KX-CT-PC | :white_check_mark: | v4.0.2 |
 | Moga Pro | :white_check_mark: | v17.11.02 |
+| PDP Xbox One & Windows 10 Controller | :x: | v18.04.20 | detected but cannot be configured
 
 ### Arcade Stick
 | Device | Status | Last tested version | Comment
