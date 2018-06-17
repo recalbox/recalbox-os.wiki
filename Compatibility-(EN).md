@@ -152,6 +152,7 @@ ROMs
 | SFC/USB | :white_check_mark: | 4.0.0 | [Vendor](http://www.ebay.fr/itm/252576734267?_trksid=p2057872.m2749.l2649&ssPageName=STRK%3AMEBIDX%3AIT) | 
 | Sony Playstation(R)3 controller | :white_check_mark: | 4.0.0 | [Vendor](http://www.ebay.fr/itm/290808748135?_trksid=p2057872.m2749.l2649&ssPageName=STRK%3AMEBIDX%3AIT) | 
 |PSP 1000 - 3000 with FuSa Gamepad and MiniUSB cable   | :white_check_mark: | 4.0.1| The Pi may not charge your PSP | 
+|Cyborg F.L.Y 5 | :white_check_mark: | v18.04.20 | OK | 
  
 ### ENCODER USB
 | Device | Status | Last tested version | Comment
