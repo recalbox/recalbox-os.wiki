@@ -58,3 +58,5 @@ Save the modifications (`CTRL + X` then `Y`), and reboot.
 
 
 If none of these methods work, or if your wifi dongle is not listed in the compatibility list, please post a [complete dmesg](https://github.com/recalbox/recalbox-os/wiki/Troubleshooting-dmesg-output-%28EN%29) on the forum, and give the complete informations on your wifi dongle.
+
+Take a look here: [[Wifi country code|Wifi country code (EN)]]
