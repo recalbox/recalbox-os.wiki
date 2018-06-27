@@ -5,7 +5,7 @@ Comment se connecter en wifi ?
 * Vérifier que votre dongle wifi fait parti de la [[liste de compatibilité|Compatibility (EN)]] ou que vous possédez un RPI3
 * Vérifier que votre clé wifi soit en WPA2, ne contienne pas de caractères spéciaux de préférence sinon voir plus bas   
 * Vérifier que votre wifi est en mode découverte
-* Si votre point d'accès utilise le cannal 12 ou 13, passer sur un canal inférieur ou [mettre à jour le firmware](https://raspberrypi.stackexchange.com/a/43616)
+* Si votre point d'accès utilise le cannal 12 ou 13, ~~passer sur un canal inférieur ou [mettre à jour le firmware](https://raspberrypi.stackexchange.com/a/43616)~~ ==> Voir [[Wifi country code|Wifi country code (EN)]]
 * [[Blacklister le wifi intégré|blacklist wifi rpi3 (FR)]] si vous souhaitez utiliser une clé wifi USB
 
 # Configuration via emulationstation   
