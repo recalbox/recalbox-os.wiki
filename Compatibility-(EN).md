@@ -12,7 +12,8 @@ This is a project led by several members of the community to share all the perip
 | Kingston SDC10/32GBSP Micro SD SDHC/SDXC Class 10 UHS-I 32Go | :x: |  
 | Kingston MicroSD (Class 4) - 8GB | :white_check_mark: | Recalbox 4/RPi 2B| 7,21GB / 4GB free for games   
 | Kingston SDC10/16GB Micro SD HC | :x: | 
-| Kingston SDC10G2/16GB | :white_check_mark: | Recalbox 4.0.2/RPi 3B| 16GB / 11GB free for games   
+| Kingston SDC10G2/16GB | :white_check_mark: | Recalbox 4.0.2/RPi 3B| 16GB / 11GB free for games 
+| LD       MicroSD1 XC I / 64GB|Recalbox 18.06.27/RPi 3B| 64GB   
 | Lexar 633x UHC-i 16 GB | :x: | 
 | PNY Elite microSDXC CARD 64GB Class-10 UHS-I | :white_check_mark: | v18.04.20 | 56Gb free for games |   
 | PNY Elite microSDXC CARD 128GB | :white_check_mark: | v4.0 final | 106gb |     
@@ -51,7 +52,7 @@ ROMs
 | CronusMAX Adapter (Xbox360 Out) | :white_check_mark: | v3.3beta17 | 
 | EasySMX (USB wired) | :white_check_mark: | ESM 9100 | Has a home button for configuration (see attached manual) Requires Android 4.0 or higher
 | Freebox controller | :white_check_mark: | | analogique mode
-| Gen Game S3 | :white_check_mark: | v4.0.2 | Works with cable, require a bluetooth dongle for bt mode
+| Gen Game S3 | Wireless Bluethoot 3.0| v 18.04.20 |does not work properly with bluethoot connection (not tested with wire)
 | Gen Game S5 | :x: | 17.13.02 | Can be paired, but is acting weird in the configuration. Recognized as a keyboard, if both analog stick are pressed. In the configurations, it doubles the pressed button for every entry. Does not work in a game, just in the main menu
 | Hori Pokénn Tournament for Wii U | :white_check_mark: | v4.0.2 | 
 | iBuffalo SNES Classic USB Gamepad | :white_check_mark: | | The 2 Special Button "Turbo" and "Clear" works well
