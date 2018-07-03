@@ -51,7 +51,7 @@ Ces deux systèmes sont :
 
 - FBA_libretro
   * FBA est une version alternative de MAME (émulant moins de bornes d'arcade) mais il fonctionne suivant les mêmes principes que je je viens juste d'expliquer.
-  * _mame/fba romset version :_ 0.187 correspond au romset FBA 0.2.97.42
+  * _mame/fba romset version :_ 0.187 correspond au romset FBA 0.2.97.43
   * _répertoire des roms:_ fba_libretro
 
 Certains jeux ne fonctionneront sur Recalbox qu'avec Mame et d'autres qu'avec FBA_libretro.
@@ -61,7 +61,7 @@ Suivez le document [BestArcade4Recalbox](https://docs.google.com/spreadsheets/d/
 
 ## Configurons votre recalbox !
 
-Tout d'abord téléchargez les full romsets pour les deux émulateurs : romset 0.78 pour mame et romset 0.187 (ou romset FBA 0.2.97.42) pour fba_libretro.  
+Tout d'abord téléchargez les full romsets pour les deux émulateurs : romset 0.78 pour mame et romset 0.187 (ou romset FBA 0.2.97.43) pour fba_libretro.  
 Si vous ne trouvez par le romset dans la version, une version supérieure peut être téléchargée, mais elle devra être rendue compatible en suivant les étapes de https://github.com/recalbox/recalbox-os/wiki/V%C3%A9rifier-la-version-de-vos-roms-avec-clrmamepro-%28FR%29
 
 Vous préféreriez surement télécharger chaque jeu un par un car les full romsets ont une taille plutôt énorme, mais il est rarement facile de trouver des roms individuelles et d'être sûr qu'elles sont dans la bonne version.  
@@ -82,7 +82,7 @@ _acpsx.zip, cpzn1.zip, cpzn2.zip, cvs.zip, decocass.zip, konamigx.zip, megaplay.
 
 - Vérifiez dans le document [BestArcade4Recalbox](https://docs.google.com/spreadsheets/d/1F5tBguhRxpj1AQcnDWF6AVSx4av_Gm3cDQedQB7IECk/edit?usp=sharing) quel est le bon émulateur à utiliser pour le jeu que vous souhaitez émuler :
   * si le jeu est dans l'onglet mame, copiez la rom du jeu (fichier zip non décompressé) depuis votre romset 0.78 vers votre répertoire de roms mame
-  * si le jeu est dans l'onglet fba_libretro, copiez la rom du jeu (fichier zip non décompressé) depuis votre romset 0.187 (FBA 0.2.97.42) vers votre répertoire de roms fba_libretro
+  * si le jeu est dans l'onglet fba_libretro, copiez la rom du jeu (fichier zip non décompressé) depuis votre romset 0.187 (FBA 0.2.97.43) vers votre répertoire de roms fba_libretro
   * si le jeu est dans l'onglet not found or not working tab, devinez quoi ?
 * JOUEZ ! (ou pas)
 
