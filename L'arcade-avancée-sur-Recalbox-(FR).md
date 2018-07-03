@@ -67,15 +67,22 @@ _Recalbox ( depuis la v3.3.0-beta-11)_
 * Vous trouverez le fichier .dat pour vérifier les roms avec clrmamepro à l'emplacement suivant [/recalbox/recalbox-os/master/wiki/dat/mame2003.dat](https://raw.githubusercontent.com/recalbox/recalbox-buildroot/rb-4.0.X/board/recalbox/fsoverlay/recalbox/share_init/roms/mame/clrmamepro/mame2003/mame2003.dat)
 
 #### lr-mame2010
+_Recalbox (depuis recalbox 2018.02.x). Basé sur le romset mame 0.139
+* MAME Version: 0.139 (August 2010)
+Active Sets: 8782
+* •BIOS: 67
+* •CHDs: 406
+* •Samples: 70 (4 samples manquants)
+
 
 #### AdvanceMame 3.x
 _Recalbox (depuis recalbox 4.1)
 emulateur standalone, initialement ajouté pour la configuration pour écrans CRT. Il est basé sur le romset mame 0.106.   
 * Mame Version : Mame 0.106 (Mai 2006)
 Active Sets: 6166
-*IOS: 26
-•CHDs: 86
-•Samples: 64 (3 more samples are not in circulation)
+* BIOS: 26
+* CHDs: 86
+* Samples: 64 (3 samples manquants)
 
 
 
