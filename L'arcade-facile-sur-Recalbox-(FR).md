@@ -76,7 +76,7 @@ Tout d'abord nous allons copier les fichiers BIOS/drivers de nos romsets, contra
 - Récupérez les fichiers suivants du romset 0.78 pour MAME et copiez les dans le répertoire  des roms mame, la liste complète de ces fichiers est la suivante :
 _acpsx.zip, cpzn1.zip, cpzn2.zip, cvs.zip, decocass.zip, konamigx.zip, megaplay.zip, megatech.zip, neogeo.zip, nss.zip, pgm.zip, playch10.zip, skns.zip, stvbios.zip, taitofx1.zip, tps.zip_
 
-- Récupérez les fichiers suivants du romset 0.187 (FBA 0.2.97.42) pour fba_libretro et copiez les dans le répertoire  des roms fba_libretro, je n'ai eu besoin que de deux d'entre eux : _neogeo.zip_ et _pgm.zip_
+- Récupérez les fichiers suivants du romset 0.187 (FBA 0.2.97.43) pour fba_libretro et copiez les dans le répertoire  des roms fba_libretro, je n'ai eu besoin que de deux d'entre eux : _neogeo.zip_ et _pgm.zip_
 
 ### Copie des jeux
 
