@@ -66,12 +66,25 @@ _Recalbox ( depuis la v3.3.0-beta-11)_
 * Vous pouvez trouver la liste des jeux compatibles sur la RecalBox à l'emplacement suivant _(bientôt)_
 * Vous trouverez le fichier .dat pour vérifier les roms avec clrmamepro à l'emplacement suivant [/recalbox/recalbox-os/master/wiki/dat/mame2003.dat](https://raw.githubusercontent.com/recalbox/recalbox-buildroot/rb-4.0.X/board/recalbox/fsoverlay/recalbox/share_init/roms/mame/clrmamepro/mame2003/mame2003.dat)
 
+#### lr-mame2010
+
+#### AdvanceMame 3.x
+_Recalbox (depuis recalbox 4.1)
+emulateur standalone, initialement ajouté pour la configuration pour écrans CRT. Il est basé sur le romset mame 0.106.   
+* Mame Version : Mame 0.106 (Mai 2006)
+Active Sets: 6166
+*IOS: 26
+•CHDs: 86
+•Samples: 64 (3 more samples are not in circulation)
+
+
+
 #### libretro FBA
 * libretro FBA est un core de libretro basé sur FBA, il est le seul a faire tourner certains systèmes (CPS3 par exemple) mais est moins rapide que piFBA
 
 _Recalbox (depuis 2018.06.27)_
-* Il utilise le set de rom FBA version : **FBA 0.2.97.43** qui est basé sur le set MAME 0.187
-* Vous pouvez trouver le changelog de FBA à l'emplacement suivant [fbalpha changelog](https://www.fbalpha.com/view/238/)
+* Il utilise le set de rom FBA version : **FBA 0.2.97.43** qui est basé sur le set MAME 0.189
+* Vous pouvez trouver le changelog de FBA à l'emplacement suivant [fbalpha changelog](https://www.fbalpha.com/view/240/)
 * Vous pouvez trouver la liste des jeux compatibles sur la RecalBox [/libretro/libretro-fba/blob/master/gamelist.txt](https://gitlab.com/recalbox/recalbox/blob/master/package/recalbox-romfs/recalbox-romfs-fba_libretro/roms/fba_libretro/clrmamepro/fba_libretro_gamelist.txt)
 * Vous trouverez le fichier .dat pour vérifier les roms avec clrmamepro à l'emplacement suivant [/recalbox/recalbox-os/master/wiki/dat/fba_0.2.97.43.dat](https://gitlab.com/recalbox/blob/master/package/recalbox-romfs/recalbox-romfs-fba_libretro/roms/fba_libretro/clrmamepro/FB%20Alpha%20v0.2.97.43.dat)
 
