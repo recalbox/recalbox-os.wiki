@@ -1,4 +1,4 @@
-## Introduction (recalbox 4.1)
+## Introduction (recalbox 2018.X.X)
 
 Ce tutoriel est destiné aux débutants, afin de les aider à jouer facilement aux jeux arcade sur Recalbox.
 
