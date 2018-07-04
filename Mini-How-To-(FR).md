@@ -45,7 +45,7 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[Comment utiliser DOSBox pour émuler des jeux DOS|Comment utiliser DOSBox pour émuler des jeux DOS]]
 - [[Amiga sur Recalbox (FR)]]
 - [Playstation](/recalbox/recalbox-os/wiki/Playstation-(FR))
-- [[Daphne
+- [Daphne](/recalbox/recalbox-os/wiki/Daphne-(FR))
 
 #### Audio / Vidéo
 - [[Connectez votre recalbox à un écran CRT en utilisant le composite | Connectez-votre-recalbox à un CRT-avec-composite- (FR)]]
