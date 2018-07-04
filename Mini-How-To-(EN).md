@@ -41,6 +41,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Amiga on Recalbox (EN)]]
 - [[ATARI ST buttons configuration|ATARI-ST-(EN)]]
 - [Playstation](/recalbox/recalbox-os/wiki/Playstation-(EN))
+- [[Daphne](/recalbox/recalbox-os/wiki/Daphne-(EN))
 
 #### Audio / Video
 - [[Connect your recalbox to a CRT with composite|Connect-your-recalbox-to-a-CRT-with-composite-(EN)]]
