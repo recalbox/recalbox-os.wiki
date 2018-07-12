@@ -36,6 +36,7 @@ Ensuite, éditez votre fichier de configuration ScummVM (scummvm.ini ou .scummvm
 ```
 extrapath=/recalbox/share/bios
 mt32_device=mt32
+music_driver=mt32
 ```
 
 Autre solution: vous pouvez aussi simplement copier les deux fichiers ROMs dans le répertoire du jeu. Ainsi, pas besoin de modifier le fichier de configuration, mais ces fichiers seront alors dupliqués pour chaque jeu nécessitant la musique Roland !
