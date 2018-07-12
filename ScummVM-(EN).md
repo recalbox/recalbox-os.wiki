@@ -37,6 +37,7 @@ Then, edit your ScummVM configuration file (`/recalbox/share/system/.config/scum
 ```
 extrapath=/recalbox/share/bios
 mt32_device=mt32
+music_driver=mt32
 ```
 
 ### Option per game
