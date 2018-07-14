@@ -74,8 +74,8 @@ la page http://www.dragons-lair-project.com/tech/dips/dle20.asp nous indique que
 Un seul joystick est supporté, seulement le joueur 1.
 
 Utilisez le stick gauche pour les déplacements et les boutons standards pour les actions. Pour la plupart des jeux, seul le bouton **B** est utilisé (A pour les controlleurs Xbox, X pour Playstation).<br/>
-Ajoutez une pièce avec le bouton **select/back** et démarrez une partie avec le bouton **start**.<br/>
-Pour quitter l'émulateur, appuyez sur le bouton **hotkey**.
+Ajoutez une pièce avec le bouton **select** et démarrez une partie avec le bouton **start**.<br/>
+Pour quitter l'émulateur, appuyez sur le bouton **hotkey**. Si hotkey correspond à un bouton déjà utilisé (select, par exemple), le bouton **pagedown** est utilisé pour quitter.
 
 ## Où puis-je trouver les jeux ?
 Certains jeux peuvent être directement et légalement téléchargés par l'outil **DaphneLoader** de la [distribution Windows de Daphne](<http://www.daphne-emu.com/site3/index_hi.php>).<br/>
