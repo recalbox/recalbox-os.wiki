@@ -74,7 +74,7 @@ Only one joystick is supported, player 1 only.
 
 Use the left stick to move and standard buttons for actions. For most games, only the **B** button is used (A for Xbox controllers, X for Playstation).<br/>
 Add a coin with **select/back** button and start the game with **start** button.<br/>
-To quit the emulator, press the **hotkey** button.
+To quit the emulator, press the **hotkey** button. If hotkey is mapped to an already used button (select, for instance), the **pagedown** button is used instead to quit.
 
 ## Where can I find games ?
 Some games can be directly and legally downloaded by the **DaphneLoader** tool of the [Daphne's Windows distribution](<http://www.daphne-emu.com/site3/index_hi.php>).<br/>
