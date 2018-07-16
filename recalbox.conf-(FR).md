@@ -58,7 +58,7 @@ Le **;** au début d'une ligne, signifie que celle-ci est désactivée. Retirez 
   - activer / désactiver de contrôle de présence des mises à jour
   - définir le type de mises à jour
 - **H - Configuration globale émulateurs - détaillée ci-dessous**
-- **I - Configuration des émulatueurs par cores**   
+- **I - Configuration des émulateurs par core**   
 - **J - Configuration Netplay**
 
 ## II - Configuration des émulateurs
