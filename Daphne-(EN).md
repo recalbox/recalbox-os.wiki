@@ -29,6 +29,8 @@ The LaserDisc image is composed of multiple files:
 
 All these files must be copied under a directory with `.daphne` extension, under the `daphne` directory.
 
+The first line of your txt file is also a path and should be . (just point character), modify it if this is not the case
+
 You can also create a file with `.commands` extension to pass some game specific parameters to the emulator. See below for more details.
 
 **The directory, the frame file and the commands file must have the same name than the ROM file !** (only extensions differ)
