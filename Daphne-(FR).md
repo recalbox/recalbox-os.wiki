@@ -30,6 +30,8 @@ L'image du disque-laser est constitué de plusieurs fichiers:
 
 Tous ces fichiers doivent être copiés dans un répertoire avec une extension `.daphne`, sous le répertoire `daphne`.
 
+La première ligne de votre ficher txt est un chemin et doit être . (juste le caractère point), modifiez là si ce n'est pas le cas
+
 Vous pouvez aussi créer un fichier avec l'extension `.commands` pour passer à l'émulateur des paramètres spécifiques à un jeu. Voir ci-dessous pour plus de détails.
 
 **Le répertoire, le fichier frame et le fichier commands doivent porter le même nom que le fichier ROM !** (seules les extensions diffèrent)
