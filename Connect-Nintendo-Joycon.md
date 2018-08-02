@@ -18,7 +18,7 @@ Via putty online of order, seize this order by validating by enter.
 - [NEW DEVICE AA:88:EB:D2:59:34 JOY-CON] ( R )
 ```
 
-Note the PIMP address of your lever?!?!
+Note the PIMP address of your lever ! !
 
 - Then seize the following commands(orders) one after the other:
 
