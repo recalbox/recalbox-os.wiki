@@ -221,5 +221,3 @@ __SNES__
  **(NP)** Nintendo Power ROM / Jeux distribués de façon privée (aux abonnés de journaux au Japon)  
  **(NSS)** Arcade SNES ROM  
  **(ST)** Sufami Turbo ROM / Cartouche spéciale pour jouer avec deux cartouche GB en même temps sur la sens.
-
-Sources : https://forum.recalbox.com/topic/7330/explication-des-tags-a-etc-dans-vos-romsets
