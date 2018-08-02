@@ -220,10 +220,6 @@ __SNES__
 **(BS)** Broadcast Satellite (Satellaview) ROMs / ROMs sent via satellite on TVs, but never had physical support.  
 **(NP)** Nintendo Power ROM / Games distributed privately (to newspaper subscribers in Japan)  
 **(NSS)** SNES ROM Arcade  
-**(ST)** Sufami Turbo ROM / Special cartridge to play with two GB cartridge at the same time on the direction.  
-
-Sources :  
-[http://blog.recalbox.com/forums/topic/clavier-azertyquelques-eclairsissement/#post-6290](http://blog.recalbox.com/forums/topic/clavier-azertyquelques-eclairsissement/#post-6290)  
-[http://www.dkc-atlas.com/forum/viewtopic.php?f=29&t=196](http://www.dkc-atlas.com/forum/viewtopic.php?f=29&t=196)
+**(ST)** Sufami Turbo ROM / Special cartridge to play with two GB cartridge at the same time on the direction.
 
 
