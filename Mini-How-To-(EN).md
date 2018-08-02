@@ -78,8 +78,9 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Using your XArcade device|XArcade-configuration-(EN)]]
 - [[Set recalbox for your USB keyboard encoder|keyboard-encoder-configuration-(EN)]]
 - [[Juyao controllers configuration|Juyao-(EN)]]
-- [[How to connect a coin changer on Raspberry Pi (All Revisions) | How to connect a coin changer on Raspberry Pi (All Revisions) (EN)]]
-
+- [[How to connect a coin changer on Raspberry Pi (All Revisions) | How to connect a coin changer on Raspberry Pi (All 
+Revisions) (EN)]]
+- [[Connect Nintendo Joycon with Recalbox]]
 
 #### Filesystem
 - [[Edit the config.txt file|Edit-the-config.txt-file-(EN)]]
