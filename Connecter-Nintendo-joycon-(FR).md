@@ -1,8 +1,8 @@
 ### Connecter Nintendo Joycon avec Recalbox   
-   
-![](https://images-na.ssl-images-amazon.com/images/I/81HcDCFUQFL._SL1500_.jpg)
-
+ 
 Attention cette technique prend en charge chaque joycon comme deux manettes indépendantes, pas de possibilité de réunir les joycon en une seule manette.
+  
+![](https://images-na.ssl-images-amazon.com/images/I/81HcDCFUQFL._SL1500_.jpg)
 
 - Détacher les joycons de la nintendo Switch, puis appuyer sur le petit bouton noir situer entre les boutons L et R.
 
