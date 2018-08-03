@@ -114,6 +114,7 @@ ROMs
 | KONIX KX-CT-PC | :white_check_mark: | v4.0.2 |
 | Moga Pro | :white_check_mark: | v17.11.02 |
 | PDP Xbox One & Windows 10 Controller | :x: | v18.04.20 | detected but cannot be configured
+| Nintendo JoyCon | :white_check_mark: | since 2018.06.27 | [See Joycon tutorial](https://github.com/recalbox/recalbox-os/wiki/Connect-nintendo-joycon-(EN))
 
 ### Arcade Stick
 | Device | Status | Last tested version | Comment
