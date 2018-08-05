@@ -173,6 +173,13 @@ ROMs
 |mini pac | :white_check_mark: | 4.0.2 |  see [keyboard tutorial](https://github.com/recalbox/recalbox-os/wiki/keyboard-encoder-configuration-%28EN%29%29) |
 | Ultra Slim Rii | :x: | 4.0.5 | 
 
+### LightGun
+| Device | Status | Last tested version | Comment |
+| :--------------: | :--------------: | :--------------: | :--------------: |
+| AimTrack LightGun | :white_check_mark: | 2018.X.X | [Buy it](https://www.ultimarc.com/aimtrak.html) |
+| Mayflash Dolphin Bar | :white_check_mark: | 2018.X.X  | Requis WiiMote [Buy it](https://www.amazon.fr/Mayflash-Dolphinbar-Barre-Capteur-sans/dp/B00HZWEB74) |
+   
+
 ### Bluetooth Dongle
 | Device | Status | Linux Kernel | Last tested version | Comment
 | :--------------: | :--------------:| :--------------: | :--------------: | :--------------: |
