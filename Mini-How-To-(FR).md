@@ -76,6 +76,7 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[3.3.0 - Configurez des contrôleurs sous N64 | Configuration-controleurs-n64-(FR)]]
 - [[Brancher un Monnayeur Comparatif sur un Raspberry Pi (toutes versions) | Brancher un Monnayeur Comparatif sur un Raspberry Pi (toutes versions) (FR)]]
 - [[Connecter Nintendo Joycon | Connecter-Nintendo-joycon-(FR)]]   
+- [[Connecter Manette IPEGA | Connecter-manette-ipega-(FR)]]
 
 #### Système
 - [[Editer le fichier config.txt | Editer le fichier config.txt (FR)]]
