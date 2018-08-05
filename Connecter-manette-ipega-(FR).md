@@ -6,7 +6,9 @@ Connecter votre recalbox au réseau puis via putty,
 ```
 PG-9055
 ```
-- saisir ses différentes commandes en validant par la touche Enter
+   
+- Adapter ` ATTRS{name}=="PG-9055"` en fonction de la référence de votre manette, et copie/coller l'ensemble de ces commandes dans la fenêtre de Putty et valider par la touche enter.   
+   
 
 ```
 mount -o remount, rw /
@@ -15,6 +17,12 @@ reboot && logout
 ```
 ### Connexion en bluetooth :   
     
--Faire un reset de votre manette IPEGA si vous l'utilisez avec un autre périphérique.
+- Faire un reset de votre manette IPEGA si vous l'utilisez avec un autre périphérique.
 - Mettre le mode Home+X
-- Executer la recherche de manette bluetooth dans le menu Emulationstation > Options Manettes
+- Executer la recherche de manette bluetooth dans le menu Emulationstation > Options Manettes  
+   
+Vous pouvez vérifier si votre ipega est déjà dans la liste de ce fichier  : 
+`/etc/udev/rules.d/99-joysticks-exotics.rules`   
+
+Si ce n'est pas le cas, merci d'ouvrir une issue pour qu'elle soit ajouté à la prochaine mise à jour de recalbox.
+https://gitlab.com/recalbox/recalbox/issues
