@@ -178,7 +178,7 @@ ROMs
 | :--------------: | :--------------: | :--------------: | :--------------: |
 | AimTrack LightGun | :white_check_mark: | 2018.X.X | [Buy it](https://www.ultimarc.com/aimtrak.html) |
 | Mayflash Dolphin Bar | :white_check_mark: | 2018.X.X  | Requis WiiMote [Buy it](https://www.amazon.fr/Mayflash-Dolphinbar-Barre-Capteur-sans/dp/B00HZWEB74) |
-|OriGlam Wii Sensor Bar USB | :X: | 2018.x.x | [Not Buy it](https://www.amazon.com/gp/product/B01NBC8BHI/ref=oh_aui_detailpage_o08_s00?ie=UTF8&psc=1) |   
+|OriGlam Wii Sensor Bar USB | :x: | 2018.x.x | [Not Buy it](https://www.amazon.com/gp/product/B01NBC8BHI/ref=oh_aui_detailpage_o08_s00?ie=UTF8&psc=1) |   
 
 ### Bluetooth Dongle
 | Device | Status | Linux Kernel | Last tested version | Comment
