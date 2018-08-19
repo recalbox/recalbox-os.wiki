@@ -177,7 +177,7 @@ ROMs
 | Device | Status | Last tested version | Comment |
 | :--------------: | :--------------: | :--------------: | :--------------: |
 | AimTrack LightGun | :white_check_mark: | 2018.X.X | [Buy it](https://www.ultimarc.com/aimtrak.html) |
-| Mayflash Dolphin Bar | :white_check_mark: | 2018.X.X  | Requis WiiMote [Buy it](https://www.amazon.fr/Mayflash-Dolphinbar-Barre-Capteur-sans/dp/B00HZWEB74) |
+| Mayflash Dolphin Bar | :white_check_mark: | 2018.X.X  | Requis WiiMote [Buy it](https://www.amazon.fr/Mayflash-Dolphinbar-Barre-Capteur-sans/dp/B00HZWEB74&tag=httpwwwrecalb-21) |
 |OriGlam Wii Sensor Bar USB | :x: | 2018.x.x | [Not Buy it](https://www.amazon.com/gp/product/B01NBC8BHI/ref=oh_aui_detailpage_o08_s00?ie=UTF8&psc=1) |   
 
 ### Bluetooth Dongle
@@ -235,21 +235,21 @@ ROMs
 | Canakit Wifi Adapter | :white_check_mark: | RT5370 | |
 | D-link dwl 123 | :x: | RT5370| |
 | D-link DWA 131 | :x: | | |
-| Edimax EW-7811UN | :white_check_mark: | RTL8188CUS | v3.3beta17 & v4.0.0-dev | [amazon.fr](https://www.amazon.fr/gp/product/B003MTTJOY/ref=ox_sc_act_title_1?ie=UTF8&psc=1&smid=A1X6FK5RDHNB96) - works but creates instabilities with some other dongles or USB peripherals
+| Edimax EW-7811UN | :white_check_mark: | RTL8188CUS | v3.3beta17 & v4.0.0-dev | [amazon.fr](https://www.amazon.fr/gp/product/B003MTTJOY/ref=ox_sc_act_title_1?ie=UTF8&psc=1&smid=A1X6FK5RDHNB96??tag=httpwwwrecalb-21) - works but creates instabilities with some other dongles or USB peripherals
 | Edimax EW-7811UTC - AC600 | :x: | RT8812au | |
 | EDUP EP-N8508 USB Nano WiFi 150Mbps | :white_check_mark: |  | |
 | Hercules HWNUm-300 | :x: | | |
 | Lindy 52213 Dongle USB 3.0 WiFi Bluetooth | :white_check_mark: | | |
 | Netgear WIFI USB N300 Nano WNA3100M | :white_check_mark: | | |
-| Netis WF2122 USB WiFi 11n 300M 2 antenas 5dB | :white_check_mark: | | v4.1 | [amazon.fr](https://www.amazon.fr/NETIS-Netis-WF2122-antennes-socle/dp/B00ZIJOEQY/ref=sr_1_1?ie=UTF8&qid=1511089924&sr=8-1&keywords=netis+wf2122&dpID=41jUfpVdx4L&preST=_SY300_QL70_&dpSrc=srch)
+| Netis WF2122 USB WiFi 11n 300M 2 antenas 5dB | :white_check_mark: | | v4.1 | [amazon.fr](https://www.amazon.fr/NETIS-Netis-WF2122-antennes-socle/dp/B00ZIJOEQY/ref=sr_1_1?ie=UTF8&qid=1511089924&sr=8-1&keywords=netis+wf2122&dpID=41jUfpVdx4L&preST=_SY300_QL70_&dpSrc=srch??tag=httpwwwrecalb-21)
 | Ourlink | :white_check_mark: | RTl8192cu | | [adafruit](http://www.adafruit.com/product/1012)
 | Ralink Wi-fi 802.11n with Antenna | :white_check_mark: | RT5370 | |
 | Tenda W311Ma Wireless N150 Mini High Gain USB Adapter | :white_check_mark: | | |
 | TP-LINK TL-WN822N 300Mbps High Gain Wireless USB Adapter | :white_check_mark: | | v4.0.0-dev |
 | TP-LINK TL-WN823N 300Mbps Wireless Mini USB Adapter | :x: | | v4.0.2 |
-| TP-Link TL-WN722N High Gain Wireless USB Adapter HW v1.0| :white_check_mark: | |v4.0.0 - rpi2B | [amazon.fr](https://www.amazon.fr/gp/product/B002SZEOLG/ref=ox_sc_act_title_3?ie=UTF8&psc=1&smid=A1X6FK5RDHNB96)
-| TP-Link TL-WN722N High Gain Wireless USB Adapter HW v2.0 | :x: | |v4.1 - rpi3 | [amazon.fr](https://www.amazon.fr/gp/product/B002SZEOLG/ref=ox_sc_act_title_3?ie=UTF8&psc=1&smid=A1X6FK5RDHNB96)
-| TP-Link TL-WN725N Nano WiFi N 150 Mbps | :white_check_mark: | |v4.1 - rpi2B|[amazon.fr](https://www.amazon.fr/gp/product/B008IFXQFU/ref=oh_aui_detailpage_o06_s00?ie=UTF8&psc=1)
+| TP-Link TL-WN722N High Gain Wireless USB Adapter HW v1.0| :white_check_mark: | |v4.0.0 - rpi2B | [amazon.fr](https://www.amazon.fr/gp/product/B002SZEOLG/ref=ox_sc_act_title_3?ie=UTF8&psc=1&smid=A1X6FK5RDHNB96??tag=httpwwwrecalb-21)
+| TP-Link TL-WN722N High Gain Wireless USB Adapter HW v2.0 | :x: | |v4.1 - rpi3 | [amazon.fr](https://www.amazon.fr/gp/product/B002SZEOLG/ref=ox_sc_act_title_3?ie=UTF8&psc=1&smid=A1X6FK5RDHNB96??tag=httpwwwrecalb-21)
+| TP-Link TL-WN725N Nano WiFi N 150 Mbps | :white_check_mark: | |v4.1 - rpi2B|[amazon.fr](https://www.amazon.fr/gp/product/B008IFXQFU/ref=oh_aui_detailpage_o06_s00?ie=UTF8&psc=1??tag=httpwwwrecalb-21)
 | Wi-key 150 | :white_check_mark: | | |
 | Wi-Pi Wifi Dongle | :white_check_mark: | | |
 
@@ -257,7 +257,7 @@ ROMs
 | Device | Status | Comment|
 | :--------------: | :--------------: | :--------------: | 
 | Hub USB 2.0 Plugable | :white_check_mark: | [amazon.fr](https://www.amazon.fr/gp/product/B00BMGP0RE/ref=oh_aui_detailpage_o09_s00?ie=UTF8&psc=1)|
-| AmazonBasics Hub USB 3.0 4 ports | :x: | [amazon.fr](https://www.amazon.fr/gp/product/B00E0NHKEM/ref=oh_aui_detailpage_o01_s00?ie=UTF8&psc=1)|
+| AmazonBasics Hub USB 3.0 4 ports | :x: | [amazon.fr](https://www.amazon.fr/gp/product/B00E0NHKEM/ref=oh_aui_detailpage_o01_s00?ie=UTF8&psc=1??tag=httpwwwrecalb-21)|
 
 ### TFT HDMI
 | Device | Size | Resolution | Status | Comment|
