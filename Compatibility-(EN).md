@@ -12,7 +12,8 @@ This is a project led by several members of the community to share all the perip
 | Kingston SDC10/32GBSP Micro SD SDHC/SDXC Class 10 UHS-I 32Go | :x: |  
 | Kingston MicroSD (Class 4) - 8GB | :white_check_mark: | Recalbox 4/RPi 2B| 7,21GB / 4GB free for games   
 | Kingston SDC10/16GB Micro SD HC | :x: | 
-| Kingston SDC10G2/16GB | :white_check_mark: | Recalbox 4.0.2/RPi 3B| 16GB / 11GB free for games 
+| Kingston SDC10G2/16GB | :white_check_mark: | Recalbox 4.0.2/RPi 3B| 16GB / 11GB free for games
+| Kingston SDCS/64GBSP Micro SD SDXC C10 UHS-I 64Go | :white_check_mark: | Rasp. Pi3 B - RecalboxOS 18.07.13 | 58 GB free for games| 
 | LD       MicroSD1 XC I / 64GB| :white_check_mark: |Recalbox 18.06.27/RPi 3B| 64GB   
 | Lexar 633x UHC-i 16 GB | :x: | 
 | PNY Elite microSDXC CARD 64GB Class-10 UHS-I | :white_check_mark: | v18.04.20 | 56Gb free for games |   
