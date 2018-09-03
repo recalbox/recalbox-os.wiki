@@ -15,4 +15,4 @@ Cette page vise à recenser les différents moyens - **100% légaux** - pour se 
 * Sur **GOG.com** (Good Old Games, une plateforme de téléchargement de jeux PC sans DRM), il est possible d'acheter **25 jeux Neo Geo 5,19€ par titre**. Voici le [lien vers tous les titres SNK disponibles sur GOG.com](https://www.gog.com/games?sort=popularity&search=snk&page=1).
 
 # snes
-* Il existe des jeux "homebrews" créés par le Shiru et disponibles en téléchargement sur [son site](https://shiru.untergrund.net/software.shtml#snes].
+* Il existe des jeux "homebrews" créés par le Shiru et disponibles en téléchargement sur [son site](https://shiru.untergrund.net/software.shtml#snes).
