@@ -8,7 +8,7 @@ Cette page vise à recenser les différents moyens - **100% légaux** - pour se 
 * Sur **GOG.com** (Good Old Games, une plateforme de téléchargement de jeux PC sans DRM), il est possible d'acheter des ports de jeu d'arcarde comme [Double Dragon](https://www.gog.com/game/double_dragon_trilogy). **A confirmer: compatibilité avec recalbox.**
 
 # megadrive
-* Sur **Steam**, il est possible d'acheter le jeu "SEGA Mega Drive & Genesis Classics". Lors de l'installation, un répertoire "uncompressed roms" est créés. Il suffit alors de modifier l'extension des roms en .md ou .bin afin qu'elles soient reconnues par recalbox. Le jeu coute **29,99€** et contient **58 titres Megadrive + Sonic CD**. La liste des jeux disponible est disponible sur la [page Steam du jeu](https://store.steampowered.com/sub/102625/?l=french).
+* Sur **Steam**, il est possible d'acheter le jeu "SEGA Mega Drive & Genesis Classics". Lors de l'installation, un répertoire "uncompressed roms" est créés. Il suffit alors de modifier l'extension des roms en .md ou .bin afin qu'elles soient reconnues par recalbox. Le jeu coute **29,99€** et contient **58 titres Megadrive + Sonic CD**. La liste des jeux inclus est disponible sur la [page Steam du jeu](https://store.steampowered.com/sub/102625/?l=french).
 
 # neogeo
 * Sur **GOG.com** (Good Old Games, une plateforme de téléchargement de jeux PC sans DRM), il est possible d'acheter **25 jeux Neo Geo 5,19€ par titre**. Voici le [lien vers tous les titres SNK disponibles sur GOG.com](https://www.gog.com/games?sort=popularity&search=snk&page=1).
