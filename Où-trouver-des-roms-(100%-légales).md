@@ -14,7 +14,7 @@ Cette page vise à recenser les différents moyens - **100% légaux** - pour se 
 
 # neogeo
 * Sur **GOG.com** (Good Old Games, une plateforme de téléchargement de jeux PC sans DRM), il est possible d'acheter **24 jeux Neo Geo 5,19€ par titre**. Voici le [lien vers tous les titres SNK disponibles sur GOG.com](https://www.gog.com/games?sort=popularity&search=snk&page=1).
-* Sur **Humble Bundle**, il est possible d’obtenir la compilation des mêmes **24 jeux** que sur **GOG.com** pour **34,99€**. Les jeux sont également sans DRM. La liste des jeux disponibles est sur la [page du pack](https://www.humblebundle.com/store/neogeo-classic-complete-collection). Il est aussi possible d’acheter les titres **individuellement pour 5,99€**.
+* Sur **Humble Bundle**, il est possible d’obtenir la compilation des mêmes **23 jeux** que sur **GOG.com** pour **34,99€**. Les jeux sont également sans DRM. La liste des jeux disponibles est sur la [page du pack](https://www.humblebundle.com/store/neogeo-classic-complete-collection). Il est aussi possible d’acheter les titres **individuellement pour 5,99€**. Il s'agit des mêmes jeux que sur GOG.com à l'exception de "The King of Fighters '98".
 
 # nes
 * Il existe des jeux "homebrews" créés par le **Shiru** et disponibles en **téléchargement libre** sur [son site](https://shiru.untergrund.net/software.shtml#snes).
