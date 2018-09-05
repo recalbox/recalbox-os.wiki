@@ -4,7 +4,7 @@ Cette page vise à recenser les différents moyens - **100% légaux** - pour se 
 # dos
 * Sur **GOG.com** (Good Old Games, une plateforme de téléchargement de jeux PC sans DRM), il est possible d'acheter des jeux MS-DOS comme [Disney's Aladdin](https://www.gog.com/game/disney_aladdin), [Disney's Lion King](https://www.gog.com/game/disney_the_lion_king), [Disney's Jungle Book](https://www.gog.com/game/disney_the_jungle_book), ... Ces jeux tournent sous dosbox et sont donc compatibles avec recalbox.
 * Sur le site **« Legacy » de 3D Realms** (anciennement **Apogee**), il est possible de télécharger certains de leurs anciens titres. La plupart sont proposés en version **freeware** et certains ne le sont qu’en version **shareware**. Il y a des titres assez intéressants comme **Alien Carnage (Halloween Harry)**. La liste des jeux téléchargeables se trouve [ici](http://legacy.3drealms.com/downloads.html). Ces jeux tournent sous dosbox et sont donc compatibles sur avec recalbox.
-**Blizzard** offre en libre téléchargement le jeu **The Lost Vikings (USA)** sur [son site](https://us.battle.net/account/download/?show=classic)
+* **Blizzard** offre en libre téléchargement le jeu **The Lost Vikings (USA)** sur [son site](https://us.battle.net/account/download/?show=classic)
 
 # mame
 * Sur **GOG.com** (Good Old Games, une plateforme de téléchargement de jeux PC sans DRM), il est possible d'acheter des ports de jeu d'arcarde comme [Double Dragon](https://www.gog.com/game/double_dragon_trilogy). **A confirmer: compatibilité avec recalbox.**
