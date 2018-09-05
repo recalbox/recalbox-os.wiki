@@ -24,9 +24,4 @@
 
 8Bitdo controllers must be unpaired before pairing again. If you have a pairing issue, try "Bluetooth reset" method, or if it doesn't work try the "Factory reset" method.
 
-You can find advanced documentation here:
-* [FC30 Pro](http://jp.8bitdo.com/sfc30/manual.html)
-* [SFC30](http://jp.8bitdo.com/sfc30/manual.html)
-
-You can find many drivers here: http://download.8bitdo.com/Firmware/
-You can find many manuals here: http://download.8bitdo.com/Manual/
+You can find many manuels and drivers here: http://support.8bitdo.com/
