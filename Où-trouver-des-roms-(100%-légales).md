@@ -10,7 +10,7 @@ Cette page vise à recenser les différents moyens - **100% légaux** - pour se 
 * **Blizzard** offre en **libre téléchargement** le jeu **The Lost Vikings (USA)** sur [son site](https://us.battle.net/account/download/?show=classic)
 
 # mame
-* Sur **GOG.com** (Good Old Games, une plateforme de téléchargement de jeux PC sans DRM), il est possible d'acheter des ports de jeu d'arcarde comme [Double Dragon](https://www.gog.com/game/double_dragon_trilogy). **A confirmer: compatibilité avec recalbox.**
+* [Liste de jeux MAME téléchargeables gratuitement et légalement](http://codeidol.com/community/gamedev/find-legal-free-mame-roms/21053/)
 
 # megadrive
 * Sur **Steam**, il est possible d'acheter le jeu "SEGA Mega Drive & Genesis Classics". Lors de l'installation, un répertoire "uncompressed roms" est créés. Il suffit alors de modifier l'extension des roms en .md ou .bin afin qu'elles soient reconnues par recalbox. Le jeu coûte **29,99€** et contient **58 titres Megadrive + Sonic CD**. La liste des jeux inclus est disponible sur la [page Steam du jeu](https://store.steampowered.com/sub/102625/?l=french).
