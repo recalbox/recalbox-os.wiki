@@ -129,3 +129,68 @@ So to force, for instance, a 4:3 aspect ratio you have write in the cfg file: `a
 - Save your file and exit.   
 - Start a game to test.   
 - Have fun.   
+
+**Adding bezels from The Bezel Project**
+Go to The Bezel Project and download the zip for your system:
+https://github.com/thebezelproject?tab=repositories
+
+In this example I will use Atari7600
+As in the example in the begining, create  the atari7800  folder:
+/recalbox/share/overlays/atari7800/
+And then a bezel folder in that:
+/recalbox/share/overlays/atari7800/bezel
+
+Unzip your bezelproject-Atari7800-master.zip and copy all the .png and cfg files from:
+bezelproject-Atari7800-master\retroarch\overlay\GameBezels\Atari7800
+to
+/recalbox/share/overlays/atari7800/bezel
+
+Now edit all the .cfg files (i like to use Notepad++ for this).
+In Notepad++ use the replace function and replace:
+/opt/retropie/configs/all/retroarch/overlay/GameBezels/Atari7800/
+With nothing and press the Replace in all documents.
+
+The files should look like this:
+
+overlays = 1 
+overlay0_overlay = "Alien Brigade (USA).png"
+overlay0_full_screen = true 
+overlay0_descs = 0
+
+Now make a copy of all the .cfg files and paste them in this  folder:
+/recalbox/share/overlays/atari7800
+
+Edit all of them in recalbox:
+Replace:
+overlays = 1 
+With nothing
+
+Replace:
+overlay0_overlay = "
+With:
+input_overlay = "/recalbox/share/overlays/atari7800/arcade-artwork/
+
+Replace:
+.png"
+With:
+.cfg"
+
+Replace:
+overlay0_full_screen = true 
+With:
+input_overlay_enable = true
+
+Replace:
+overlay0_descs = 0 
+input_overlay_opacity = 0.900000
+
+Add this line:
+input_overlay_scale = 1.000000
+
+The file should now look like this:
+input_overlay = "/recalbox/share/overlays/atari7800/arcade-artwork/Alien Brigade (USA).cfg"
+input_overlay_enable = true
+input_overlay_opacity = 0.900000
+input_overlay_scale = 1.000000
+
+You can now start a game and test the result.
