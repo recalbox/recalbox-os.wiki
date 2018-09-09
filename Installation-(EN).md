@@ -40,7 +40,7 @@ I strongly recommend the highest overclock, "*EXTREME*" setting on all my RPi1, 
 
 ![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/burn/Win32DiskImager.png)
 
-7) Once finishaed, go on your USB flash drive/SD card and check that it looks like this:
+7) Once finished, go on your USB flash drive/SD card and check that it looks like this:
 
 ![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/burn/burn_drive.png)
 
