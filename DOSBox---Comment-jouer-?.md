@@ -93,6 +93,8 @@ Par rapport au cas précédent (un jeu sur support CD nécessitant toujours une 
 * format img : `imgmount D "C:\source~1\settle~1.img"`
 * format fichier/dossier directe (là, le montage n'est pas indispensable, sauf pour profiter d'éventuels contenus supplémentaire) : `mount D "C:\source~1"`
 
+Certains CD de jeu sont des CD "mixtes". C'est à dire qu'ils comportent les données de jeu ainsi que les pistes audio qui permettront de jouer la musique dans le jeu. Il est important pour ces CD que l'image soit contenue dans un seul fichier .img ou .bin car DOSBOX ne supporte pas les images CD splittées en plusieurs fichiers .bin. Le montage devra alors se faire impérativement via le fichier .cue correspondant pour que toutes les pistes audio soient correctement chargées.
+
 A l'exception de cette ligne de montage, le reste est quasi identique au cas de figure précédent. Il faut simplement ajouter la ligne "mount ..." en début de fichier "dosbox.bat" de manière systématique puis procéder à l'installation, la configuration, puis le lancement du jeu. Attention aussi a bien se déplacer dans le bon répertoire (commande "cd") : ainsi il faut faire `cd source_cd` pour l'installation, puis `cd cible` pour accéder au répertoire du jeu (comme dans le cas de figure précédent).
 
 NB : une fois qu'un jeu est fonctionnel, vous pouvez retirer l'instruction "pause" afin d'éviter de subir le prompt de temporisation à chaque sortie du jeu.
