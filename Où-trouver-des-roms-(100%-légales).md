@@ -12,8 +12,11 @@ Cette page vise à recenser les différents moyens - **100% légaux** - pour se 
 # mame
 * [Liste de jeux MAME téléchargeables gratuitement et légalement](http://codeidol.com/community/gamedev/find-legal-free-mame-roms/21053/)
 
+# master system
+* Sur **Steam**, il est possible d'acheter le remake "Wonder Boy: The Dragon's trap". Une fois installé, le repertoire du jeu contient un sous dossier bin_pc, puis un autre sous-dossier rom, ce dernier contient un fichier wb3.sms qui est une rom correspondant au jeu master system Wonder boy III: The Dragon's Trap (Il ne correspond cependant pas à un jeu référencé par  no-intro).
+
 # megadrive
-* Sur **Steam**, il est possible d'acheter le jeu "SEGA Mega Drive & Genesis Classics". Lors de l'installation, un répertoire "uncompressed roms" est créés. Il suffit alors de modifier l'extension des roms en .md ou .bin afin qu'elles soient reconnues par recalbox. Le jeu coûte **29,99€** et contient **58 titres Megadrive + Sonic CD**. La liste des jeux inclus est disponible sur la [page Steam du jeu](https://store.steampowered.com/sub/102625/?l=french).
+* Sur **Steam**, il est possible d'acheter le jeu "SEGA Mega Drive & Genesis Classics". Lors de l'installation, un répertoire "uncompressed roms" est créés. Il suffit alors de modifier l'extension des roms en .md ou .bin afin qu'elles soient reconnues par recalbox. Le jeu coûte **29,99€** et contient **58 titres Megadrive + Sonic CD**. La liste des jeux inclus est disponible sur la [page Steam du jeu](https://store.steampowered.com/sub/102625/?l=french), Sur les 67 Roms présentes, 61 correspondent à des roms référencées par no-intro.
 * Il existe des jeux "homebrews" créés par le **Shiru** et disponibles en **téléchargement libre** sur [son site](https://shiru.untergrund.net/software.shtml#genesis).
 
 # neogeo
