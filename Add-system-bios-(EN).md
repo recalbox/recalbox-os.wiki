@@ -53,6 +53,13 @@ dbfce9db9deaa2567f6a84fde55f9680  gbc_bios.bin
 - SUPER GAME BOY (mgba):
 d574d4f9c12f305074798f54c091a8b4  sgb_bios.bin
 
+- SATELLAVIEW (snes9x):
+fed4d8242cfbed61343d53d48432aced  BS-X.bin
+(BS-X - Sore wa Namae o Nusumareta Machi no Monogatari (Japan) (Rev 1))
+
+- SUFAMI TURBO (snes9x):
+d3a44ba7d42a74d3ac58cb9c14c6a5ca  STBIOS.bin
+(Sufami Turbo (Japan))
 
 - PCENGINE CD :
 ff1a674273fe3540ccef576376407d1d  syscard3.pce
