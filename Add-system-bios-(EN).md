@@ -55,7 +55,9 @@ d574d4f9c12f305074798f54c091a8b4  sgb_bios.bin
 
 - SATELLAVIEW (snes9x):
 fed4d8242cfbed61343d53d48432aced  BS-X.bin
-(BS-X - Sore wa Namae o Nusumareta Machi no Monogatari (Japan) (Rev 1))
+(Rename „BS-X - Sore wa Namae o Nusumareta Machi no Monogatari (Japan) (Rev 1)“)
+There is an english (patched) version called „BS-X BIOS (English) [No DRM] [2016 v1.3]“ wich can be renamed and used too.
+
 
 - SUFAMI TURBO (snes9x):
 d3a44ba7d42a74d3ac58cb9c14c6a5ca  STBIOS.bin
