@@ -103,6 +103,11 @@ e45033d9b0fa6b0de071292bba7c9d13  firmware.bin
 
 - PANASONIC 3DO :
 51f2f43ae2f3508a14d9f56597e2d3ce  panafz10.bin
+
+- Mattel Intellivision
+62e761035cb657903761800f4437b8af  exec.bin
+0cd5946c6473e42e8e4c2137785e427f  grom.bin
+
 ``` 
 
 - Neo-Geo : 
