@@ -52,5 +52,5 @@ Please keep in mind a GPU driver is not enough, the kernel must also be able to 
 | AMD Radeon HD 7970 3G | :x: | 18.04.20              | Not working (menu is very slow and unplayable) |
 | NVIDIA GeForce GTX 460 | :x: | 18.04.20              | Not Working. Can't even boot. Add Grub Option `nomodeset` but the menu is very slow and unplayable |
 |Winfast A380DDR 64Mb (agp) | :x: | 4.1  | Not Working. Can't even boot |
-|ASUS V9280 128 Mb (AGP) | :x: | 4.1  | Not working (menu is very slow and unplayable) |
+|ASUS V9250 128 Mb (AGP) | :x: | 4.1  | Not working (menu is very slow and unplayable FPS<=10 ES and missing images) |
 |NVIDIA GeForce 7500LE | :x: | 4.1  | Not working (menu is very slow and unplayable FPS<=5) |
