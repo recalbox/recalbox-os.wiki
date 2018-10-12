@@ -1,3 +1,6 @@
+### Online :
+[HTML5 File Hash Online Calculator](https://md5file.com/calculator)
+
 ### Windows : 
 To check a file signature or MD5 checksum,
 download <a href="http://ec.ccm2.net/www.commentcamarche.net/download/files/mstMD520e.exe">MST MD5</a>
