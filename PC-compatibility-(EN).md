@@ -40,12 +40,10 @@ A few notes as of Recalbox 18.04.20 (at the time this is written):
 Please keep in mind a GPU driver is not enough, the kernel must also be able to handle the device.
 
 | GPU Intel                     | Status             | Recalbox version | Notes                                        |
-| :----------------------------: | :--------------:   | :--------------: | :------------------------------------------: |
-| GPU NVIDIA                     | Status             | Recalbox version | Notes                                        |
-| :----------------------------: | :--------------:   | :--------------: | :------------------------------------------: |
-| AMD Radeon HD 4890 1Go         | :white_check_mark: | 4.1              |
-| NVIDIA GeForce GTX 750         | :white_check_mark: | 4.1              |                                              |
 | Intel® Iris™ Plus Graphics 620 | :white_check_mark: | 4.1              |                                              |
+| GPU NVIDIA                     | Status             | Recalbox version | Notes                                        |
+| NVIDIA GeForce GTX 750         | :white_check_mark: | 4.1              |                                              |
+
 | Intel® HD Graphics 630         | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters |
 | Intel® HD Graphics 4600        | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters |
 | NVIDIA Zotac GeForce GTX 980        | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters |
@@ -59,4 +57,4 @@ Please keep in mind a GPU driver is not enough, the kernel must also be able to 
 |ASUS V9250 128 Mb (AGP) | :x: | 4.1  | Not working (menu is very slow and unplayable FPS<=10 ES and missing images) |
 |NVIDIA GeForce 7500LE | :x: | 4.1  | Not working (menu is very slow and unplayable FPS<=5) |
 | GPU AMD                     | Status             | Recalbox version | Notes                                        |
-| :----------------------------: | :--------------:   | :--------------: | :------------------------------------------: |
+| AMD Radeon HD 4890 1Go         | :white_check_mark: | 4.1              |
