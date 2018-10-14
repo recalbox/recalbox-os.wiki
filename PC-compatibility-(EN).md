@@ -44,8 +44,8 @@ Please keep in mind a GPU driver is not enough, the kernel must also be able to 
 | Intel® Iris™ Plus Graphics 620 | :white_check_mark: | 4.1              |                                              |
 | Intel® HD Graphics 630         | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters |
 
-| GPU NVIDIA          | Status             | Recalbox version | Notes                                        |
-| :-----------------: | :----------------: | :--------------: | :------------------------------------------: |
+| GPU NVIDIA            | Status             | Recalbox version | Notes                                        |
+| :-----------------    | :----------------: | :--------------: | :------------------------------------------: |
 | NVIDIA GeForce GTX 750         | :white_check_mark: | 4.1              |                                              |
 
 
