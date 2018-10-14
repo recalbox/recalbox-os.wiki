@@ -48,7 +48,7 @@ Please keep in mind a GPU driver is not enough, the kernel must also be able to 
 
 
 | GPU Nvidia             | Status             | Recalbox version | Notes                                        |
-| :-------------------- | :----------------: | :--------------: | :------------------------------------------: |
+| :--------------------  | :----------------: | :--------------: | :------------------------------------------: |
 | NVIDIA GeForce GTX 750         | :white_check_mark: | 4.1              |                                              |
 | NVIDIA Zotac GeForce GTX 980        | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters |
 | NVIDIA GeForce GT1030 | :x: | 4.1              | Not working (menu is very slow and unplayable) |
@@ -59,6 +59,6 @@ Please keep in mind a GPU driver is not enough, the kernel must also be able to 
 |NVIDIA GeForce 7500LE | :x: | 4.1  | Not working (menu is very slow and unplayable FPS<=5) |
 
 | GPU AMD             | Status             | Recalbox version | Notes                                        |
-| :-----------------: | :----------------: | :--------------: | :------------------------------------------: |
+| :--------------------: | :----------------: | :--------------: | :------------------------------------------: |
 | AMD Radeon HD 4890 1Go         | :white_check_mark: | 4.1              |
 | AMD Radeon HD 7970 3G | :x: | 18.04.20              | Not working (menu is very slow and unplayable) |
