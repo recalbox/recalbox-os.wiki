@@ -41,14 +41,13 @@ Please keep in mind a GPU driver is not enough, the kernel must also be able to 
 
 | GPU Intel             | Status             | Recalbox version | Notes                                        | 
 | :-------------------- | :----------------: | :--------------: | :------------------------------------------: |
-| Intel® Iris™ Plus Graphics 620 | :white_check_mark: | 4.1              |                                              |
 | Intel® HD Graphics 630         | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters |
+| Intel® Iris™ Plus Graphics 620 | :white_check_mark: | 4.1              |                                              |
 | Intel® HD Graphics 4600        | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters |
 
 | GPU NVIDIA            | Status             | Recalbox version | Notes                                        |
 | :-------------------- | :----------------: | :--------------: | :------------------------------------------: |
 | NVIDIA GeForce GTX 750         | :white_check_mark: | 4.1              |                                              |
-
 | NVIDIA Zotac GeForce GTX 980        | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters |
 | Intel® Iris™ Pro Graphics 580 | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters |
 | NVIDIA GeForce GT1030 | :x: | 4.1              | Not working (menu is very slow and unplayable) |
