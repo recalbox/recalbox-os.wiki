@@ -42,11 +42,13 @@ Please keep in mind a GPU driver is not enough, the kernel must also be able to 
 | GPU Intel                     | Status             | Recalbox version | Notes                                        |
 | :-----------------: | :----------------: | :--------------: | :------------------------------------------: |
 | Intel® Iris™ Plus Graphics 620 | :white_check_mark: | 4.1              |                                              |
+| Intel® HD Graphics 630         | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters |
+
 | GPU NVIDIA                     | Status             | Recalbox version | Notes                                        |
 | :-----------------: | :----------------: | :--------------: | :------------------------------------------: |
 | NVIDIA GeForce GTX 750         | :white_check_mark: | 4.1              |                                              |
 
-| Intel® HD Graphics 630         | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters |
+
 | Intel® HD Graphics 4600        | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters |
 | NVIDIA Zotac GeForce GTX 980        | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters |
 | Intel® Iris™ Pro Graphics 580 | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters |
@@ -58,6 +60,7 @@ Please keep in mind a GPU driver is not enough, the kernel must also be able to 
 |Winfast A380DDR 64Mb (agp) | :x: | 4.1  | Not Working. Can't even boot |
 |ASUS V9250 128 Mb (AGP) | :x: | 4.1  | Not working (menu is very slow and unplayable FPS<=10 ES and missing images) |
 |NVIDIA GeForce 7500LE | :x: | 4.1  | Not working (menu is very slow and unplayable FPS<=5) |
+
 | GPU AMD                     | Status             | Recalbox version | Notes                                        |
 | :-----------------: | :----------------: | :--------------: | :------------------------------------------: |
 | AMD Radeon HD 4890 1Go         | :white_check_mark: | 4.1              |
