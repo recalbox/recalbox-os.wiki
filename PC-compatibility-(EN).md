@@ -6,7 +6,8 @@ If you had any problem or any comment, put it in the note section too.
 # PC Model
 | Name                  | Status             | Recalbox version | Notes                                        | 
 | :-------------------- | :----------------: | :--------------: | :------------------------------------------: |
-| Dell Optiplex 990 i3  | :white_check_mark: | 4.1              | Fait tourner plus ou moins correctement la gamecube sur certain jeux ( Mario Kart : Menu démarrage lag mais ingame 60 fps        |
+| Dell Optiplex 990 i3 2100  | :white_check_mark: | 4.1              | Fait tourner plus ou moins correctement la gamecube sur certain jeux ( Mario Kart : Menu démarrage lag mais ingame 60 fps        |
+| Dell Optiplex 3020 micro i3 4150T       | :white_check_mark: | 4.1              | Fait tourner tout à fond même la gamecube en 720p @ 60fps        |
 | Intel NUC7i3BNK       | :white_check_mark: | 4.1              | BIOS 0036:OK / BIOS 0052:No temp probe       |
 | Taichi Z270 + I5 7500 | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters |
 | Intel NUC6I7KYK       | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters, latest bios 0050, all hardware is ok: CPU Core i7-6770HQ, graphics Intel IRIS PRO 580 fully supported, wifi, bluetooth, sound, usbs, SSD SATA Samsung 1TB, all ok! |
