@@ -108,6 +108,8 @@ e45033d9b0fa6b0de071292bba7c9d13  firmware.bin
 62e761035cb657903761800f4437b8af  exec.bin
 0cd5946c6473e42e8e4c2137785e427f  grom.bin
 
+- POKÉMON MINI :
+1e4fb124a3a886865acb574f388c803d  bios.bin
 ``` 
 
 - Neo-Geo : 
