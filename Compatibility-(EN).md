@@ -5,6 +5,13 @@ This is a project led by several members of the community to share all the perip
 
 ***
 ### SD CARDS
+Overall most branded SD cards will work with your raspberry pi.
+If your card is larger than 32GB, check [this link](https://www.raspberrypi.org/documentation/installation/sdxc_formatting.md).
+
+But beware of counterfeits!
+(especially on the Aliexpress, Ebay, Wish and LeBonCoin websites [and sometimes even Amazon](https://www.cpchardware.com/when-amazon-opens-opens-a-swap-conf-sandisk/)n)
+
+
 | Device | Status | Last tested version | Actual GB |  
 | :--------------: | :--------------: | :--------------: | :--------------: |  
 | Adata Premier 32GB microSDHC Card (UHS-I Class 10) | :x: |     
@@ -14,24 +21,25 @@ This is a project led by several members of the community to share all the perip
 | Kingston SDC10/16GB Micro SD HC | :x: | 
 | Kingston SDC10G2/16GB | :white_check_mark: | Recalbox 4.0.2/RPi 3B| 16GB / 11GB free for games
 | Kingston SDCS/64GBSP Micro SD SDXC C10 UHS-I 64Go | :white_check_mark: | Rasp. Pi3 B - RecalboxOS 18.07.13 | 58 GB free for games| 
-| LD       MicroSD1 XC I / 64GB| :white_check_mark: |Recalbox 18.06.27/RPi 3B| 64GB   
+| LD MicroSD1 XC I / 64GB| :white_check_mark: |Recalbox 18.06.27/RPi 3B| 64GB   
 | Lexar 633x UHC-i 16 GB | :x: | 
 | PNY Elite microSDXC CARD 64GB Class-10 UHS-I | :white_check_mark: | v18.04.20 | 56Gb free for games |   
 | PNY Elite microSDXC CARD 128GB | :white_check_mark: | v4.0 final | 106gb |     
-| QUMOX 64GB MICRO SD MEMORY CARD CLASS 10 UHS-I | :white_check_mark: |   
-| Samsung Evo MB-MP16D (UHS-I Grade 1 Class 10) | :white_check_mark: |     
-| Samsung Evo MB-MP16DA/EU (UHS-I Grade 1 Class 10) | :x: |
-| Samsung Evo MB-MP32D (UHS-I Grade 1 Class 10) | :white_check_mark: |        
-| Samsung Evo MB-MP64DAEU (UHS-I Grade 1 Class 10) | :white_check_mark: | v3.3beta17 |  
-| Samsung Evo Select MB-ME32GA/AM (UHS-I Grade 1 Class 10) | :white_check_mark: | Recalbox 17.12.02/RPi 3B |
+| QUMOX 64GB MICRO SD MEMORY CARD CLASS 10 UHS-I | :white_check_mark: |
+| Samsung plus (MB-MPAGC) (UHS-I Grade 0 Class 10) | :white_check_mark: |  
+| Samsung Evo (MB-MP16D - MB-MP128D) (UHS-I Grade 1 Class 10) | :white_check_mark: |     
+| Samsung Evo (MB-MP16DA - MB-MP128DA) (UHS-I Grade 1 Class 10) | :white_check_mark: |
+| Samsung Evo (MB-MP32D - MB-MP128D) (UHS-I Grade 1 Class 10) | :white_check_mark: |
+| Samsung Evo (MB-MC32GA - MB-MC256GA) (UHS-I Grade 1 Class 10) | :white_check_mark: |
+| Samsung Evo Select (MB-ME32GA - MB-ME256GA) (UHS-I Grade 1 Class 10) | :white_check_mark: | Recalbox 17.12.02/RPi 3B 
 | SanDisk Extreme Plus microSDHC | :white_check_mark: |   
 | SanDisk SDSQUNC MicroSDXC 128GB-GZFMA Class 10 | :white_check_mark: | 
 | SanDisk Ultra MicroSDXC 200GB (UHS-I Grade 1 Class 10) | :white_check_mark: | Recalbox 4.0.2/RPi 3B | 178GB free for 
-| Toshiba microSDHC UHS-1 32GB Class 10 | :white_check_mark: | Recalbox 4.1.0/RPi 3B 
-ROMs
+| Toshiba microSDHC UHS-1 32GB Class 10 | :white_check_mark: | Recalbox 4.1.0/RPi 3B
 | SanDisk Ultra MicroSDHC 32GB UHS-I | :white_check_mark: | Recalbox 4.1.0/RPi 3B | 27.1GB free for ROMs
 | SanDisk Ultra Plus 64GB UHS-1 Class 10 | :white_check_mark: |    
-| SanDisk Ultra Series class 10 | :white_check_mark: |     
+| SanDisk Ultra Series class 10 | :white_check_mark: | 
+| SanDisk Ultra (GN6MA) (UHS-I Grade 1 Class 10) | :white_check_mark: |    
 | SanDisk Extreme Pro U3 64GB | :white_check_mark: |  
 | Transcend 8GB & 32GB class 10 | :white_check_mark: |    
 | Transcend 32GB (TS32GUSDU1PE) UHS-1 Class 10| :white_check_mark: |     
