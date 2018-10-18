@@ -9,7 +9,7 @@ Overall most branded SD cards will work with your raspberry pi.
 If your card is larger than 32GB, check [this link](https://www.raspberrypi.org/documentation/installation/sdxc_formatting.md).
 
 But beware of counterfeits!
-(especially on the Aliexpress, Ebay, Wish and LeBonCoin websites [and sometimes even Amazon](https://www.cpchardware.com/when-amazon-opens-opens-a-swap-conf-sandisk/)n)
+(especially on Aliexpress, Ebay, Wish and LeBonCoin websites [and sometimes even Amazon](https://www.cpchardware.com/when-amazon-opens-opens-a-swap-conf-sandisk/))
 
 
 | Device | Status | Last tested version | Actual GB |  
