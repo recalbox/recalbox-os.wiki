@@ -32,7 +32,7 @@ Let's take an example with WackyWheels
 
 Do not directly copy the `dosbox.cfg` (or .conf) from the original folder as this can lead to crashing bugs not easily debugged, copy the standard one linked above and then if you encounter any trouble, just see if the original `dosbox.cfg` had any special configuration and try to use it to your `dosbox.cfg`
 
-First copy the content of the `[autoexec]` part from the `doxbox.cfg` part to the beginning of your `dosbox.bat` and adapt paths. Here we have originally :
+First move the content of the `[autoexec]` part from the `doxbox.cfg` part to the beginning of your `dosbox.bat` and adapt paths. Here we have originally :
 ```
 [autoexec] 
 cd .. 
