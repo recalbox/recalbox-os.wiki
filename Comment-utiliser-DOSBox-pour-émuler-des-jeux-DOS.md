@@ -35,7 +35,7 @@ Prenons un exemple avec la version ExoDOS de Wacky Wheels
 Ne copiez pas directement le `dosbox.cfg` (or .conf) du répertoire original car ceci peut conduire à des bugs dificiles à débusquer.
 Copiez plutôt le fichier standard linké plus haut, il suffit ensuite de vérifier si le `dosbox.cfg` avait une configuration spéciale et si oui l'utilisez dans votre `dosbox.cfg`. Celle-ci se trouve dans la partie `[autoexec]` du fichier.
 
-Copize tout d'abord le contenu de cette partie au début de votre fichier `dosbox.bat` et adaptez les chemins. Ici nous avons :
+Déplacer tout d'abord le contenu de cette partie au début de votre fichier `dosbox.bat` et adaptez les chemins. Ici nous avons :
 ```
 [autoexec] 
 cd .. 
