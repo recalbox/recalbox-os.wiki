@@ -5,7 +5,7 @@
 
 **Mount Recalbox in Read/Write Mode**  
 
-    mount -o remount, rw /boot  
+    mount -o remount,rw / 
 
 **Stop EmulationStation**  
 
