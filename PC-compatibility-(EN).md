@@ -14,8 +14,14 @@ If you had any problem or any comment, put it in the note section too.
 | Laptop 17.3" MSI GP72M 7RDX-871XFR      | :white_check_mark: | 4.1              |  Around 60 FPS for all console on x64 version with defaults parameters, latest bios flashed, all hardware is ok: CPU Core i7-7700HQ, graphics Intel HD Graphics 630 fully supported, wifi, bluetooth, sound (on laptop speakers+headphones+HDMI), usbs, SSD SATA Samsung 1TB, all ok! Since it have a battery no interrupted game! (only drawback no support for the GPU Nvidia GTX 1050 yet due to the current used linux kernel)|
 | ZOTAC ZBOX Nano AD10  | :white_check_mark: | 4.1              | Wii/NGC ok but not playable |
 
-# CPU
+# Apple Mac Model
+| Name                  | Status             | Recalbox version | Notes                                        | 
+| :-------------------- | :----------------: | :--------------: | :------------------------------------------: |
+| MacBook Pro (13-inch, Early 2011)  | :white_check_mark: | 4.1              | 100% Compatible         |
+| iMac (21.5-inch, Mid 2011)  | :white_check_mark: | 4.1              | 100% Compatible, some minor graphic bugs on the menu         |
+| Mac Pro (Late 2013)  | :x: | 4.1              | Not Working. Can't even boot         |
 
+# CPU
 | Name                | Status             | Recalbox version | Notes                                        |
 | :-----------------: | :----------------: | :--------------: | :------------------------------------------: |
 | Intel Core i5-6500  | :white_check_mark: | 4.1              |                                              |
@@ -42,6 +48,7 @@ Please keep in mind a GPU driver is not enough, the kernel must also be able to 
 | GPU Intel             | Status             | Recalbox version | Notes                                        | 
 | :-------------------- | :----------------: | :--------------: | :------------------------------------------: |
 | Intel® HD Graphics 630         | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters |
+| Intel® HD Graphics 3000         | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters |
 | Intel® Iris™ Plus Graphics 620 | :white_check_mark: | 4.1              |                                              |
 | Intel® Iris™ Pro Graphics 580 | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters |
 | Intel® HD Graphics 4600        | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters |
@@ -62,4 +69,5 @@ Please keep in mind a GPU driver is not enough, the kernel must also be able to 
 | GPU AMD               | Status             | Recalbox version | Notes                                        | 
 | :-------------------- | :----------------: | :--------------: | :------------------------------------------: |
 | AMD Radeon HD 4890 1Go         | :white_check_mark: | 4.1              |
+| AMD Radeon HD 6750M         | :white_check_mark: | 4.1              | some minor graphic bugs on the menu |
 | AMD Radeon HD 7970 3G | :x: | 18.04.20              | Not working (menu is very slow and unplayable) |
