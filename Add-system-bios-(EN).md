@@ -113,9 +113,9 @@ e45033d9b0fa6b0de071292bba7c9d13  firmware.bin
 ``` 
 
 - Neo-Geo : 
-If you want play to neogeo's games, you need to add bios inside the rom folder associated to the emulator used.
+If you want play to Neo-Geo's games, you need to add bios inside the rom folder associated to the emulator used.
 
-Bios name and checksum must the same as below : 
+Bios name and checksum must the same as below (examples, neogeo.zip should come from the required romset version): 
 
 ```
 FBA and FBA Libretro
@@ -124,3 +124,5 @@ Mame (Pimame4all)
 12f370a3fc42c3e413c4a0771d6d089f  neogeo.zip
 
 ``` 
+- Neo-Geo CD: 
+If you want play to Neo-Geo CD's games, you need to add `neogeo.zip` and `neocdz.zip` inside the bios folder.
