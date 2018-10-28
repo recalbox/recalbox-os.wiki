@@ -1,5 +1,8 @@
 BIOS
 ----
+
+Warning: The Amiga emulator does not work on the PC version, only on the raspberry Pi
+
 To use the amiga emulator you'll need the following BIOS, rename them to the given name and copy the file to `/recalbox/share/bios`.
 It is critical to use the BIOS with the right MD5, otherwise the emulator might not start
 
