@@ -5,6 +5,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Recalbox toolbox |toolbox (EN)]]
 
 #### Games
+- [[Netplay Guide|Netplay Guide-(EN)]]
 - [[Shaders configuration|Shaders-configuration-(EN)]]
 - [[Easy Arcade on Recalbox|Easy Arcade on Recalbox (EN)]]
 - [[Advanced Arcade on Recalbox|Advanced Arcade on Recalbox (EN)]]
