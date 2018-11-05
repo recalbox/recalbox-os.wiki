@@ -14,7 +14,7 @@ The netplay is a retroarch feature that allows multiplayer networking with some 
 * Have a box that manages the UPNP or open its port manually.
 
 ***
-**# II- Preparation of Rom:**
+# **II- Preparation of Rom:**
 ***
 
 You must respect 5 steps so that your roms are prepared to play in Netplay.
