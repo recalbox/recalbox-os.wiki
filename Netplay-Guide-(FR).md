@@ -6,7 +6,7 @@
 Le netplay est une fonctionnalité de retroarch permettant le mode multijoueur en réseau avec certains émulateurs, et d’avoir aussi des personnes pouvant rejoindre en mode spectateur. 
 
 **Recommandations:**
-* Utilisez des roms issues de romsets No-Intro pour les jeux de console (dumps plus proche des jeux originaux et, et tableau de compatibilité par rom disponible)
+* Utilisez des roms issues de romsets No-Intro pour les jeux de console (dumps plus proche des jeux originaux et tableau de compatibilité par rom disponible)
 * Connectez votre machine en Câble ethernet RJ45 (une connexion wifi étant bien moins stable)
 * Si vous utilisez un Raspberry Pi 2 , Pi 3-b et Pi3-b+ un overclock (À 1300 MHZ) est conseillé voir obligatoire.
 * Pour les versions Pc x86-64 (64bit), x86 (32bit) et l’Odroid l’overclock n’est pas nécessaire.
