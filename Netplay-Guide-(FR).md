@@ -134,7 +134,7 @@ Cependant des roms ne possèderont pas de Hash, c’est le cas des systèmes d�
 * Mame
 * Neo-Geo
 
-Note : Certains programmes pour scraper peuvent faire le hash en même temps que le scrap.
+Note : Certains programmes peuvent hasher et scrapper en même temps.
 
 ***
 
