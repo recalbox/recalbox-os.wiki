@@ -246,7 +246,7 @@ Pour chaque jeu, vous aurez des informations :
 
 Nous invitons toutes les personnes volontaires (avec les bons set en no-intro) à contacter le Netplay Staff sur Discord  !!! Merci aux futurs Testeurs !!!!  
 
-Lien du Tableau: https://docs.google.com/spreadsheets/d/1KWvi64hQzGP_RdI-j1x-6k_rkUyftqUcCT0bvxlLlw8/ edit?usp=sharing
+Lien du Tableau: https://docs.google.com/spreadsheets/d/1KWvi64hQzGP_RdI-j1x-6k_rkUyftqUcCT0bvxlLlw8/ 
 
 ***
 
