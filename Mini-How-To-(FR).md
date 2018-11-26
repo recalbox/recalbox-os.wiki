@@ -10,6 +10,7 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 
 #### Netplay
 - [[Guide Netplay | Netplay Guide-(FR)]]
+- [[Les Roms compatibles | Roms compatible-(FR)]]
 
 #### Jeux
 - [[Configuration des shaders | Shaders-configuration-(FR)]]
