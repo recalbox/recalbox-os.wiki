@@ -1,6 +1,6 @@
 ***
 
-# V- Tableau des Roms compatibles Netplay 
+# Tableau des Roms compatibles Netplay 
 ***
 
  Ce tableau des roms compatibles en Netplay a été mis en place avec les descriptions des Roms No-Intro:
