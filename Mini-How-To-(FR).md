@@ -8,6 +8,9 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 ### Avant de débuter
 - [[Liste des utilitaires nécessaires | toolsbox (FR)]]
 
+#### Netplay
+- [[Guide Netplay | Netplay Guide-(FR)]]
+
 #### Jeux
 - [[Guide Netplay | Netplay Guide-(FR)]]
 - [[Configuration des shaders | Shaders-configuration-(FR)]]
