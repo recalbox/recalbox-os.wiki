@@ -12,7 +12,6 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[Guide Netplay | Netplay Guide-(FR)]]
 
 #### Jeux
-- [[Guide Netplay | Netplay Guide-(FR)]]
 - [[Configuration des shaders | Shaders-configuration-(FR)]]
 - [[L'arcade facile sur Recalbox|L'arcade facile sur Recalbox (FR)]]
 - [[L'arcade avancée sur Recalbox | L'arcade avancée sur Recalbox (FR)]]
