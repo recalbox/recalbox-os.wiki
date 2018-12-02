@@ -9,7 +9,7 @@ RecalboxOS ne formatera pas votre périphérique, il ne créera que de nouveaux 
 Recalbox peut synchroniser manuellement votre périphérique USB avec votre carte SD. Cette étape est optionnelle mais doit être réalisée avant de modifier vos paramètres de stockage USB. Voici les étapes:
 
 1. Démarrez votre Recalbox.
-2. Branchez votre périphérqiue USB quand vous voulez.
+2. Branchez votre périphériue USB quand vous voulez.
 3. [Connectez-vous en SSH](https://github.com/recalbox/recalbox-os/wiki/acc%C3%A8s-root-sur-Terminal--%28FR%29) sur votre pi.
 4. Tapez `cd /recalbox/scripts`
 5. La commande `./recalbox-sync.sh list` vous donne la liste des périphériques disponibles. Par example :
