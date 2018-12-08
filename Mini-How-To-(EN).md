@@ -81,7 +81,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Juyao controllers configuration|Juyao-(EN)]]
 - [[How to connect a coin changer on Raspberry Pi (All Revisions) | How to connect a coin changer on Raspberry Pi (All Revisions) (EN)]]
 - [[Connect Nintendo Joycon | Connect-nintendo-joycon-(EN)]]}
-- [Play using a PSP with FuSa Gamepad](https://github.com/recalbox/recalbox-os/wiki/Play-using-a-PSP-with-FuSa-Gamepad)
+- [Play using a PSP with FuSa Gamepad](https://github.com/recalbox/recalbox-os/wiki/Play-using-a-PSP-with-FuSa-Gamepad-%5BEN%5D)
 
 #### Filesystem
 - [[Edit the config.txt file|Edit-the-config.txt-file-(EN)]]
