@@ -104,9 +104,14 @@ e45033d9b0fa6b0de071292bba7c9d13  firmware.bin
 - PANASONIC 3DO :
 51f2f43ae2f3508a14d9f56597e2d3ce  panafz10.bin
 
-- Mattel Intellivision
+- Mattel Intellivision :
 62e761035cb657903761800f4437b8af  exec.bin
 0cd5946c6473e42e8e4c2137785e427f  grom.bin
+
+- FAIRCHILD CHANNEL F :
+da98f4bb3242ab80d76629021bb27585  sl31254.bin
+ac9804d4c0e9d07e33472e3726ed15c3  sl31253.bin (only one of these
+95d339631d867c8f1d15a5f2ec26069d  sl90025.bin  two is needed)
 
 - POKÉMON MINI :
 1e4fb124a3a886865acb574f388c803d  bios.bin
