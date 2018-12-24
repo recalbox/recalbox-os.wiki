@@ -22,11 +22,11 @@ Based on the awesome NOOBS distro from rpi team, the recalbox rescue allows you 
 It will check if a new version is available from the net before installing SD card version. 
 
 - **recalbox-emulationstation** :
-https://github.com/digitalLumberjack/recalbox-emulationstation/tree/recalbox-buildroot
+https://gitlab.com/recalbox/recalbox-emulationstation
 Based on the awesome Aloshi emulationstation 2, the frontend has been a little modified to have ogg bg music, language selection, update support and controller configuration.
 
 - **recalbox-configgen** :
-https://github.com/digitalLumberjack/recalbox-configgen
+https://gitlab.com/recalbox/recalbox-configgen
 The automatic emulator configuration tool.
 
 If you want to go deeper, and learn how to compile and modify recalboxOS, jump to [[Compilation & Modifications|Compilation-&-Modifications-(EN)]]
