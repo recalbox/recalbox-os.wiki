@@ -6,6 +6,7 @@ If you had any problem or any comment, put it in the note section too.
 # PC Model
 | Name                  | Status             | Recalbox version | Notes                                        | 
 | :-------------------- | :----------------: | :--------------: | :------------------------------------------: |
+| HP Slim Desktop 270-P026 i3-7100T | :white_check_mark: | 18.07.13              | 100% Compatible         |
 | Dell Optiplex 990 i3 2100  | :white_check_mark: | 13.07.18              | 100% Compatible         |
 | Dell Optiplex 3020 micro i3 4150T       | :white_check_mark: | 13.07.18              | 100% Compatible       |
 | Intel NUC7i3BNK       | :white_check_mark: | 4.1              | BIOS 0036:OK / BIOS 0052:No temp probe       |
@@ -24,6 +25,7 @@ If you had any problem or any comment, put it in the note section too.
 # CPU
 | Name                | Status             | Recalbox version | Notes                                        |
 | :-----------------: | :----------------: | :--------------: | :------------------------------------------: |
+| Intel Core i3-7100T  | :white_check_mark: | 18.07.13               | Around 60 FPS for all console on x64 version with defaults parameters                                           |
 | Intel Core i5-6500  | :white_check_mark: | 4.1              |                                              |
 | Intel Core i3-7100U | :white_check_mark: | 4.1              |                                              |
 | Intel Core i5-7500  | :white_check_mark: | 4.1              |                                              |
@@ -56,6 +58,7 @@ Please keep in mind a GPU driver is not enough, the kernel must also be able to 
 
 | GPU Nvidia            | Status             | Recalbox version | Notes                                        | 
 | :-------------------- | :----------------: | :--------------: | :------------------------------------------: |
+| NVIDIA GeForce GTX 1050Ti | :x: | 18.07.13              | Not working (menu is very slow and unplayable) |
 | NVIDIA GeForce GTX 750         | :white_check_mark: | 4.1              |                                              |
 | NVIDIA Zotac GeForce GTX 980        | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters |
 | NVIDIA GeForce GT1030 | :x: | 4.1              | Not working (menu is very slow and unplayable) |
