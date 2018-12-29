@@ -32,6 +32,7 @@ liste la compatibilité des romsets arcade pour recalboxOS
     
 ### Utilitaires pour gérer vos roms en local sur votre PC :   
 
+* [Skraper - Scappez vos roms en FR](https://www.skraper.net/) : Skraper est un outil vous permettant de scraper vos répertoires de roms. Il est basé sur le site screenscraper.fr et est disponible Windows et linux.   
 * [Universal XML Scraper – Scrappez vos roms en FR](https://forum.recalbox.com/topic/2274/soft-universal-xml-scraper-scrappez-vos-roms-depuis-windows-scrape-your-roms-from-windows/) : Universal XML Scraper vous permet de Scraper vos répertoires de roms simplement en se basant sur le site screenscraper.fr qui est une base de données FR  (local) 
 * [Universal XML Editor – Éditez simplement vos fichiers xml](https://github.com/Universal-Rom-Tools/Universal-XML-Editor/releases)   (local)
 * [Universal ROM Cleaner – Nettoyez vos romset d'un clic](https://forum.recalbox.com/topic/2344/soft-universal-rom-cleaner-nettoyez-vos-romset-d-une-main-clean-your-romset-with-one-hand/46)   (local)
