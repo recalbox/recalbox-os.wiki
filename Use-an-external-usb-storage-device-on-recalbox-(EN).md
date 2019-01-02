@@ -1,7 +1,7 @@
 You can easily use an external USB storage device to stock your roms, user data etc...
 
 # Introduction
-* First you must use a storage device (usb key, HDD with its own external power supply etc...) using one of these file system : **FAT32** , EXT4 or NTFS (the transfer rates may be low on NTS). Since version 4.1, you can use EXTFAT file system.
+* First you must use a storage device (usb key, HDD with its own external power supply etc...) using one of these file system : **FAT32** , EXT4 or NTFS (the transfer rates may be low on NTFS). Since version 4.1, you can use EXTFAT file system.
 Be sure to use a file system compatible with your PC's OS.
 _**The system won't format your device, only create new files on it.**_
 
