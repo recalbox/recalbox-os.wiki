@@ -19,6 +19,7 @@ INTERNAL
 DEV A80A-27A5 NO_NAME
 ```
 So my USB key 's name is NO_NAME, it's device id is A80A-27A5. Now i can sync it
+
 6. 
 ```
 # ./recalbox-sync.sh sync A80A-27A5
