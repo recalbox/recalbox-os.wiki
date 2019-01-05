@@ -157,7 +157,8 @@ But beware of counterfeits!
 | :--------------: | :--------------: | :--------------: | :--------------: |
 |Mayflash SEGA SATURN| :white_check_mark: | 4.0.0 | Need Usbhid |
 |Mayflash NES/SNES  | :white_check_mark: | 4.0.0 | Need Usbhid | 
-|Mayflash N64   | :white_check_mark: | 4.0.0-dev | Analog stick not working | 
+|Mayflash N64   | :white_check_mark: | 4.0.0-dev | Analog stick not working |
+|[Mayflash PC052 Wii classic controller](https://www.amazon.fr/dp/B0089O4EB0?ref=yo_pop_ma_share)| :white_check_mark: | 4.1.0 | for wii classic, nes mini & snes mini controller |
 |Retrode | :white_check_mark: | 3.2.11 | Need Usbhid | 
 |[4nes4snes](http://www.raphnet.net/electronique/4nes4snes/index_en.php)| :white_check_mark: | 3.3.0 |
 | SFC/USB | :white_check_mark: | 4.0.0 | [Vendor](http://www.ebay.fr/itm/252576734267?_trksid=p2057872.m2749.l2649&ssPageName=STRK%3AMEBIDX%3AIT) | 
