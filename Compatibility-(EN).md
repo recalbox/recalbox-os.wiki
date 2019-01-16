@@ -265,6 +265,7 @@ But beware of counterfeits!
 | Generic RTL8188EUS | :x: | RTL8188EUS | 4.1 |
 | Netis WF2116 Wireless N300 Long-Range USB Adapter, Supports Windows, Mac OS, Linux, 5dBi High Gain Antennas, Free USB Cradle | :white_check_mark: | rtl8192cu | 4.1 | https://www.amazon.com/gp/product/B006THNH7Q
 | Ralink RT5370 Raspberry PI wifi adapter/ wifi dongle with soft AP function | :white_check_mark: | RT5370 | 4.1 | https://www.amazon.com/gp/product/B019XUDHFC
+| OURLiNK 600Mbps AC600 Dual Band USB WiFi Dongle | :x: | ????? | 4.1 | https://www.amazon.com/gp/product/B011T5IF06
 
 ### Self-powered USB Hub
 | Device | Status | Comment|
