@@ -262,6 +262,9 @@ But beware of counterfeits!
 | TP-Link TL-WN725N Nano WiFi N 150 Mbps | :white_check_mark: | |v4.1 - rpi2B|[amazon.fr](https://www.amazon.fr/gp/product/B008IFXQFU/ref=oh_aui_detailpage_o06_s00?ie=UTF8&psc=1??tag=httpwwwrecalb-21)
 | Wi-key 150 | :white_check_mark: | | |
 | Wi-Pi Wifi Dongle | :white_check_mark: | | |
+| Generic RTL8188EUS | :x: | RTL8188EUS | 4.1 |
+| Netis WF2116 Wireless N300 Long-Range USB Adapter, Supports Windows, Mac OS, Linux, 5dBi High Gain Antennas, Free USB Cradle | :white_check_mark: | rtl8192cu | 4.1 | https://www.amazon.com/gp/product/B006THNH7Q
+| Ralink RT5370 Raspberry PI wifi adapter/ wifi dongle with soft AP function | :white_check_mark: | RT5370 | 4.1 | https://www.amazon.com/gp/product/B019XUDHFC
 
 ### Self-powered USB Hub
 | Device | Status | Comment|
