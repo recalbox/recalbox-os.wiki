@@ -66,6 +66,8 @@ d3a44ba7d42a74d3ac58cb9c14c6a5ca  STBIOS.bin
 - PCENGINE CD :
 ff1a674273fe3540ccef576376407d1d  syscard3.pce
 
+- NEC PC-FX : 
+08e36edbea28a017f79f8d4f7ff9b6d7  pcfx.rom
 
 - MSX :
 d6dedca1112ddfda94cc9b2e426b818b  CARTS.SHA
