@@ -18,4 +18,4 @@
 
 We invite all volunteers (with the good set in no-intro) to contact the Netplay Staff on Discord !!! Thanks to the future testers !!!!
 
-Table link: https://docs.google.com/spreadsheets/d/1KWvi64hQzGP_RdI-j1x-6k_rkUyftqUcCT0bvxlLlw8/
+**Table link:** https://docs.google.com/spreadsheets/d/1KWvi64hQzGP_RdI-j1x-6k_rkUyftqUcCT0bvxlLlw8/
