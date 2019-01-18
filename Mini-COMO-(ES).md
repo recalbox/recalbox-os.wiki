@@ -3,6 +3,10 @@ Estos trucos no aparecen en el [[manual|Manual-(ES)]] ya que no son necesarios p
 
 Mientras los traducimos la lista también enlaza a los artículos en inglés.
 
+#### Netplay
+- [[Guía de Netplay | Guía de Netplay (ES)]]
+- [[Roms compatible | Roms compatible (ES)]]
+
 #### Juegos
 - [[Configuración de Shaders|Shaders-configuration-(ES)]]
 - [[Add arcade games on recalbox|Add-arcade-games-(EN)]]
