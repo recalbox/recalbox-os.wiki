@@ -1,4 +1,4 @@
-### Version 18.06.27 - Stable  
+### Version 19.0X.XX Dev - Beta  
 
 see the legend below
 
@@ -8,16 +8,22 @@ see the legend below
 | Advance Mame | :white_check_mark: | :white_check_mark:  | :white_check_mark: | :x: | :x: | :x: | :x: |
 | Amiga 1200 | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: | :x: | :x: |
 | Amiga 600 | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: | :x: | :x: |
+| Amiga CD32 | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: | :x: | :x: |
 | Amstrad cpc | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Apple II | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: |
 | Atari 2600 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| Atari 5200 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Atari 7800 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| Atari 800 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| Atari Jaguar | :x: | :x: | :x: | :x: | :x: | :white_check_mark: | :white_check_mark: |
 | Atari ST | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| Bandai SuFami Turbo | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | CaveStory | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | ColecoVision | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Commodore 64 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Daphne | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Dreamcast | :x: | :x: | :snail: :up: | :white_check_mark: | :x: | :question: *3 | :white_check_mark: *3 |
+| Fairchild Channel F | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | FDS (Famicom Disk System) | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Final Burn Alpha | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Game & Watch | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
@@ -30,15 +36,21 @@ see the legend below
 | Lynx | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Mame | :white_check_mark: :up: *1 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Master System | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| Mattel Intellivision | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Megadrive | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| MGT SAM Coupé | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Moonlight | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: | :question: | :question: |
 | MSX 1-2-2+ | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | MSX1 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | MSX2+ | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| NEC PC-98 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| NEC PC-FX | :x: | :x: | :x: | :white_check_mark: | :x: | :white_check_mark: | :white_check_mark: |
 | Neo Geo | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| Neo Geo CD | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Neo Geo Pocket B&W | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Neo Geo Pocket Color | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | NES | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| Nintendo 3DS | :x: | :x:  | :x: | :x: | :x: | :x: | :white_check_mark: *4 |
 | Nintendo DS | :x: | :x:  | :x: | :x: | :x: | :white_check_mark: | :white_check_mark: |
 | Nintendo 64 | :x: | :white_check_mark: :up: :last_quarter_moon: | :white_check_mark: :last_quarter_moon: | :white_check_mark: | :white_check_mark:  | :white_check_mark: | :white_check_mark: |
 | Odyssey 2 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
@@ -47,13 +59,20 @@ see the legend below
 | PC Engine CD | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Playstation | :snail: :up: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Playstation portable | :x: | :x: | :snail: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| Pokémon Mini | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| Ports | :x: | :x: | :x: | :x: | :x: | :x: | :x: |
 | PR Boom | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| Sammy Atomiswave | :x: | :x: | :x: | :white_check_mark: | :x: | :white_check_mark: | :white_check_mark: |
+| Satellaview | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Scumm VM | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| Sega 32 X | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| Sega 32X | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Sega CD | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| Sega NAOMI | :x: | :x: | :x: | :white_check_mark: | :x: | :white_check_mark: | :white_check_mark: |
+| Sega Saturn | :x: | :x: | :x: | :white_check_mark: | :x: | :white_check_mark: | :white_check_mark: |
 | Sega SG 1000 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Super Nintendo | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Supergrafx | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| Tangerine Oric | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Thomson TO + MO | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Vectrex | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Virtual Boy | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
@@ -88,3 +107,5 @@ see the legend below
 *2 : On TV HDMI 1 only
 
 *3 : Requires an OpenGL >=3.1 GPU (`DISPLAY=:0.0 glxinfo | grep "OpenGL version string:"`)
+
+*4 : Requires an OpenGL >=3.3 GPU (`DISPLAY=:0.0 glxinfo | grep "OpenGL version string:"`)
