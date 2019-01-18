@@ -1,6 +1,6 @@
 ***
 
-# Mesa compatible con Netplay Roma
+# Mesa compatible con Netplay Roms
 ***
 
  Esta tabla de roms compatibles en Netplay se ha configurado con descripciones de Roma No-Intro:
