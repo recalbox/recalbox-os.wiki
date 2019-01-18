@@ -3,7 +3,7 @@
 # Mesa compatible con Netplay Roms
 ***
 
- Esta tabla de roms compatibles en Netplay se ha configurado con descripciones de Roma No-Intro:
+ Esta tabla de roms compatibles en Netplay se ha configurado con descripciones de Rom No-Intro:
 * el nombre de los romaníes
 * su CRC
 * si es compatible con Netplay
