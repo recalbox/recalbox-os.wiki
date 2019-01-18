@@ -14,7 +14,7 @@
 * the remarks noted in games
 * The cross in Fixed means that the Rom is checked and locked.
 
-** These lists are under construction! **
+**These lists are under construction!**
 
 We invite all volunteers (with the good set in no-intro) to contact the Netplay Staff on Discord !!! Thanks to the future testers !!!!
 
