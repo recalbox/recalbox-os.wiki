@@ -14,7 +14,7 @@
 * Los comentarios anotados en los juegos.
 * La cruz en Fijo significa que la Rom está marcada y bloqueada.
 
-** ¡Estas listas están en construcción! **
+**¡Estas listas están en construcción!**
 
 Invitamos a todos los voluntarios (con el buen conjunto en no intro) a contactar al Personal de Netplay en Discord. Gracias a los futuros probadores !!!!
 
