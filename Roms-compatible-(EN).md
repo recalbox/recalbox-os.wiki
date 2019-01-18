@@ -9,10 +9,10 @@
 * if it is Netplay compatible
 * Number of players
 * the Core to use
-* The Type of Multi-Players
+* the Type of Multi-Players
 * Retroachievements
 * the remarks noted in games
-* The cross in Fixed means that the Rom is checked and locked.
+* the cross in Fixed means that the Rom is checked and locked.
 
 **These lists are under construction!**
 
