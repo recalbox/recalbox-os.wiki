@@ -9,7 +9,7 @@ The netplay is a retroarch feature that allows multiplayer networking with some 
 **Recommendations:**
 * Use roms from No-Intro romsets for console games (dumps closer to original games and compatibility chart by available rom)
 * Connect your machine to RJ45 ethernet cable (a wifi connection is much less stable)
-* If you use a Raspberry Pi 2, Pi 3-b and Pi3-b + an overclock (at 1300 MHz) is advised to see mandatory.
+* If you use a Raspberry Pi2, Pi3-b and Pi3-b + an overclock (at 1300 MHz) is advised to see mandatory.
 * For x86-64 (64bit), x86 (32bit) and Odroid versions the overclock is not necessary.
 * Have a box that manages the UPNP or open its port manually.
 
@@ -187,7 +187,7 @@ However this will have an impact on the speed at which the data synchronize and 
 ## **C- Configuring your nickname**
 We advise you to put the same nickname as on Discord in order to find your way more easily.
 
-    MenuStation Emulation> Game Options / Netplay Options> Nickname
+    EmulationStation Menu> Game Options / Netplay Options> Nickname
 **Enter your username**
 
 
@@ -229,11 +229,11 @@ For each game, you will have information:
 
 ***
 
-# **V- Netplay Compatible Roma Table (To be verified)**
+# **V- Netplay Compatible Rom Table (To be verified)**
 ***
 
  This table of compatible roms in Netplay has been set up with descriptions of Roma No-Intro:
-*the name of the Roma
+*the name of the Rom
 *his CRC
 *if it is Netplay compatible
 *Number of players
