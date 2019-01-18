@@ -18,4 +18,4 @@
 
 Invitamos a todos los voluntarios (con el buen conjunto en no intro) a contactar al Personal de Netplay en Discord. Gracias a los futuros probadores !!!!
 
-Enlace de tabla: https://docs.google.com/spreadsheets/d/1KWvi64hQzGP_RdI-j1x-6k_rkUyftqUcCT0bvxlLlw8/
+**Enlace de tabla:** https://docs.google.com/spreadsheets/d/1KWvi64hQzGP_RdI-j1x-6k_rkUyftqUcCT0bvxlLlw8/
