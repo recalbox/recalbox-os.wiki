@@ -4,6 +4,10 @@ The tricks beside do not appear in the Manual because they are not to be used by
 ### Before starting
 - [[Recalbox toolbox |toolbox (EN)]]
 
+#### Netplay
+- [[Netplay Guide|Netplay Guide-(EN)]]
+- [[Les Roms compatibles | Roms compatible-(EN)]]
+
 #### Games
 - [[Netplay Guide|Netplay Guide-(EN)]]
 - [[Shaders configuration|Shaders-configuration-(EN)]]
