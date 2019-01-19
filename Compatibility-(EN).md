@@ -23,6 +23,7 @@ But beware of counterfeits!
 | Kingston SDCS/64GBSP Micro SD SDXC C10 UHS-I 64Go | :white_check_mark: | Rasp. Pi3 B - RecalboxOS 18.07.13 | 58 GB free for games| 
 | LD MicroSD1 XC I / 64GB| :white_check_mark: |Recalbox 18.06.27/RPi 3B| 64GB   
 | Lexar 633x UHC-i 16 GB | :x: | 
+| Philips Class10 microSDHC Card 32GB | :x: |
 | PNY Elite microSDXC CARD 64GB Class-10 UHS-I | :white_check_mark: | v18.04.20 | 56Gb free for games |   
 | PNY Elite microSDXC CARD 128GB | :white_check_mark: | v4.0 final | 106gb |     
 | QUMOX 64GB MICRO SD MEMORY CARD CLASS 10 UHS-I | :white_check_mark: |
