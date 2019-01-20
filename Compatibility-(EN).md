@@ -75,7 +75,7 @@ But beware of counterfeits!
 | Logitech Precision Gamepad (USB) | :white_check_mark: | v4.0.0-beta4 | 
 | MadCatz wireless FightPad for PlayStation 3 (with 2.4GHz RF USB dongle) | :white_check_mark: | | 
 | NGS Maverick PS3/PC | :white_check_mark: | | 
-| NVidia Shield 2017 controller (USB)| :x: | | Works fine in ES but only after a while to launch a game.
+| Nvidia Shield 2017 controller (USB)| :x: | | Works fine in ES but only after a while after launch a game.
 | Official Wii Classic Controller Pro w/ Mayflash USB Converter | :white_check_mark: | | 
 | Official GameCube Classic Controller w/ Mayflash GameCube Controller Adapter for PC USB  | :white_check_mark: | | 
 | Orange Controller (Big Ben BB5033, with 2.4GHz RF USB dongle) | :white_check_mark: | v17.11.10.2 | [Vendor](https://boutique.orange.fr/accessoires/Manette-GAMER-de-jeu-fil) | 
