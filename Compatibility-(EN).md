@@ -75,6 +75,7 @@ But beware of counterfeits!
 | Logitech Precision Gamepad (USB) | :white_check_mark: | v4.0.0-beta4 | 
 | MadCatz wireless FightPad for PlayStation 3 (with 2.4GHz RF USB dongle) | :white_check_mark: | | 
 | NGS Maverick PS3/PC | :white_check_mark: | | 
+| NVidia Shield 2017 controller (USB)| :x: | | Works fine in ES but only after a while to launch a game.
 | Official Wii Classic Controller Pro w/ Mayflash USB Converter | :white_check_mark: | | 
 | Official GameCube Classic Controller w/ Mayflash GameCube Controller Adapter for PC USB  | :white_check_mark: | | 
 | Orange Controller (Big Ben BB5033, with 2.4GHz RF USB dongle) | :white_check_mark: | v17.11.10.2 | [Vendor](https://boutique.orange.fr/accessoires/Manette-GAMER-de-jeu-fil) | 
@@ -134,6 +135,7 @@ But beware of counterfeits!
 | LIONCAST arcade fighting stick for PS2, PS3, PC | :white_check_mark: | | 
 | MadCatz Fightstick TE-S for PS3 | :white_check_mark: | 4.0.0-beta1 | All buttons including home and turbo functional.
 | MadCatz Fightstick Alpha PS4 | :white_check_mark: | 4.0.0-beta3 |
+| MadCatz Arcade Fightstick Street Fighter IV SE for Xbox 360 | :white_check_mark: | |All buttons including home, stick switch and turbo are functionals.
 | MadCatz Arcade Fightstick Tournament Edition 2 PS3/PS4 | :white_check_mark: | 4.0.0-beta6 |
 | MAYFLASH XBOX 360 / PS3 / PC Arcade Fighting Stick V2 | :white_check_mark: | | 
 | Mayflash PS2 PS3 PC USB Universal Arcade Fighting Stick | :white_check_mark: | | 
@@ -149,6 +151,7 @@ But beware of counterfeits!
 | HORI Fighting Stick MINI 3 for PS3 | :white_check_mark: | |
 | HORI Fighting Stick MINI 4 for PS3,PS4 | :white_check_mark: | | 
 | HORI Real Arcade Pro. 4 Kai for PS3,PS4 | :white_check_mark: | | 
+| HORI Wireless Arcade Stick Tekken 6 PS3 | :white_check_mark: | |
 | JLF-TP-8YT (Sanwa) Arcade Joystick | :white_check_mark: | |
 | Pushbutton SL-CV | :white_check_mark: | |
 | Halo Button | :white_check_mark: | |   
