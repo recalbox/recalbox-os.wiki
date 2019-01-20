@@ -55,8 +55,7 @@ Selectionner le fichier *.CUE
 Puis appuyer sur ENTER OU clic droit choisir monter pour créer le lecteur virtuel.   
    
 <a href="http://www.zimagez.com/zimage/016019fe576eac96b7407f56bb49a612c9.php" target="_blank" title="monter une image"><img src="http://www.zimagez.com/miniature/016019fe576eac96b7407f56bb49a612c9.png" alt="monter une image" /></a>
-
-2. Télécharger <a href="http://www.digital-digest.com/software/download.php?sid=470&amp;ssid=0&amp;did=1">Imgburn </a>
+<a href="http://www.imgburn.com">ImgBurn</a>
 Técharger le fichier de langue en français en cliquant sur <a href="http://download.imgburn.com/translations/french.zip">le lien</a>   
 Installer le logiciel   
 Dézipper le fichier de langue et le placer dans le dossier Programes Files(x86)/imgburn/languages   
