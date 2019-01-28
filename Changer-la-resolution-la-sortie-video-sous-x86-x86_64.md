@@ -18,8 +18,6 @@ Ce sera le fichier que nous allons éditer.
 
 dans votre terminal ssh taper a la suite.
 
-`export DISPLAY=:0`
-
 `xrandr`
 
 ce qui vous donne comme résultat les sortie vidéo disponible et leur résolutions 
@@ -73,6 +71,7 @@ xset s off
 # to disable a video output (multi-screen setup) and prevent ES to be stretcht on all screens, 
 # uncomment the line below, and replace output_name by the output that you want disable on ES startup (ex: HDMI-0)
 # xrandr --output output_name --off
+
 xrandr --output eDP-1 --mode 1280x1024
 
 # auto hide cursor each 5 sec of inactivity
@@ -130,6 +129,7 @@ xset s off
 # to disable a video output (multi-screen setup) and prevent ES to be stretcht on all screens, 
 # uncomment the line below, and replace output_name by the output that you want disable on ES startup (ex: HDMI-0)
 # xrandr --output output_name --off
+
 xrandr --output HDMI-1 --mode 1920x1080
 
 # auto hide cursor each 5 sec of inactivity
@@ -142,3 +142,22 @@ export LC_ALL="${settings_lang}.UTF-8"
 # without windowed, time must be sleeped to wait that matchbox ended to initialize :-(
 exec emulationstation --windowed
 ```
+# exemples de configuration
+
+écran interne (eDP-1) désactiver et sortie externe (HDMI-1) activer:
+`xrandr --output HDMI-1 --mode 1920x1080 --output eDP-1 --off`
+
+écran interne (eDP-1) activer et sortie externe (HDMI-1) activer en mode écran duplique :
+`xrandr --output eDP-1 --mode 1366x768 --scale 1x1 --output HDMI-1 --same-as eDP-1`
+
+attention ces exemples ne fonctionnerons pas forcement bien sur votre écran pour cela `xrandr` possèdes une option ''--scale'' pour ajuster l'affichage sur les deux écrans
+
+ Connaître la valeur a renseigner pour ``--scale``:
+
+sortie `eDP-1` 1366x768
+sortie `HDMI-1` 1920x1080
+1920 ÷ 1366 = 1.4056
+1080 ÷ 768 = 1,40625
+
+`xrandr --output eDP-1 --mode 1366x768 --scale 1x1 --output HDMI-1 --same-as eDP-1 --scale 1.4056x1.4062`
+ 
