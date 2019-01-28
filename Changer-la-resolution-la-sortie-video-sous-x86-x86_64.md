@@ -145,19 +145,29 @@ exec emulationstation --windowed
 # exemples de configuration
 
 écran interne (eDP-1) désactiver et sortie externe (HDMI-1) activer:
+
 `xrandr --output HDMI-1 --mode 1920x1080 --output eDP-1 --off`
 
 écran interne (eDP-1) activer et sortie externe (HDMI-1) activer en mode écran duplique :
+
 `xrandr --output eDP-1 --mode 1366x768 --scale 1x1 --output HDMI-1 --same-as eDP-1`
 
 attention ces exemples ne fonctionnerons pas forcement bien sur votre écran pour cela `xrandr` possèdes une option ''--scale'' pour ajuster l'affichage sur les deux écrans
 
  Connaître la valeur a renseigner pour ``--scale``:
 
-sortie `eDP-1` 1366x768
-sortie `HDMI-1` 1920x1080
+`eDP-1` 1366x768
+
+`HDMI-1` 1920x1080
+
 1920 ÷ 1366 = 1.4056
+
 1080 ÷ 768 = 1,40625
 
 `xrandr --output eDP-1 --mode 1366x768 --scale 1x1 --output HDMI-1 --same-as eDP-1 --scale 1.4056x1.4062`
+
+# plus d'info 
+
+https://doc.ubuntu-fr.org/xrandr
+
  
