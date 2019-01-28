@@ -14,14 +14,15 @@ Ce sera le fichier que nous allons éditer.
 
 `/recalbox/share/system/.xinitrc`.
 
-* connaitre les sorties video disponible sur votre machine:
+# Connaître les sorties vidéo disponible:
+
 dans votre terminal ssh taper a la suite.
 
 `export DISPLAY=:0`
 
 `xrandr`
 
-ce qui vous donne comme resultat les sortie video disponible et leur resolutions 
+ce qui vous donne comme résultat les sortie vidéo disponible et leur résolutions 
 exemple:
 
 ```Screen 0: minimum 320 x 200, current 1366 x 768, maximum 8192 x 8192
@@ -40,8 +41,9 @@ HDMI-1 disconnected (normal left inverted right x axis y axis)
 DP-1 disconnected (normal left inverted right x axis y axis)
 ```
   
-* changer la resolution. 
-  une fois votre resolution choisi ajoutez ceci à /recalbox/share/system/.xinitrc  
+# Changer la résolution:
+ 
+  une fois votre résolution choisi ajoutez ceci à /recalbox/share/system/.xinitrc  
 
 ``xrandr --output eDP-1 --mode 1280x1024``
 
@@ -83,7 +85,8 @@ export LC_ALL="${settings_lang}.UTF-8"
 # without windowed, time must be sleeped to wait that matchbox ended to initialize :-(
 exec emulationstation --windowed
 ```
-*changer de sortie vidéo 
+# Changer de sortie vidéo: 
+
 choisissez votre sortie parmi celles connu grace a la commande `xrandr` taper juste avant
 
  ```
