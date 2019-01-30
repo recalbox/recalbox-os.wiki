@@ -80,10 +80,11 @@ Vous pouvez ensuite débrancher l’alimentation dès que l’écran est en veil
 Les contrôleurs _PS3 Dualshock_ et _Xbox 360_ sont supportés en mode « sans fil ». De nombreux contrôleurs **USB** et **Bluetooth** sont également supportés. Pour plus d'informations, regardez la [liste des périphériques compatibles.](https://github.com/digitalLumberjack/recalbox-os/wiki/Compatibility-%28EN%29)
 
 #### <a name='ps3controllers'></a>1 – Manettes PS3
-Vous devez posséder un dongle bluetooth pour utiliser une manette sans fil PS3.
+Vous devez posséder un dongle bluetooth pour utiliser une manette sans fil PS3 (avant Recalbox 4.1).
 Il vous est impossible de recharger votre manette via le Rpi, vous devez donc les recharger en utilisant directement l'alimentation USB.
-Ne branchez votre manette sur votre recalbox **uniquement** pour l'associer à cette dernière.
+Branchez votre manette sur votre recalbox **uniquement** pour l'associer à cette dernière.
 Afin d'associer une _manette PS3_, branchez la sur votre recalbox et **attendez 10 secondes**. Ce délai passé, vous pouvez alors la débrancher et appuyer sur le bouton Home.
+Si cela ne fonctionne pas, vous pouvez aussi essayer d'éteindre votre système, puis brancher votre manette en USB et redémarrer, **attendez 10 secondes** et poursuivez comme indiqué ci-dessus.
 
 Concernant les copies asiatiques de manettes PS3 dualshock 3 (GASIA or SHANWAN) regardez [[Pilotes des manettes PS3|PS3-controllers-drivers-(FR)]]
 
@@ -358,7 +359,7 @@ Les manettes sont dorénavant supportées dans Kodi. Mais si vous préférez, vo
 ### <a name='trouble-controllers'></a>A - Manettes :
 
 - La manette PS3 clignote mais ne se synchronise pas
-Branchez la manette et attendez 10 secondes. Débranchez alors la manette, et appuyez sur le bouton HOME.
+Branchez la manette et attendez 10 secondes. Débranchez alors la manette, et appuyez sur le bouton HOME. 
 
 - La manette PS3 semble morte
 Il faut réinitialiser la manette. Utilisez un trombone pour appuyer sur le bouton situé derrière la manette, à l'intérieur du petit trou, à droite de la vis du milieu. 
