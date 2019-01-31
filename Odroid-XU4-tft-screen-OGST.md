@@ -35,7 +35,7 @@ After a Recalbox system update, you may have to do a re-installation. If you mad
 # Some Information about how it works
 
 * At system boot, the `/recalbox/share/system/custom.sh` script is ran (via the `/etc/init.d/S99custom` startup script) with the `start` argument to initialize the TFT screen and display the default logo.
-* When a game (or Kodi) is started, the modified emulator launcher `/usr/lib/python2.7/site-packages/configgen/emulatorlauncher.pyc` run the `custom.sh` script with the launched emulator name as argument and display the coresponding logo to the TFT screen.
+* When a game (or Kodi) is started, the modified emulator launcher `/usr/lib/python2.7/site-packages/configgen/emulatorlauncher.pyc` run the `custom.sh` script with the launched emulator name as argument, displaying the coresponding logo to the TFT screen.
 * The `custom.sh` script continues to run silently in backgroung the time the emulator is in process (the time python / emulatorlauncher process exists), waiting and watching the process stop.
 * Once the emulator is stopped the `custom.sh` script display back the default logo.
 
