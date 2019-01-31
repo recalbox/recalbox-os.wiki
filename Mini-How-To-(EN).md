@@ -146,3 +146,4 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Debug corruption partition | Debug-corruption-partition-(EN)]]
 - [[Copy roms from a Computer to the SD Card using an USB Stick (or External Hard Drive) | Copy-roms-from-a-Computer-to-the-SD-Card-using-an-USB-Stick-(or-External-Hard-Drive)-(EN)]]
 - [[Odroid XU4 - ignore HDMI CEC|Odroid XU4 ignore HDMI CEC]]
+- [[Odroid XU4 - tft screen OGST support |Odroid XU4 tft screen OGST]]
