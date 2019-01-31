@@ -1,4 +1,4 @@
-This integration method is temporary, waiting for the full support of the OGST case in Recalbox. A great thanks to  [littlebalup](https://forum.recalbox.com/uid/32680).
+This integration method is temporary, waiting for the full support of the OGST case in Recalbox. A great thanks to  [littlebalup](https://forum.recalbox.com/uid/32680) for his work.
 
 # What is OGST
 
