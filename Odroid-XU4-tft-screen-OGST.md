@@ -50,10 +50,13 @@ After a Recalbox system update, you may have to do a re-installation. If you mad
 
 
 # Contributed work
-##Some test with specific RB intro videos
+## Some tests with specific RB intro videos
 [Related thread on Recalbox forum (french)](https://forum.recalbox.com/topic/14391/ogst-odroid-n64-case)
 
 [![OGST Tft Screen Support Recalbox ](http://img.youtube.com/vi/ZXZSbX--2xg/0.jpg)](http://www.youtube.com/watch?v=ZXZSbX--2xg)
 
 https://youtu.be/ZXZSbX--2xg
 
+## Videos in 320x240 format
+Download this archive, and replace the default with the one you like :)
+https://mega.nz/#!Kp8BkYoD!SAeq9xcDUX4po_Xmhed_KypmycQ8iQRS1SZI9vBRb3Q
