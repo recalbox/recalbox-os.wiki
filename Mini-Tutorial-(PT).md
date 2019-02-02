@@ -5,7 +5,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 
 
 #### Netplay
-- [[Netplay Guide|Netplay Guide-(PT)]]
+- [[Guia Netplay|Guia Netplay-(PT)]]
 - [[Roms compatible | Roms compatible-(PT)]]
 
 #### Games
