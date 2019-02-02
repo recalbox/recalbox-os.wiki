@@ -18,7 +18,7 @@ With Ⓡ _= Right trigger = TR_, Ⓛ _= Left trigger = TL_ and Ⓗ _= HK = Hotke
 
 On RPI B+, RPI2 and RPi3 you must connect your buttons as specified by this pinout :  
 
-![rpi2 pinout](https://www.dropbox.com/s/cxxl8fghke7xo4j/mk_joystick_arcade_GPIOsb%2B-hk-V2.jpg?raw=1)
+![rpi2 pinout](https://github.com/recalbox/mk_arcade_joystick_rpi/raw/master/wiki/images/mk_joystick_arcade_GPIOsb+.png)
 
 **NB: The bottom of the picture is where are USB ports on the Pi.**
 
