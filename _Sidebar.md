@@ -58,7 +58,7 @@
 - [[Compilación y modificaciones|Compilación-y-modificaciones-(ES)]]
 - [[Reportar errores|Reportar-errores-(ES)]]
 - [[Traducción|Traducción-(ES)]]
-- [[Mini COMO|Mini-COMO-(ES)]]
+- [[Mini Tutoriales|Mini-Tutoriales-(ES)]]
 - [[Periféricos compatibles|Compatibility-(EN)]]
 - [[Créditos|Créditos-(ES)]]
 
@@ -72,7 +72,7 @@
 - [[Compilação & Modificações|Compilação-e-Modificações-(PT)]]
 - [[Reportar bugs|Reportar-bugs-(PT)]]
 - [[Tradução|Tradução-(PT)]]
-- [[Mini-Tutorial|Mini-Tutorial-(PT)]]
+- [[Mini-Tutoriais|Mini-Tutoriais-(PT)]]
 - [[Periféricos Compatíveis|Compatibility-(EN)]]
 - [[Créditos|Créditos-(PT)]]
 
