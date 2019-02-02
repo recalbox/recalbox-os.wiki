@@ -58,7 +58,7 @@
 - [[Compilación y modificaciones|Compilación-y-modificaciones-(ES)]]
 - [[Reportar errores|Reportar-errores-(ES)]]
 - [[Traducción|Traducción-(ES)]]
-- [[Mini Tutoriales|Mini-Tutoriales-(ES)]]
+- [[Mini Como|Mini Como-(ES)]]
 - [[Periféricos compatibles|Compatibility-(EN)]]
 - [[Créditos|Créditos-(ES)]]
 
