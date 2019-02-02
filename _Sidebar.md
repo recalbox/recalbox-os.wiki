@@ -70,6 +70,7 @@
 - [[Emuladores|Emuladores-(PT)]]
 - [[recalboxOS detalhado|recalboxOS-detalhado-(PT)]]
 - [[Compilação & Modificações|Compilação-e-Modificações-(PT)]]
+- [[Guia Netplay|Guia-Netplay-(PT)]]
 - [[Reportar bugs|Reportar-bugs-(PT)]]
 - [[Tradução|Tradução-(PT)]]
 - [[Periféricos Compatíveis|Compatibility-(EN)]]
