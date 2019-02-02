@@ -143,7 +143,7 @@ Note: Some programs can hasher and scrapper at the same time.
 ***
 
 ## **A- The Relay Server**
-Yes :
+If :
 * your router does not support the UPnP protocol (open and close ports automatically)
 * you can not open your ports
 * you have a doubt
