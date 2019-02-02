@@ -73,7 +73,8 @@
 - [[Guia Netplay|Guia-Netplay-(PT)]]
 - [[Reportar bugs|Reportar-bugs-(PT)]]
 - [[Tradução|Tradução-(PT)]]
-- [[Mini Tutorial-(PT)]]
+- [[TMini-Tutorial-(PT)]]
+- [[Mini-Tutorial|Mini-Tutorial-(PT)]]
 - [[Periféricos Compatíveis|Compatibility-(EN)]]
 - [[Créditos|Créditos-(PT)]]
 
