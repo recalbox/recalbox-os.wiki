@@ -72,7 +72,7 @@
 - [[Compilação & Modificações|Compilação-e-Modificações-(PT)]]
 - [[Reportar bugs|Reportar-bugs-(PT)]]
 - [[Tradução|Tradução-(PT)]]
-- [[Mini-Tutorial|Mini-Tutorial-(PT)]]
+- [[Mini-Tutoriais|Mini-Tutoriais-(PT)]]
 - [[Periféricos Compatíveis|Compatibility-(EN)]]
 - [[Créditos|Créditos-(PT)]]
 
