@@ -10,7 +10,7 @@ Questi contenuti non compaiono nel [manuale] (https://github.com/recalbox/recalb
 Non dimenticare di aggiungere la lingua tra parentesi alla fine del titolo della pagina: (FR) o (EN) ecc ...
 
 ### Prima di iniziare
-- [[Elenco delle utilità necessarie | toolsbox (IT)]]
+- [[Elenco delle utilità necessarie | Elenco delle utilità necessarie (IT)]]
 
 #### Netplay
 - [[Guida Netplay | Guida Netplay- (IT)]]
