@@ -4,6 +4,10 @@ Die folgenden Tipps erscheinen nicht in der offiziellen Anleitung, da sie für d
 ### Vor dem Start
 - [[recalbox Toolbox |Toolbox-(DE)]]
 
+### Netplay
+- [[Netplay-Anleitung | Netplay-Anleitung- (DE)]]
+- [[Die roms kompatibel | Die roms kompatibel- (FR)]]
+
 ### Spiele
 - [[Shader-Konfiguration|Shader-Konfiguration-(DE)]]
 - [[Einfache Arcade auf der recalbox|Einfache-Arcade-auf-der-recalbox-(DE)]]
