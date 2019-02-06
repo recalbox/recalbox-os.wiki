@@ -6,7 +6,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 
 #### Netplay
 - [[Netplay Guide|Netplay Guide-(EN)]]
-- [[Roms compatible | Roms compatible-(EN)]]
+- [[Roms compatible|Roms compatible-(EN)]]
 
 #### Games
 - [[Shaders configuration|Shaders-configuration-(EN)]]
