@@ -4,7 +4,7 @@
 ***
 
  Esta tabla de roms compatibles en Netplay se ha configurado con descripciones de Rom No-Intro:
-* el nombre de los romaníes
+* el nombre de los roms
 * su CRC
 * si es compatible con Netplay
 * Número de jugadores
