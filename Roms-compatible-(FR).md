@@ -3,7 +3,7 @@
 # Tableau des Roms compatibles Netplay 
 ***
 
- Ce tableau des roms compatibles en Netplay a été mis en place avec les descriptions des Roms *No-Intro*:
+ Ce tableau des roms **No-Intro** compatibles en Netplay a été mis en place avec ces descriptions :
 * Le Nom de la Rom
 * Son CRC
 * Si elle est Compatible Netplay
