@@ -1,35 +1,37 @@
 Aqui está a lista de mini tutoriais.
 As dicas ao lado não aparecem no Manual porque não devem ser usados pela maioria de nós
 
-### Before starting
+
+### Antes de começar
 
 
 #### Netplay
 - [[Guia Netplay|Guia Netplay-(PT)]]
 - [[Roms compatible | Roms compatible-(PT)]]
 
+
 #### Games
 
 
-#### Emulators
+#### Emuladores
 
 
-#### Audio / Video
+#### Áudio vídeo
 
 
 #### Controllers
 
 
-#### Filesystem
+#### Sistema de arquivo
 
 
-#### Network 
+#### Network
 
 
-#### Troubleshooting Information
+#### Informações sobre solução
  
 
-#### FrontEnd (EmulationStation/RetroArch) customization
+#### FrontEnd (EmulationStation / RetroArch) personalização
 
 
-#### Others
+#### Outras
