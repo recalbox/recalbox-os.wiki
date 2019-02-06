@@ -8,8 +8,8 @@
 * Seu CRC
 * Se for compatível com o Netplay
 * Número de jogadores
-* o Core para usar
-* o tipo de multi-jogadores
+* O Core para usar
+* O tipo de multi-jogadores
 * Retroachievements
 * As observações anotadas nos jogos
 * A cruz em Fixo significa que o Rom é verificado e bloqueado.
