@@ -3,7 +3,7 @@ As dicas ao lado não aparecem no Manual porque não devem ser usados pela maior
 
 
 ### Antes de começar
-
+- [[Recalbox toolbox |toolbox (PT)]]
 
 #### Netplay
 - [[Guia Netplay|Guia Netplay-(PT)]]
