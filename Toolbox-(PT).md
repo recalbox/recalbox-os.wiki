@@ -26,7 +26,7 @@ Veja o tutorial [aqui] (https://github.com/recalbox/recalbox-os/wiki/Network-acc
    
 * [winmd5free] (http://www.winmd5.com/download/winmd5free.zip) [wiki] (https://github.com/recalbox/recalbox-os/wiki/Check-md5-checksum-%28FR% 29)
     
-### Videogames :
+### Arcades :
 
 * Listar [BestArcade4Recalbox] (https://docs.google.com/spreadsheets/d/1F5tBguhRxpj1AQcnDWF6AVSx4av_Gm3cDQedQB7IECk/edit)
 lista a compatibilidade de romsets Arcade para recalboxOS
