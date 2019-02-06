@@ -4,15 +4,15 @@
 ***
 
   Esta tabela de roms compatíveis no Netplay foi configurada com as descrições de Roma No-Intro:
-* o nome do Rom
-* seu CRC
-* se for compatível com o Netplay
+* O nome do Rom
+* Seu CRC
+* Se for compatível com o Netplay
 * Número de jogadores
 * o Core para usar
 * o tipo de multi-jogadores
 * Retroachievements
-* as observações anotadas nos jogos
-* a cruz em Fixo significa que o Rom é verificado e bloqueado.
+* As observações anotadas nos jogos
+* A cruz em Fixo significa que o Rom é verificado e bloqueado.
 
 **Estas listas estão em construção!**
 
