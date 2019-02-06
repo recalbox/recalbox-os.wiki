@@ -7,7 +7,7 @@ As dicas ao lado não aparecem no Manual porque não devem ser usados pela maior
 
 #### Netplay
 - [[Guia Netplay|Guia Netplay-(PT)]]
-- [[Roms compatible | Roms compatible-(PT)]]
+- [[Roms compatível|Roms compatível-(PT)]]
 
 
 #### Games
