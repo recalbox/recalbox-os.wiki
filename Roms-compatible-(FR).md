@@ -4,15 +4,15 @@
 ***
 
  Ce tableau des roms compatibles en Netplay a été mis en place avec les descriptions des Roms No-Intro:
-* le Nom de la Rom
-* son CRC
-* si elle est Compatible Netplay
-* le Nombre de joueurs
-* le Core à utiliser 
-* le Type de Multi-Joueurs
-* les Retroachievements
-* les Remarques constatées en jeux
-* la croix dans Fixed signifie que la Rom est vérifiée et verrouillée.
+* Le Nom de la Rom
+* Son CRC
+* Si elle est Compatible Netplay
+* Le Nombre de joueurs
+* Le Core à utiliser 
+* Le Type de Multi-Joueurs
+* Les Retroachievements
+* Les Remarques constatées en jeux
+* La croix dans Fixed signifie que la Rom est vérifiée et verrouillée.
 
 **Ces listes sont en cours de construction !**  
 
