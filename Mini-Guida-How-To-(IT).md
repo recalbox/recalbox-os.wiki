@@ -7,8 +7,7 @@ Questi contenuti non compaiono nel [manuale] (https://github.com/recalbox/recalb
 
 /! \ ** IMPORTANTE **: se partecipi alla traduzione, ricorda di tradurre i tuoi articoli con il wiki inglese, che è il wiki di riferimento.
  
-Non dimenticare di aggiungere la lingua tra parentesi alla fine del titolo della pagina: (FR) o (EN) ecc ...
-
+Non dimenticare di aggiungere la lingua tra parentesi alla fine del titolo della pagina: (IT)
 ### Prima di iniziare
 - [[Elenco delle utilità necessarie | Elenco delle utilità necessarie (IT)]]
 
