@@ -13,7 +13,7 @@ Work in progress... trying to gather all scraper tools in one place.
 
 # ES scraper
 https://gitlab.com/recalbox/recalbox-emulationstation
-[![Recalbox 4.1 - ES scraper](https://s22.postimg.org/y2kry7obl/es_scraper.png)](https://www.youtube.com/watch?v=xd1i1mJdkjU)  
+[![Recalbox 4.1 - ES scraper](https://i.ytimg.com/vi/xd1i1mJdkjU/maxresdefault.jpg)](https://www.youtube.com/watch?v=xd1i1mJdkjU)  
 *click on the image to watch the presentation video
 
 # Universal XML Scraper (UXS)
