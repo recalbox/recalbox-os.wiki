@@ -64,7 +64,7 @@ Certains trophées Retroachievement, ont besoin de la rom USA pour valider les r
 
 https://github.com/recalbox/recalbox-os/wiki/Configuration-Retroachievements-%28FR%29
 
-### **3 - Trier avec logiciel de tri**
+### **3 - Trier avec un logiciel**
 Pour savoir déterminer à quoi correspondent les codes et tags dans les roms.
 
 https://github.com/recalbox/recalbox-os/wiki/Les-codes-et-tags-dans-les-noms-de-roms
@@ -134,7 +134,7 @@ Cependant des roms ne possèderont pas de Hash, c’est le cas des systèmes d�
 * Mame
 * Neo-Geo
 
-Note : Certains programmes peuvent hasher et scrapper en même temps.
+Note : Certains programmes peuvent hasher et scrapper en même temps par exemple skrapper !!.
 
 ***
 
@@ -149,7 +149,7 @@ Si :
 **Activez l'option Utiliser l’option Netplay MITM.**
 
 Cela permet d'acheminer les deux côtés de la connexion via un serveur d'intermédiaire.  
-Mais il est recommandé d'ouvrir son port ou d'avoir une box qui gère l'UPnP, car le serveur relais va rajouter une latence supplémentaire et une dépendance à ce dernier.  
+Mais il est recommandé d'ouvrir son port manuellement ou d'avoir une box qui gère l'UPnP, car le serveur relais va ajouter une latence supplémentaire.  
 
 **Attention !**
 RetroArch ne vérifie pas si vos ports sont ouverts, pas plus que le serveur de lobby libretro. Assurez-vous donc de le faire correctement ou activez le serveur relais, sinon les utilisateurs ne pourront pas se connecter à votre session.
@@ -157,7 +157,7 @@ RetroArch ne vérifie pas si vos ports sont ouverts, pas plus que le serveur de 
 
 ## **B- Configurer votre port**
 ### **1. Vérifiez que votre port gère l’UPnP :**
-- Commencez à héberger un jeu.
+- Commencez à héberger un jeu !!!.
 - Sur votre pc, allez sur: https://www.yougetsignal.com/tools/open-ports/
 - Renseignez le port 55435 puis appuyez sur Check.
 
@@ -288,6 +288,7 @@ Mais, une exception notable est le même jeu GB / GBC Netplay via les cores TGB-
 * neogeo (core fba_libretro 0.2.97.43)
 
 **B. Consoles :**
+
 * Master-System (picodrive)
 * Megadrive (picodrive)
 * Nes
