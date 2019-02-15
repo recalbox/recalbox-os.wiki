@@ -4,11 +4,11 @@ see the legend below
 
 | Software | RPI 0/1 | RPI 2 | RPI 3 | Odroid XU4 | Odroid C2 | PC (x86) | PC (x86_64) |
 | :--------------: | :--------------: | :--------------: | :--------------: | :--------------: | :--------------: | :--------------: | :--------------: |
-| 3DO | :x: | :x:  | :x: | :white_check_mark: | :x: | :white_check_mark: | :white_check_mark: |
+| 3DO | :x: | :x:  | :white_check_mark: :up: | :white_check_mark: | :x: | :white_check_mark: | :white_check_mark: |
 | Advance Mame | :white_check_mark: | :white_check_mark:  | :white_check_mark: | :white_check_mark: | :x: | :x: | :x: |
 | Amiga 1200 | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: | :x: | :x: |
 | Amiga 600 | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: | :x: | :x: |
-| Amiga CD32 | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | ❌ : | :x: | :x: |
+| Amiga CD32 | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: | :x: | :x: |
 | Amstrad cpc | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Apple II | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: |
 | Atari 2600 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
