@@ -69,7 +69,7 @@ Pour savoir déterminer à quoi correspondent les codes et tags dans les roms.
 
 https://github.com/recalbox/recalbox-os/wiki/Les-codes-et-tags-dans-les-noms-de-roms
 
-**Plusieurs logiciels existent soit :**
+**Plusieurs logiciels existent :**
 
 * Universal Rom Cleaner
 
