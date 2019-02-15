@@ -65,7 +65,7 @@ Some retroachievement trophies, need rom USA to validate the retroachievements a
 
 https://github.com/recalbox/recalbox-os/wiki/Configuration-Retroachievements-%28FR%29
 
-### **3 - Sort with sorting software**
+### **3 - Sort with software**
 To find out what the codes and tags in the roms are.
 
 https://github.com/recalbox/recalbox-os/wiki/Les-codes-et-tags-dans-les-noms-de-roms
