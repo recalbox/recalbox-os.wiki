@@ -3,7 +3,7 @@ Zhitom has shared his experience creating a dualboot Raspbian and Recalbox-OS wi
 1. Download Noobs « Offline and network install » (contain the latest Raspbian version) at the following adress : https://www.raspberrypi.org/downloads/
 
 2. Unzip the zip archive and copy all the files at the root of the SD card formated with the SDFormatter software :
-   https://www.sdcard.org/downloads/formatter_4/eula_windows/SDFormatterv4.zip
+   https://www.sdcard.org/downloads/formatter_4/eula_windows/index.html
 
 3. Download the latest Recalbox version at the following adress:
    https://github.com/digitalLumberjack/recalbox-os/releases/latest
