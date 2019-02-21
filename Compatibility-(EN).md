@@ -68,7 +68,7 @@ But beware of counterfeits!
 | Hori Pokénn Tournament for Wii U | :white_check_mark: | v4.0.2 | 
 | iBuffalo SNES Classic USB Gamepad | :white_check_mark: | | The 2 Special Button "Turbo" and "Clear" works well
 | Konix PS3/PC | :white_check_mark: | | 
-| Krom Pro Gaming Wire Gamepad (NXKROMKEY) | :x: | Detected as Xbox 360 Joypad, but impossible to map keys | 
+| Krom Pro Gaming Wire Gamepad (NXKROMKEY) | :x: | | Detected as Xbox 360 Joypad, but impossible to map keys | 
 | Logitech Rumblepad 2 USB | :white_check_mark: | | 
 | Logitech Cordless Rumblepad 2 (with 2.4GHz RF USB dongle) | :white_check_mark: | | 
 | Logitech Gamepad F310 (USB) | :white_check_mark: | | 
