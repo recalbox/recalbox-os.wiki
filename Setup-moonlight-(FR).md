@@ -8,7 +8,7 @@
 * supporte le clavier et la souris
 * jusqu'à GFE 3,12
 
-##Pré-requis
+## Pré-requis
 Configuration requise pour Recalbox et le PC pour profiter de Moonlight :
 * Un contrôleur configuré en ES
 * Compte Steam (optionnel) ou jeux supportés de façon autonome (voir [https://shield.nvidia.com/game-stream](https://shield.nvidia.com/game-stream))
