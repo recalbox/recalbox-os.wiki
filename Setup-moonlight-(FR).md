@@ -22,8 +22,8 @@ Configuration requise pour Recalbox et le PC pour profiter de Moonlight :
 ## Version >= 18.03.16
 
 La Recalbox 18.03.16 offre un raclage plus agréable, la possibilité de diffuser en continu à partir de plusieurs PC du réseau, et une petite option pour trouver les hôtes GFE disponibles. Voici une démo pour trouver des GFE hosts, pair et init :
-
-`# /recalbox/scripts/moonlight/Moonlight.sh find
+```
+# /recalbox/scripts/moonlight/Moonlight.sh find
 Listing available GFE servers :
 GFE Host WIN10(192.168.111.35) GeForce GTX 760 running GFE 3.12.0.84
 You can now run /recalbox/scripts/moonlight/Moonlight.sh pair <host>
@@ -55,4 +55,5 @@ Adding and scraping Pro Evolution Soccer 2016 ...
 Adding and scraping Broforce ...
 Adding and scraping DmC: Devil May Cry ...
 Adding and scraping Naruto Shippuden: Ultimate Ninja Storm 4 ...
-Adding and scraping Steam ...`
+Adding and scraping Steam ...
+```
