@@ -11,6 +11,7 @@
 - [[Bug report|Bug-report-(EN)]]
 - [[Translation|Translation-(EN)]]
 - [[Mini How-To|Mini-How-To-(EN)]]
+- [[Setup Moonlight|Setup-moonlight-(EN)]]
 - [[Peripheral Compatibility|Compatibility-(EN)]]
 - [[Board Compatibility|Board-Compatibility-(EN)]]
 - [[PC Compatibility list|PC-compatibility-(EN)]]
