@@ -25,6 +25,6 @@ B | Touche "B" du clavier (cf. chapitre "Utilisation") (versions 18.xx.xx de rec
 X | Clavier virtuel : défilement vers le haut
 Y | Clavier virtuel : défilement vers le bas
 Start | (Versions 18.xx.xx de recalbox) Clavier virtuel : appui sur la touche<br>(A partir de la version 19.xx.xx de recalbox) Démarrage du jeu
-Select | (Versions 18.xx.xx de recalbox) Clavier virtuel :défilement vers le haut<br>(A partir de la version 19.xx.xx de recalbox) Clavier virtuel : appui sur la touche
+Select | (Versions 18.xx.xx de recalbox) Clavier virtuel : défilement vers le haut<br>(A partir de la version 19.xx.xx de recalbox) Clavier virtuel : appui sur la touche
 
 L'ordre des touches du clavier virtuel est le suivant : chiffres (0->9), lettres (A->Z), "Espace", "Entrée".
