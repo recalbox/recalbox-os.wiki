@@ -1,4 +1,5 @@
 This computer is emulated by the [theodore](https://github.com/Zlika/theodore) libretro core.
+This core is also able to emulate other models of the MOTO family (TO8, TO8D, TO9, TO9+, MO5 since Recalbox version 19.xx.xx).
 
 # Supported file extensions
 The following file extensions are supported:
@@ -7,14 +8,13 @@ The following file extensions are supported:
 * .k7 (tape)
 * .rom (cartridge)
 * .m7 (cartridge)
+* .m5 (cartridge)
 
 # Usage
-Once the content and core are loaded the start screen is displayed.
-Now it is time to start BASIC that will run the program on the media currently inserted. To do that you only have to press the "B" button of your controller that is conveniently mapped to the "B" key of the keyboard.
+By default, the model emulated depends on the name of the rom file used. For example, super-tennis-fil_mo5.k7 will trigger the emulation of the MO5 computer (if the file does not include the name of a supported Thomson model, the core will fallback emulating the TO8 computer). It is possible to force the emulation of a particular model by using a configuration option in the RetroArch menu.
 
-Notes
-* BASIC 512 ("B" key) allows to start most of the games. In case of failure, try the 2nd BASIC by pressing the "C" key.
-* Programs on a cartridge are generally loaded with the "0" key.
+Once the content and core are loaded the start screen is displayed.
+The "Start" button of the controller ("B" button for Recalbox versions 18.xx.xx) can be used to start the game. The core will then make an "educated guess" to start the game (cf. [Theodore's README file](https://github.com/Zlika/theodore/blob/master/README.md#video_game-gamepad-mapping-of-the-buttons) for more info about it).
 
 # Controllers
 Besides the "A" button used as the single button of the Thomson's joysticks, other buttons are used by the "virtual keyboard" feature. This feature allows to use the emulator and play most games without the need for a real keyboard.
@@ -22,9 +22,10 @@ Besides the "A" button used as the single button of the Thomson's joysticks, oth
 Button | Description
 -------|------------
 A | "Fire" button
-B | "B" key (see "Usage" chapter)
+B | "B" key (see "Usage" chapter) (only for Recalbox versions 18.xx.xx)
 X | Virtual keyboard: go up
 Y | Virtual keyboard: go down
-Start | Virtual keyboard: keystroke
+Start | (Recalbox versions 18.xx.xx) Virtual keyboard: keystroke<br>(Since Recalbox version 19.xx.xx) Start the game
+Select | (Recalbox versions 18.xx.xx) Virtual keyboard: go up<br>(Since Recalbox version 19.xx.xx) Virtual keyboard: keystroke
 
-For controllers without Y/X keys (e.g. a NES controller), select can also be used to roll the virtual keyboard up. The order of the keys in the virtual keyboard is: digits (0->9) then letters (A->Z) then "Space" then "Enter".
+The order of the keys in the virtual keyboard is: digits (0->9) then letters (A->Z) then "Space" then "Enter".
