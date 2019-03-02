@@ -29,4 +29,5 @@ Here is the list of recalboxOS systems with available emulators:
  - **ScummVM**: see also the [ScummVM Wiki page](ScummVM-(EN))
  - **ResidualVM**: see also the [ResidualVM Wiki page](ResidualVM-(EN))
  - **DosBox**: see also the [DosBox Wiki page](DosBox-(EN))
+ - **Thomson MO/TO**: see also the [Thomson Wiki page](Thomson-TO8-on-Recalbox-(EN))
  - ...
