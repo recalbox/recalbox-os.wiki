@@ -28,4 +28,5 @@ Voici la liste, non exhaustive, des émulateurs disponibles sur les systèmes Re
  - **ScummVM**: voir aussi la [page Wiki ScummVM](ScummVM-(FR))
  - **ResidualVM**: voir aussi la [page Wiki ResidualVM](ResidualVM-(FR))
  - **DosBox**: voir aussi la [page Wiki DosBox](DosBox-(FR))
+ - **Thomson MO/TO**: voir aussi la [page Wiki Thomson](Thomson-TO8-sur-Recalbox-(FR))
  - ...
