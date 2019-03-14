@@ -1,5 +1,5 @@
 ```
-                    Netplay Romsets Information
+                             Netplay Romsets Information
 
 Les ROM utilisées pour le Netplay sont les No-Intro.
 
