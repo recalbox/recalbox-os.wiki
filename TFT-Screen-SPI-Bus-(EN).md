@@ -99,7 +99,7 @@ ps aux | grep fbcp
 
 This 2,8" screen works well but can be too small and too expensive (35€) regarding the chinise clones. Let's configure a Waveshare 3,2" TFT screen found on Banggood for a price lower than 15€
 
-# Configure your Waveshare 3,2" resistif TFT screen
+# Configure your Waveshare 3,2" resistive TFT screen
 
 The screen is the following http://www.banggood.com/3_2-Inch-TFT-LCD-Display-Module-Touch-Screen-For-Raspberry-Pi-B-B-A-p-1011516.html. A 3.2 Inch TFT LCD Display Module Touch Screen For Raspberry Pi B+ B A+. It's resolution is the same as the 2,8" : 320x240. It is actually a waveshare screen http://www.waveshare.com/3.2inch-rpi-lcd-b.htm. 
 
@@ -169,7 +169,7 @@ A working screen in video :
 https://youtu.be/hcFk_vjQLVo
 
 
-# Why is the  Waveshare 3,5" resistif TFT screen is not usable with Recalbox out of the box
+# Why is the  Waveshare 3,5" resistive TFT screen is not usable with Recalbox out of the box
 
 This screen cannot be used for arcade with Recalbox. The SPI bus does not have sufficient bandwidth to deal with this higher 480x320 resolution. If you increas the bus speed the display becomes unstable (colors, flickering). During my tests I only be able to get 20-25 FPS. This screen is usable with an X server  with slow frame rate but not in arcade mode which requires higher frame rates. 
 
@@ -248,6 +248,6 @@ Running with speed=41000000,fps=60, this is risky, some screen will give strange
 
 https://www.youtube.com/watch?v=cgznOcvRRqQ
 
-# Make your Waveshare 3,5" resistif TFT screen running at full speed
+# Make your Waveshare 3,5" resistive TFT screen running at full speed
 
-Soon available
+Soon available. 
