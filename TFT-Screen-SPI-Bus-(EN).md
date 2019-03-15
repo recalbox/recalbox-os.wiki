@@ -197,6 +197,25 @@ dtparam=spi=on
 dtoverlay=waveshare35a:rotate=270,speed=27000000
 # speed=41000000,fps=60 for better FPS, but the colors will look a little weird.
 ```
+## Activation of fbcp in recalbox.conf file 
+in recalbox.conf juste activate the fbcp support and restart
+
+Warning : be sure to deactivate GPIO Controllers
+```ini
+## enable controllers on GPIO with mk_arcarde_joystick_rpi (0,1)
+controllers.gpio.enabled=0
+```
+or modify the gpio pin configuration using the map 4 or 5 to tune the pin used avoiding the pins used by your screen.
+see https://github.com/recalbox/mk_arcade_joystick_rpi for details
+```ini
+## fbcp FrameBuffer Copy Program
+## For small TFT screen on GPIO and SPI
+## See https://github.com/recalbox/recalbox-os/wiki/Utility---Use-of-fbcp-for-small-TFT-screen-%28EN%29 for details
+## Needed for Waveshare 3.2" 3.5" TFT screen, 2.8" Adafruit screen
+## See https://github.com/recalbox/recalbox-os/wiki/TFT-Screen-SPI-Bus-%28EN%29
+## for support and configuration details needed by /boot/config.txt
+system.fbcp.enabled=1
+```
 
 Modifiy the ̀recalbox.conf` file like :
 
