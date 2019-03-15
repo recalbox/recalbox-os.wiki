@@ -1,4 +1,4 @@
-This integration method is temporary and for Recalbox 4.0. With the next release 4.1, most of the manipulations will be superfluous due to the fbcp program integration.
+Updated method for Recalbox releases after 4.1.
 
 # Configure your Adafruit 2,8" capacitive/resistive TFT screen
 
@@ -11,6 +11,14 @@ pitft28-resistive.dtbo
 Check if you have the capacitive or resistive version of the screen and adjust the dt-overlay line in `/boot/config.txt`.
 
 This screen uses the SPI bus to be driven. It's low resolution allows us to get a good frame rate in emulators framerates. Not really 60fps, but more than the minimum of 30 fps thanks to the `fcbp` modified program (see https://github.com/recalbox/recalbox-os/wiki/Utility---Use-of-fbcp-for-small-TFT-screen-%28EN%29). 
+
+You'll need to get write access on the system for that :
+```bash
+mount -o remount, rw /boot
+mount -o remount, rw /
+```
+
+## Modification of the /boot/config.txt file to match screen resolution
 
 To get the this screen work, you need to had these lines in the `/boot/config.txt` file :
 ```ini
@@ -37,7 +45,7 @@ hdmi_mode=87
 #modification of the speed   
 dtoverlay=pitft28-resistive,rotate=90,speed=22000000,fps=60
 ```
-The overclocking section is not required, and is confiured for a Pi1.
+The overclocking section is not required, and it is configured for a Pi1.
 
 The SPI bus speed has to be adjusted if you overclock your raspberry Pi to get a good image. These settings have been tested on a Raspberry P1 at 1.1Ghz. 
 
@@ -54,55 +62,25 @@ When rebooting, the screen should start with a white screen and after a few seco
 
 Now you should use a SSH connection to your Raspberry Pi to make/check the following steps (see https://github.com/recalbox/recalbox-os/wiki/Root-access-on-terminal-%28EN%29).
 
-Get or compile the right binary from https://github.com/ian57/rpi-fbcp according to your Pi version. Copy it in the `/usr/bin` directory. You'll need to get write access on the system for that :
-```bash
-mount -o remount, rw /boot
-mount -o remount, rw /
-```
-After getting the binary, verify the file has the executable right. In doubt just run : 
-```
-chmod 755 fbcp 
-```
-before copying it in the `/usr/bin` directory.
-Now we can test the screen display by running the `fbcp` program from the ssh connection with the following command :
+## Activation of fbcp in recalbox.conf file 
+in recalbox.conf juste activate the fbcp support and restart
 
-```bash
-fbcp
+Warning : be sure to deactivate GPIO Controllers
+```ini
+## enable controllers on GPIO with mk_arcarde_joystick_rpi (0,1)
+controllers.gpio.enabled=0
 ```
-just type CTRL-C to stop the display. If it works, we can go further and run `fcbp` at Recalbox boot.
-
-Create a new file named `S11fbcp` in `/etc/init.d/` :
-
-```bash
-#!/bin/sh
- 
-case "$1" in
-        start)
-                printf "Starting fbcp ... "
-                start-stop-daemon -S -q -m -b -p /var/run/fbcp.pid --exec /usr/bin/fbcp -- -n
-                echo "done."
-                ;;
-        stop)
-                printf "Stopping fbcp ..."
-                start-stop-daemon -K -q -p /var/run/fbcp.pid
-                echo "done."
-                ;;
-        restart)
-                $0 stop
-                sleep 1
-                $0 start
-                ;;
-        *)
-                echo "usage: $0 {start|stop|restart}"
-                ;;
-esac
+or modify the gpio pin configuration using the map 4 or 5 to tune the pin used avoiding the pins used by your screen.
+see https://github.com/recalbox/mk_arcade_joystick_rpi for details
+```ini
+## fbcp FrameBuffer Copy Program
+## For small TFT screen on GPIO and SPI
+## See https://github.com/recalbox/recalbox-os/wiki/Utility---Use-of-fbcp-for-small-TFT-screen-%28EN%29 for details
+## Needed for Waveshare 3.2" 3.5" TFT screen, 2.8" Adafruit screen
+## See https://github.com/recalbox/recalbox-os/wiki/TFT-Screen-SPI-Bus-%28EN%29
+## for support and configuration details needed by /boot/config.txt
+system.fbcp.enabled=1
 ```
-Make it runnable :
-```bash
-chmod 755 S11fbcp
-```
-This script will be launch at recalbox startup, and will run the `fbcp` program
-
 Modifiy the ̀recalbox.conf` file like :
 
 ```ini
@@ -147,50 +125,28 @@ hdmi_mode=87
 dtparam=spi=on              
 dtoverlay=waveshare32b:rotate=270,speed=82000000
 ```
-After getting the binary, verify the file has the executable right. In doubt just run : 
-```
-chmod 755 fbcp 
-```
-before copying it in the `/usr/bin` directory.
-Now we can test the screen by running the `fbcp` program with :
-```bash
-fbcp
-```
-just type CTRL-C to stop the display. If it works, we can go further and run `fcbp` at Recalbox boot.
 
-Create a new file named `S11fbcp` in `/etc/init.d/` :
+## Activation of fbcp in recalbox.conf file 
+in recalbox.conf juste activate the fbcp support and restart
 
-```bash
-#!/bin/sh
- 
-case "$1" in
-        start)
-                printf "Starting fbcp ... "
-                start-stop-daemon -S -q -m -b -p /var/run/fbcp.pid --exec /usr/bin/fbcp -- -n
-                echo "done."
-                ;;
-        stop)
-                printf "Stopping fbcp ..."
-                start-stop-daemon -K -q -p /var/run/fbcp.pid
-                echo "done."
-                ;;
-        restart)
-                $0 stop
-                sleep 1
-                $0 start
-                ;;
-        *)
-                echo "usage: $0 {start|stop|restart}"
-                ;;
-esac
+Warning : be sure to deactivate GPIO Controllers
+```ini
+## enable controllers on GPIO with mk_arcarde_joystick_rpi (0,1)
+controllers.gpio.enabled=0
 ```
-Make it runnable :
-```bash
-chmod 755 S11fbcp
+or modify the gpio pin configuration using the map 4 or 5 to tune the pin used avoiding the pins used by your screen.
+see https://github.com/recalbox/mk_arcade_joystick_rpi for details
+```ini
+## fbcp FrameBuffer Copy Program
+## For small TFT screen on GPIO and SPI
+## See https://github.com/recalbox/recalbox-os/wiki/Utility---Use-of-fbcp-for-small-TFT-screen-%28EN%29 for details
+## Needed for Waveshare 3.2" 3.5" TFT screen, 2.8" Adafruit screen
+## See https://github.com/recalbox/recalbox-os/wiki/TFT-Screen-SPI-Bus-%28EN%29
+## for support and configuration details needed by /boot/config.txt
+system.fbcp.enabled=1
 ```
-This script will be launch at recalbox startup, and will run the `fbcp` program
 
-Modifiy the ̀recalbox.conf` file like :
+Modify the ̀recalbox.conf` file like :
 
 ```ini
 #global.videomode=DMT 87 HDMI
@@ -223,6 +179,8 @@ But if you want to make if work, you can follow this :
 
 Get the files  `waveshare35a-overlay.dtb` and `waveshare32b-overlay.dtb` respectively for the WaveShare 3,2" 320x240 screen and the WaveShare 3,5" 320x480 screen. For the new 4.4 kernels, we have to rename the dtb files in dtbo files to match the new overlay tree naming. Rename `waveshare35a-overlay.dtb` to `waveshare35a.dtbo` and ̀waveshare32b-overlay.dtb` to ̀waveshare32b.dtbò and copy them in the `/boot/overlays directory
 
+## Modification of the /boot/config.txt file to match screen resolution
+
 Now we modify the ̀`/boot/config.txt` file to support the new screen :
 
 ```ini
@@ -239,48 +197,6 @@ dtparam=spi=on
 dtoverlay=waveshare35a:rotate=270,speed=27000000
 # speed=41000000,fps=60 for better FPS, but the colors will look a little weird.
 ```
-After getting the binary, verify the file has the executable right. In doubt just run : 
-```
-chmod 755 fbcp 
-```
-before copying it in the `/usr/bin` directory.
-Now we can test the screen by running the `fbcp` program with :
-```bash
-fbcp
-```
-just type CTRL-C to stop the display. If it works, we can go further and run `fcbp` at Recalbox boot.
-
-Create a new file named `S11fbcp` in `/etc/init.d/` :
-
-```bash
-#!/bin/sh
- 
-case "$1" in
-        start)
-                printf "Starting fbcp ... "
-                start-stop-daemon -S -q -m -b -p /var/run/fbcp.pid --exec /usr/bin/fbcp -- -n
-                echo "done."
-                ;;
-        stop)
-                printf "Stopping fbcp ..."
-                start-stop-daemon -K -q -p /var/run/fbcp.pid
-                echo "done."
-                ;;
-        restart)
-                $0 stop
-                sleep 1
-                $0 start
-                ;;
-        *)
-                echo "usage: $0 {start|stop|restart}"
-                ;;
-esac
-```
-Make it runnable :
-```bash
-chmod 755 S11fbcp
-```
-This script will be launch at recalbox startup, and will run the `fbcp` program
 
 Modifiy the ̀recalbox.conf` file like :
 
