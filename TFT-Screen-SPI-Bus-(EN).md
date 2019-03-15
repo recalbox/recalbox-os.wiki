@@ -169,7 +169,7 @@ A working screen in video :
 https://youtu.be/hcFk_vjQLVo
 
 
-# Why is the  Waveshare 3,5" resistif TFT screen is not usable with Recalbox
+# Why is the  Waveshare 3,5" resistif TFT screen is not usable with Recalbox out of the box
 
 This screen cannot be used for arcade with Recalbox. The SPI bus does not have sufficient bandwidth to deal with this higher 480x320 resolution. If you increas the bus speed the display becomes unstable (colors, flickering). During my tests I only be able to get 20-25 FPS. This screen is usable with an X server  with slow frame rate but not in arcade mode which requires higher frame rates. 
 
@@ -242,9 +242,12 @@ https://youtu.be/HJXQAEaVhKE
 
 
 
-Running with speed=41000000,fps=60
+Running with speed=41000000,fps=60, this is risky, some screen will give strange results... Will work on some screen depending on the embeded chip controller.
 
-[![Batocera Recalbox 3.5 TFT LCD Raspberry Pi 3 B ](http://i3.ytimg.com/vi/cgznOcvRRqQ/maxresdefault.jpg)](https://www.youtube.com/watch?v=cgznOcvRRqQ)
+[![Recalbox 3.5 TFT LCD Raspberry Pi 3 B ](http://i3.ytimg.com/vi/cgznOcvRRqQ/maxresdefault.jpg)](https://www.youtube.com/watch?v=cgznOcvRRqQ)
 
 https://www.youtube.com/watch?v=cgznOcvRRqQ
 
+# Make your Waveshare 3,5" resistif TFT screen running at full speed
+
+Soon available
