@@ -244,6 +244,8 @@ https://youtu.be/HJXQAEaVhKE
 
 Running with speed=41000000,fps=60, this is risky, some screen will give strange results... Will work on some screen depending on the embeded chip controller.
 
+OMHO, if you have the https://www.waveshare.com/3.5inch-RPi-LCD-C.htm 3.5inch RPi LCD (C), 480x320, 125MHz High-Speed SPI it should work, but with https://www.waveshare.com/3.5inch-RPi-LCD-B.htm 3.5inch RPi LCD (B), 480x320, IPS you'll not be able to get 60fps!
+
 [![Recalbox 3.5 TFT LCD Raspberry Pi 3 B ](http://i3.ytimg.com/vi/cgznOcvRRqQ/maxresdefault.jpg)](https://www.youtube.com/watch?v=cgznOcvRRqQ)
 
 https://www.youtube.com/watch?v=cgznOcvRRqQ
