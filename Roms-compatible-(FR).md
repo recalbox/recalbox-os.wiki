@@ -26,6 +26,7 @@ Pour les roms Consoles télécharger: ''Fullsets No-Intro''
 
 # Tableau des Roms compatibles Netplay 
 ***
+![](https://cdn.discordapp.com/attachments/438019269490638853/557299895812489216/netplay_table.png)
 
  Ce tableau des roms **No-Intro** compatibles en Netplay a été mis en place avec ces descriptions :
 * Le Nom de la Rom
