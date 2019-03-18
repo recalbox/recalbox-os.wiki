@@ -7,7 +7,7 @@ The ROMs used for Netplay are No-Intro.
 - the best Rom without error or any change.
 - as close as possible to the original games.
 - have better compatibility
-```
+
 I) Arcade Roms:
 For roms Arcade download:
 For roms Arcade télécharger:
