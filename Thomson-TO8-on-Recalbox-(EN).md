@@ -1,5 +1,5 @@
 This computer is emulated by the [theodore](https://github.com/Zlika/theodore) libretro core.
-This core is also able to emulate other models of the MOTO family (TO8, TO8D, TO9, TO9+, MO5 since Recalbox version 19.xx.xx).
+This core is also able to emulate other models of the MOTO family (TO8, TO8D, TO9, TO9+, MO5 since Recalbox version 6.0.0).
 
 # Supported file extensions
 The following file extensions are supported:
@@ -25,7 +25,7 @@ A | "Fire" button
 B | "B" key (see "Usage" chapter) (only for Recalbox versions 18.xx.xx)
 X | Virtual keyboard: go up
 Y | Virtual keyboard: go down
-Start | (Recalbox versions 18.xx.xx) Virtual keyboard: keystroke<br>(Since Recalbox version 19.xx.xx) Start the game
-Select | (Recalbox versions 18.xx.xx) Virtual keyboard: go up<br>(Since Recalbox version 19.xx.xx) Virtual keyboard: keystroke
+Start | (Recalbox versions 18.xx.xx) Virtual keyboard: keystroke<br>(Since Recalbox version 6.0.0) Start the game
+Select | (Recalbox versions 18.xx.xx) Virtual keyboard: go up<br>(Since Recalbox version 6.0.0) Virtual keyboard: keystroke
 
 The order of the keys in the virtual keyboard is: digits (0->9) then letters (A->Z) then "Space" then "Enter".
