@@ -61,7 +61,7 @@ Edit the /boot/config.txt file with nano or vim and add :
 hdmi_force_hotplug=1
 config_hdmi_boost=7
 hdmi_max_current=1
-# uncomment to force a specific HDMI mode (here we are forcing 800x480!)
+# uncomment to force a specific HDMI mode (here we are forcing 2014x600!)
 hdmi_group=2
 hdmi_mode=1
 hdmi_mode=87
@@ -77,4 +77,9 @@ If the image has not the good resolution during emulation, you'll need to edit t
 
 ```
 global.videomode=default
+```
+
+You can tune the custom mode thanks to this page https://www.raspberrypi.org/documentation/configuration/config-txt/video.md
+```ini
+hdmi_cvt=<width> <height> <framerate> <aspect> <margins> <interlace> <rb>
 ```
