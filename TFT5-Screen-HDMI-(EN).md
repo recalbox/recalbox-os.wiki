@@ -80,10 +80,8 @@ global.videomode=default
 ```
 
 You can tune the custom mode thanks to this page https://www.raspberrypi.org/documentation/configuration/config-txt/video.md
-```ini
+```text
 hdmi_cvt=<width> <height> <framerate> <aspect> <margins> <interlace> <rb>
-
-
 
 Value 	Default 	Description
 width 	(required) 	width in pixels
