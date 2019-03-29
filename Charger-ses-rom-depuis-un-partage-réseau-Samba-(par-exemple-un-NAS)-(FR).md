@@ -109,8 +109,8 @@ Il est maintenant nécessaire de spécifier, toujours dans le fichier `recalbox-
 
 Exemple :
 ```
-sharenetwork_smb1=ROMS@192.168.0.1:recalbox/roms:username=recalbox,password=recalbox
-sharenetwork_smb2=SAVES@192.168.0.1:recalbox/saves:username=recalbox,password=recalbox
+sharenetwork_smb1=ROMS@192.168.0.1:recalbox/roms:username=recalbox,password=recalbox,vers=2.0
+sharenetwork_smb2=SAVES@192.168.0.1:recalbox/saves:username=recalbox,password=recalbox,vers=2.0
 ```
 
 Autre exemple, avec les commandes avancées :
