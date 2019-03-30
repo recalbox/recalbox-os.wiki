@@ -10,13 +10,15 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 
 #### Netplay
 - [[Guide Netplay | Netplay Guide-(FR)]]
-- [[Les Roms compatibles | Roms compatible-(FR)]]
-
-#### Jeux
-- [[Configuration des shaders | Shaders-configuration-(FR)]]
+- [[Les Roms compatibles | Roms compatible-(FR)]]   
+   
+#### Arcades
 - [[L'arcade facile sur Recalbox|L'arcade facile sur Recalbox (FR)]]
 - [[L'arcade avancée sur Recalbox | L'arcade avancée sur Recalbox (FR)]]
 - [[Vérifier la version de vos roms avec clrmamepro | Vérifier la version de vos roms avec clrmamepro (FR)]]
+
+#### Jeux
+- [[Configuration des shaders | Shaders-configuration-(FR)]]
 - [[Ajoutez des bios | Ajoutez des bios (FR)]]
 - [[Gestion multi-disc PSX | Gestion multidisc PSX]]
 - [[Les codes et tags (US, J, ! etc)  dans les noms de roms | Les codes et tags dans les noms de roms]]
