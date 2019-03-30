@@ -6,7 +6,12 @@ The tricks beside do not appear in the Manual because they are not to be used by
 
 #### Netplay
 - [[Netplay Guide|Netplay Guide-(EN)]]
-- [[Roms compatible|Roms compatible-(EN)]]
+- [[Roms compatible|Roms compatible-(EN)]]   
+   
+### Arcades   
+- [[Easy Arcade on Recalbox|Easy Arcade on Recalbox (EN)]]
+- [[Advanced Arcade on Recalbox|Advanced Arcade on Recalbox (EN)]]
+- [[Check your roms version with clrmamepro|Check-your-roms-version-with-clrmamepro-(EN)]]   
 
 #### Games
 - [[Shaders configuration|Shaders-configuration-(EN)]]
