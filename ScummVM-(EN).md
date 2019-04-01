@@ -31,20 +31,47 @@ You can quit the game and get Scummvm options by using the *Ctrl* + *F5* shortcu
 Please see the [Compatibility List](<http://scummvm.org/compatibility/>) on the ScummVM website that contains an up to date list of which games work, and how well they work.
 
 ## How to configure Roland MT-32 emulation for ScummVM games?
-### Global Option
-First, you have to copy MT32 ROMs (**MT32_CONTROL.ROM** and **MT32_PCM.ROM**) in one directory, say for instance /recalbox/share/bios.
-Then, edit your ScummVM configuration file (`/recalbox/share/system/.config/scummvm/scummvm.ini` or .scummvmrc) and add following lines in `[scummvm]` section:
+Some games which contain MIDI music data also have improved tracks designed for the MT-32 sound module. ScummVM can now emulate this device, however you must provide original MT-32 ROMs to make it work.
+
+#### Activate the Roland MT-32 emulator in scummvm
+* You will need to manually edit your ScummVM configuration file (`/recalbox/share/system/.config/scummvm/scummvm.ini` or .scummvmrc) and add following lines in `[scummvm]` section:
+ ```
+ mt32_device=mt32
+ music_driver=mt32
+ ```
+
+* Or Use the ScummVM Gui
+
+1. launch an scummVM game
+1. Press F5
+1. Return to launcher
+1. Options
+1. Audio tab
+1. Set Preferred device to MT32 emulator
+1. MT-32 tab_****___
+1. Set MT-32 Device to MT-32 Emulator
+1. Apply, ok
+1. Quit.
+
+
+#### Copy the MT32 and MT32 CM-32L ROMS
+You have to copy MT32 ROMs (**MT32_CONTROL.ROM**, **MT32_PCM.ROM**, **MT32_PCM.ROM**, CM32L_CONTROL.ROM) in one directory.
+
+* You can copy them directly to the scummvm folder :** /usr/share/scummvm**. You will need to mount the partition in RW mode to do that.
+
+* You can also simply copy the four ROM files in the game directory.
+
+* If you want to use a different folder like for instance /recalbox/share/bios.
+You will need to edit your ScummVM configuration file (`/recalbox/share/system/.config/scummvm/scummvm.ini` or .scummvmrc) and add following lines in `[scummvm]` section:
 ```
 extrapath=/recalbox/share/bios
-mt32_device=mt32
-music_driver=mt32
 ```
-
-### Option per game
-Other solution: you can also simply copy the two ROM files in the game directory. So, no need to change the configuration file but these files will be duplicated for each game you want Roland music for!
 
 You have to use ROM files supported by ScummVM, for instance with following MD5 signature:
 ```
 5626206284b22c2734f3e9efefcd2675  MT32_CONTROL.ROM
 89e42e386e82e0cacb4a2704a03706ca  MT32_PCM.ROM
+BFFF32B6144C1D706109ACCB6E6B1113  CM32L_CONTROL.ROM
+08CDCFA0ED93E9CB16AFA76E6AC5F0A4  CM32L_PCM.ROM
+
 ```
