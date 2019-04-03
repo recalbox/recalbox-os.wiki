@@ -105,7 +105,7 @@ see the legend below
 * :up: Requires overclocking
 * :white_check_mark: > :last_quarter_moon: > :snail: > :x:
 
-*1 : imame4all - romset 0.37b5
+*1 : mame2000 (imame4all) - romset 0.37b5
 
 *2 : On TV HDMI 1 only
 
