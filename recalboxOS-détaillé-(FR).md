@@ -30,7 +30,7 @@ Si vous voulez aller plus loin, et apprendre comment compiler et modifier **reca
 
 -La seconde partition de type EXT4, nommée root, est montée sur le point de montage / et contient tout le système.
 
--La troisième partition de type FAT32, nommée SHARE, est montée sur le point de montage /recalbox/share et contient toutes les roms, bios, sauvegardes et captures d'écran.
+-La troisième partition de type EXT4, nommée SHARE, est montée sur le point de montage /recalbox/share et contient toutes les roms, bios, sauvegardes et captures d'écran.
 
 ## Émulateurs
 
