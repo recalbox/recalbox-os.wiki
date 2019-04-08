@@ -34,7 +34,7 @@ Si vous voulez aller plus loin, et apprendre comment compiler et modifier **reca
 
 ## Émulateurs
 
-Voici la liste des émulateurs **recalboxOS** avec leurs systèmes:
+Voici la liste non exhaustive des émulateurs **recalboxOS** avec leurs systèmes:
 
 - **FBA** : piFBA porté sur raspberrypi par Squid (https://code.google.com/p/pifba/) et modifié par digitalLumberjack (https://github.com/digitalLumberjack/pifba)
 - retroarch créé par twinaphex (https://github.com/libretro/RetroArch)
