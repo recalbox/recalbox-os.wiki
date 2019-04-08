@@ -16,5 +16,8 @@ Résultat :
 
 ### Test votre pad avec la commande suivante : 
 ```
-
+sdl2-jstest -e 0
 ```
+où 0 est le numéro de votre manette détectée avec la commande sdl2-jstest --list
+
+Exemple avec une manette N64 en cliquant [ici](https://forum.recalbox.com/topic/9016/a-lire-manettes-n64)
