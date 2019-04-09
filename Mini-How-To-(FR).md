@@ -53,7 +53,7 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [Playstation](/recalbox/recalbox-os/wiki/Playstation-(FR))
 - [Daphne](/recalbox/recalbox-os/wiki/Daphne-(FR))
 - [[Dolphin Mettre les jeux Wii/GameCube multi-langues en français | Mettre-les-jeux-wii-gamecube-multilangues-en-français-(FR)]]   
-    
+- [[Dolphin bios GameCube | bios gamecube]]
 #### Audio / Vidéo
 - [[Connectez votre recalbox à un écran CRT en utilisant le composite | Connectez-votre-recalbox à un CRT-avec-composite- (FR)]]
 - [[Connectez votre recalbox à un écran DVI |Connectez-votre-recalbox-à un écran DVI-(FR)]]
