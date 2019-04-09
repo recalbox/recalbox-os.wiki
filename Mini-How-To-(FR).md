@@ -39,6 +39,7 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[N64 : Textures haute résolution (FR)]]
 - [[N64 : Plusieurs pack de textures haute résolution différents sur le même jeu (FR)]]
 - [[Dreamcast : Convertir le format GDI en CDI (FR)]]
+- [[PSX : Activation de la carte mémoire 2 (FR)]]
     
 #### Emulateurs
 - [[Comment remapping son contrôleur sous FBA | Remapping controller FBA]]
