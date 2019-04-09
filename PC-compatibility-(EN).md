@@ -7,7 +7,7 @@ If you had any problem or any comment, put it in the note section too.
 | Name                  | Status             | Recalbox version | Notes                                        | 
 | :-------------------- | :----------------: | :--------------: | :------------------------------------------: |
 | HP Slim Desktop 270-P026 i3-7100T | :white_check_mark: | 18.07.13  | 100% Compatible         |
-| Dell Optiplex 390 i5-2400 3.10GHz | :white_check_mark: | 6.0 rc3   | 100% Compatible         |
+| Dell Optiplex 390 i5-2400 3.10GHz | :white_check_mark: | 6.0 Rc3   | 100% Compatible         |
 | Dell Optiplex 990 i3 2100         | :white_check_mark: | 13.07.18  | 100% Compatible         |
 | Dell Optiplex 3020 micro i3 4150T | :white_check_mark: | 6.0 Rc3  | 100% Compatible         |
 | Intel NUC7i3BNK                   | :white_check_mark: | 4.1       | BIOS 0036:OK / BIOS 0052:No temp probe |
