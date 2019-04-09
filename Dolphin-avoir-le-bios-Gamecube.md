@@ -7,6 +7,7 @@ bonjour je vous propose un tuto pour avoir le bios GameCube au démarrage de vos
     `EUR` `USA` `JAP`
 
 * copier vos bios dans le bon dossier:
+
     `0cdda509e2da83c85bfe423dd87346cc` `IPL.bin` = Europe bios
     `fc924a7c879b661abc37cec4f018fdf3` `IPL.bin` = Japan bios
     `339848a0b7c2124cf155276c1e79cbd0` `IPL.bin` = USA bios
