@@ -27,19 +27,17 @@ If you had any problem or any comment, put it in the note section too.
 | Name                | Status             | Recalbox version | Notes                                        |
 | :-----------------: | :----------------: | :--------------: | :------------------------------------------: |
 | Intel Core i3-7100T  | :white_check_mark: | 18.07.13        | Around 60 FPS for all console on x64 version with defaults parameters |
-| Intel Core i5-6500  | :white_check_mark: | 4.1              |                                              |
-| Intel Core i5-2400  | :white_check_mark: | 6.0 rc2          |           100% Compatible                    |
 | Intel Core i3-7100U | :white_check_mark: | 4.1              |                                              |
-| Intel Core i5-7500  | :white_check_mark: | 4.1              |                                              |
-| AMD X2 4850B        | :white_check_mark: | 4.1              |                                              |
+| Intel Core i5 2400 3.10 GHz | :white_check_mark: | 4.1              | Working fine for all emulators except for gamecube's and wii's emulators (best perfomance with graphics card)|
 | Intel Core i5 4570S | :white_check_mark: | 4.1              |                                              |
+| Intel Core i5-6500  | :white_check_mark: | 4.1              |                                              |
+| Intel Core i5-7500  | :white_check_mark: | 4.1              |                                              |
 | Intel Core i7 2600K | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters |
-| Intel Pentium G2130 3.20GHZ | :white_check_mark: | 4.1              |  |
 | Intel Core i7-6770HQ | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters |
 | Intel Core i7-7700HQ | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters |
-| Intel Core i5 2400 3.10 GHz | :white_check_mark: | 4.1              | Working fine for all emulators except for gamecube's and wii's emulators (i think it needs a graphics card)|
+| Intel Pentium G2130 3.20GHZ | :white_check_mark: | 4.1              |  |
 | Intel G4600 | :white_check_mark: | 18.04.20              | Around 60 FPS for all console on x64 version with defaults parameters |
-
+| AMD X2 4850B        | :white_check_mark: | 4.1              |                                              |
 
 # GPU
 A few notes as of Recalbox 18.04.20 (at the time this is written):
