@@ -26,6 +26,7 @@ If you had any problem or any comment, put it in the note section too.
 # CPU
 | Name                | Status             | Recalbox version | Notes                                        |
 | :-----------------: | :----------------: | :--------------: | :------------------------------------------: |
+| Intel i3-4150T CPU @ 3.00GHz |:white_check_mark:|6.0 Rc3    |  Around 60 FPS for all console on x64 version with defaults parameters dolphin work great with default parameters  |
 | Intel Core i3-7100T  | :white_check_mark: | 18.07.13        | Around 60 FPS for all console on x64 version with defaults parameters |
 | Intel Core i3-7100U | :white_check_mark: | 4.1              |                                              |
 | Intel Core i5 2400 3.10 GHz | :white_check_mark: | 4.1              | Working fine for all emulators except for gamecube's and wii's emulators (best perfomance with graphics card)|
