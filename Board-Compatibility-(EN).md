@@ -1,4 +1,4 @@
-### Version 6.X Dev
+### Version 6.0
 If you don't find the listed system in your installation, it means it hasn't been fully integrated yet. Have a little patience, please. We are working on it... 😃  
 
 see the legend below
@@ -65,13 +65,13 @@ see the legend below
 | Ports | :x: | :x: | :x: | :x: | :x: | :x: | :x: |
 | PR Boom | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Residual VM | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| Sammy Atomiswave | :x: | :x: | :x: | :white_check_mark: | :x: | :white_check_mark: | :white_check_mark: |
+| Sammy Atomiswave | :x: | :x: | :x: | :x: | :x: | :x: | :x: |
 | Satellaview | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Scumm VM | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Sega 32X | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Sega CD | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| Sega NAOMI | :x: | :x: | :x: | :white_check_mark: | :x: | :white_check_mark: | :white_check_mark: |
-| Sega Saturn | :x: | :x: | :x: | :white_check_mark: | :x: | :white_check_mark: | :white_check_mark: |
+| Sega NAOMI | :x: | :x: | :x: | :x: | :x: | :x: | :x: |
+| Sega Saturn | :x: | :x: | :x: | :x: | :x: | :x: | :x: |
 | Sega SG 1000 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Super Nintendo | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Supergrafx | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
