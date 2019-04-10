@@ -73,6 +73,7 @@ Please keep in mind a GPU driver is not enough, the kernel must also be able to 
 
 | GPU AMD               | Status             | Recalbox version | Notes                                        | 
 | :-------------------- | :----------------: | :--------------: | :------------------------------------------: |
+| AMD Radeon HD 4850 512mo | :white_check_mark: | 6.0 Rc3 | work with CPU intel i5-3570K ||
 | AMD Radeon HD 4890 1Go         | :white_check_mark: | 4.1              |
 | AMD Radeon HD 6750M         | :white_check_mark: | 4.1              | some minor graphic bugs on the menu |
 | AMD Radeon HD 7970 3G | :x: | 18.04.20              | Not working (menu is very slow and unplayable) |
