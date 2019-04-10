@@ -22,11 +22,12 @@ The install script will:
 
 Installation procedure:
 * Get [root access on terminal](https://github.com/recalbox/recalbox-os/wiki/Root-access-on-terminal-%28EN%29)
-* Copy/paste to your terminal and execute the following command line if you have **Recalbox 2018**:
+* Copy/paste to your terminal and execute the following command line for **Recalbox 2018**:
 ```
 wget https://www.dropbox.com/s/jp85fh6j4lkoz8m/install.sh && chmod +x install.sh && ./install.sh
 ```
-* Copy/paste to your terminal and execute the following command line if you have **Recalbox V6**:
+
+* Copy/paste to your terminal and execute the following command line for **Recalbox V6**:
 ```
 wget https://www.dropbox.com/s/1c63n1kakkpylbw/install_6x.sh && chmod +x install_6x.sh && ./install_6x.sh
 ```
