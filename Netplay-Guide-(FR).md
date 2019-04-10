@@ -283,9 +283,9 @@ Mais, une exception notable est le même jeu GB / GBC Netplay via les cores TGB-
 
 **A. Arcades :**
 
-* Fba_libretro (core fba_libretro 0.2.97.43)
+* Fba_libretro (core fba_libretro Romset 0.2.97.44)
 * mame 2003 (core mame_078)
-* neogeo (core fba_libretro 0.2.97.43)
+* neogeo (core fba_libretro Romset 0.2.97.44)
 
 **B. Consoles :**
 
