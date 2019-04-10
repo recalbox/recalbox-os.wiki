@@ -24,13 +24,13 @@ Vous devez respecter 5 étapes pour que vos roms soient préparées pour jouer e
 
 ### **1. Arcades :**
 
-* Fba_libretro > Romset fba_libretro 0.2.97.43)
+* Fba_libretro > Romset fba_libretro 0.2.97.44)
 
 **Mame** Selon (Choisir le romset selon le core voulant être jouer)
 * Mame 2003 > Romset mame (0.78) [Default Core]
 * Mame 2010 > Romset mame (0.139)
 * imame4all > Romset mame (0.37b5)
-* Neo-geo   > core fba libretro 0.2.97.43)
+* Neo-geo   > core fba libretro 0.2.97.44)
 
 ### 2. Consoles :
 * Master-System (picodrive)
