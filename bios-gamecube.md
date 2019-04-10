@@ -2,13 +2,15 @@ bonjour je vous propose un tuto pour avoir le bios GameCube au démarrage de vos
 
 * monter votre Recalbox en mode écriture:
 
- connecter vous en ssh puis une fois log: `mount -o remount, rw /`
+ connecter vous en [ssh ](https://www.youtube.com/watch?v=Bt4aHZ2Xo2g) puis une fois log:
+
+ `mount -o remount, rw /`
 
 * aller dans le dossier /usr/share/dolphin-emu/sys/GC crée trois dossiers:
 
  `cd /usr/share/dolphin-emu/sys/GC/ & mkdir USA & mkdir JAP & mkdir EUR`
 
-* copier vos bios dans le bon dossier:
+* copier vos bios dans le bon dossier :
 
     `0cdda509e2da83c85bfe423dd87346cc` `IPL.bin` = Europe bios
 
