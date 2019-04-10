@@ -9,7 +9,7 @@ This integration method is temporary, waiting for the full support of the OGST c
 
 Prerequisite:
 * An ODROID XU4(Q) with the OGST Gaming Concole kit.
-* Recalbox installed (tested on the stable version 18.07.13 and the 2018 christmas beta).
+* Recalbox installed (tested on the stable version 18.07.13, 2018 christmas beta and V6-RC3).
 * Recalbox connected to internet.
 
 The install script will:
@@ -23,9 +23,17 @@ The install script will:
 Installation procedure:
 * Get [root access on terminal](https://github.com/recalbox/recalbox-os/wiki/Root-access-on-terminal-%28EN%29)
 * Copy/paste to your terminal and execute the following command line:
+
+For Recalbox 2018:
 ```
 wget https://www.dropbox.com/s/jp85fh6j4lkoz8m/install.sh && chmod +x install.sh && ./install.sh
 ```
+
+For Recalbox v6:
+```
+wget https://www.dropbox.com/s/1c63n1kakkpylbw/install_6x.sh && chmod +x install_6x.sh && ./install_6x.sh
+```
+
 That's it. Enjoy!
 
 Note:
