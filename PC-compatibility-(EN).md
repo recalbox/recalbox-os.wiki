@@ -3,7 +3,7 @@ If you do not see your PC it's not been tested (Please fill in the information i
 Please specify the brand and the specific model, if it's an assembled PC just specify the CPU and GPU.
 Don't hesitate to add details about overall performances you have with your configuration in the "notes" section.
 
-If you had any problem or any comment, put it in the note section too.
+If you had any problem or any comment, put it in the notes section too.
 
 # PC Model
 | Name                  | Status             | Recalbox version | Notes                                        | 
