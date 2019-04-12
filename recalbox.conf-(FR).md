@@ -261,6 +261,25 @@ exemple : `snes.configfile=/path/to/my/configfile.cfg`
 
 
 # ------------ A - System Options ----------- #
+#    Uncomment the system.power.switch you use
+;system.power.switch=ATX_RASPI_R2_6      # http://lowpowerlab.com/atxraspi/#installation
+;system.power.switch=MAUSBERRY           # http://mausberry-circuits.myshopify.com/pages/setup
+;system.power.switch=REMOTEPIBOARD_2003  # http://www.msldigital.com/pages/support-for-remotepi-board-2013
+;system.power.switch=REMOTEPIBOARD_2005  # http://www.msldigital.com/pages/support-for-remotepi-board-plus-2015
+;system.power.switch=WITTYPI             # http://www.uugear.com/witty-pi-realtime-clock-power-management-for-raspberry-pi
+;system.power.switch=PIN56ONOFF          # https://github.com/recalbox/recalbox-os/wiki/Add-a-start-stop-button-to-your-recalbox-(EN)
+;system.power.switch=PIN56PUSH           # https://github.com/recalbox/recalbox-os/wiki/Add-a-start-stop-button-to-your-recalbox-(EN)
+;system.power.switch=PIN356ONOFFRESET    # https://github.com/recalbox/recalbox-os/wiki/Add-a-start-stop-button-to-your-recalbox-(EN)
+;system.power.switch=PIN356PUSHRESET     # https://github.com/recalbox/recalbox-os/wiki/Add-a-start-stop-button-to-your-recalbox-(EN)
+
+## fbcp FrameBuffer Copy Program
+## For small TFT screen on GPIO and SPI
+## See https://github.com/recalbox/recalbox-os/wiki/Utility---Use-of-fbcp-for-small-TFT-screen-%28EN%29 for details
+## Needed for Waveshare 3.2" 3.5" TFT screen, 2.8" Adafruit screen
+## See https://github.com/recalbox/recalbox-os/wiki/TFT-Screen-SPI-Bus-%28EN%29
+## for support and configuration details needed by /boot/config.txt
+system.fbcp.enabled=0
+
 ## Splash screen duration
 ## 0: Video will be played for 20 seconds (default)
 ## -1: All the video will be played (it won't be stopped automatically)
@@ -280,6 +299,10 @@ system.security.enabled=0
 
 ## Recalbox API (REST)
 system.api.enabled=0
+
+## Allow a specific resolution for ES only from the command : tvservice -m [MODE]
+## Leave commented for the default usual behaviour
+;system.es.videomode=CEA 4 HDMI
 
 ## EmulationStation
 ### menu style
@@ -311,6 +334,10 @@ kodi.atstartup=0
 ## set x button shortcut (0,1)
 kodi.xbutton=1
 
+## Allow a specific resolution for Kodi only from the command : tvservice -m [MODE]
+## By default is using the default resolution of your screen
+kodi.videomode=default
+
 ## Kodi can wait for a network component before starting
 ## waithost is the ip or hostname that must answer to a ping to validate the availability
 ## waittime is the maximum time waited when kodi boots
@@ -320,6 +347,12 @@ kodi.xbutton=1
 ;kodi.network.waitmode=required
 ;kodi.network.waittime=10
 ;kodi.network.waithost=192.168.0.50
+
+## Hyperion
+## Hyperion allows you to use an ambilight like led system on your recalbox
+## Use hypercon to create your configuration file, and copy it in /recalbox/share/system/configs/hyperion/hyperion.config.json
+hyperion.enabled=0
+
 
 # ------------ B - Network ------------ #
 ## Set system hostname
@@ -400,6 +433,24 @@ controllers.ps3.driver=bluez
 controllers.gpio.enabled=0
 ## mk_gpio arguments, map=1 for one controller, map=1,2 for 2 (map=1,map=1,2)
 controllers.gpio.args=map=1,2
+## Custom mk_gpio arguments,
+## map=5 gpio1=Y-,Y+,X-,X+,start,select,a,b,tr,y,x,tl,hk  for one controller,
+## map=5 gpio1=pin1,pin2,pin3,.....,pin12,pin13
+## map=5,6 gpio1=Y-,Y+,X-,X+,start,select,a,b,tr,y,x,tl,hk gpio2=Y-,Y+,X-,X+,start,select,a,b,tr,y,x,tl,hk for 2 (map=5,map=5,6)
+## map=5,6 gpio1=gpiox,gpioy,gpioz,.....,gpiou,gpiov gpio2=gpiox,gpioy,gpioz,.....,gpiou,gpiov
+# where gpiox,gpioy,gpioz ... are NOT pin numbers on the connector, BUT location gpio numbered as in 
+# https://www.raspberrypi-spy.co.uk/wp-content/uploads/2012/06/Raspberry-Pi-GPIO-Layout-Model-B-Plus-rotated-2700x900.png
+## Set pin to -1 to disable it
+# controllers.gpio.args=map=5,6 gpio=4,17,27,22,10,9,25,24,23,18,15,14,2 gpio2=11,5,6,13,19,26,21,20,16,12,7,8,3
+## MCP configuration : GPIO and MCP can be used together. You can mix them.
+## map=0x20,0x21 for 2 mcp23017 on i2c bus
+#controllers.gpio.args=map=0x20,0x21,5,6 gpio=4,17,27,22,10,9,25,24,23,18,15,14,-1 gpio2=11,5,6,13,19,26,21,20,16,12,7,8,-1
+
+
+
+# ------------ D3 - Steam Controllers ------------ #
+## Enable steam controller service
+controllers.steam.enabled=0
 
 
 ## DB9 Controllers
@@ -442,14 +493,17 @@ updates.type=stable
 ## is redefined in the emulator
 
 ## Set game resolution for emulators
-## Please don't modify this setting
-## This arch does not support the video mode switch
+## select your mode from the command : tvservice -m [MODE]
+## CEA 5 HDMI : 1920x1080 @ 60Hz 16:9, clock:74MHz interlaced 
+## CEA 4 HDMI : 1280x720 @ 60Hz 16:9, clock:74MHz progressive
+## use 'default' for using the default resolution
+## use 'auto' : switches to CEA 4 HDMI if supported, else keep the current resolution
 ## (string)
-global.videomode=CEA 1 HDMI
+global.videomode=CEA 4 HDMI
 
 ## Shader set 
 ## Automatically select shaders for all systems
-## (none, retro, scanlines)
+## (none, retro, scanlines)
 global.shaderset=none
 
 ## Once enabled, your screen will be cropped, and you will have a pixel perfect image (0,1)
@@ -486,7 +540,8 @@ global.inputdriver=auto
 ;global.configfile=/path/to/my/configfile.cfg
 
 ## Demo screensaver parameters
-## Set the system list from which ES will run random games
+## Set the system list from which ES will run random games.
+## Empty list or unexisting key means all available systems
 global.demo.systemlist=3do,amigacd32,atari2600,atari5200,atari7800,daphne,fba_libretro,fds,gamegear,gba,lynx,mame,mastersystem,megadrive,neogeo,nes,ngpc,o2em,pcengine,sega32x,sg1000,snes
 ## Default demo game sessions last 90s. Change this value if you want shorter or longer sessions
 ;global.demo.duration=90
@@ -494,6 +549,7 @@ global.demo.systemlist=3do,amigacd32,atari2600,atari5200,atari7800,daphne,fba_li
 # ------------ I - EMULATORS CHOICES ----------- #
 ## You can override the global configurations here
 ## Here is the snes example
+;snes.videomode=CEA 4 HDMI
 ;snes.core=snes9x2010
 ;snes.shaders=/recalbox/share/shaders/shaders_glsl/mysnesshader.gplsp
 ;snes.ratio=16/9
@@ -505,13 +561,11 @@ global.demo.systemlist=3do,amigacd32,atari2600,atari5200,atari7800,daphne,fba_li
 ## If you do not want recalboxOS to generate the configuration for the emulator: 
 ;snes.configfile=/path/to/my/configfile.cfg
 
-## Default cores for x86
+## Default cores for RPi3
 snes.core=snes9x2010
 gba.core=mgba
 mame.core=mame2003
 nes.core=fceunext
-n64.core=glide64mk2
-psx.core=mednafen_psx_hw
 
 ## NeoGeo emulator 
 ## You can use pifba or a libretro core (fba2x,libretro)
@@ -519,10 +573,17 @@ neogeo.emulator=libretro
 ## If you set libretro as neogeo.emulator, the line below sets the retroarch core (fbalpha, mame2000)
 neogeo.core=fbalpha
 
-## wiimotes
-## real wiimotes must not be paired with recalbox system so that they can work with the wii emulator
-## set emulatedwiimotes to 1 to emulate wiimotes with standard pads
-wii.emulatedwiimotes=0
+## N64 emulator is configured to display a screen with a 640x480 resolution (native n64 resolution)
+## So you must use one of these video modes (DMT 4 HDMI,CEA 1 HDMI).
+## If your screen is not compatible with one of these video modes, please check the recalbox's wiki.
+n64.videomode=DMT 4 HDMI
+## If you are using a CRT screen, please change the setting above with this one : 
+# n64.videomode=default
+
+## Dreamcast emulator
+## Like N64, such a CPU intensive emulator needs a small resolution
+## Consider DMT 4 HDMI (640*480) or DMT 9 HDMI (800*600). If you have a black screen on dreamcast, try DMT 9 HDMI here
+dreamcast.videomode=DMT 4 HDMI
 
 ## Demo screensaver parameters
 ## Include or exclude a particular system from the demo screensaver
@@ -541,5 +602,6 @@ global.netplay.systems=fba_libretro,mame,mastersystem,megadrive,neogeo,nes,pceng
 global.netplay.lobby=http://lobby.libretro.com/list/
 
 ## Configurations generated by Recalbox
+
 ```
 
