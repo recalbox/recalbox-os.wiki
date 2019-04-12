@@ -6,7 +6,7 @@ Nous tenons à remercier toutes les personnes qui contribuent à fournir des ém
 RecalboxOS utilise [**RetroArch**](https://github.com/libretro/RetroArch), créé par [Twinaphex](https://github.com/twinaphex), comme interface pour les émulateurs.
 
 ## Emulateurs
-Voici la liste, non exhaustive, des émulateurs disponibles sur les systèmes RecalboxOS:
+Voici la liste, des émulateurs disponibles sur les systèmes RecalboxOS:
 
  - **Atari 800** : [atari800](https://github.com/libretro/libretro-atari800)
  - **Atari 2600** : [stella](https://github.com/libretro/stella-libretro)
@@ -15,6 +15,7 @@ Voici la liste, non exhaustive, des émulateurs disponibles sur les systèmes Re
  - **Atari Jaguar** : [virtualjaguar](https://github.com/libretro/virtualjaguar-libretro) 
  - **Atari ST** : [hatari](https://github.com/libretro/hatari)
  - **Atari Linx** : [handy](https://github.com/libretro/libretro-handy)
+ - **Amiga** : 
  - **Apple II** : [linapple]()
  - **Amstrad CPC** : [crocods](https://github.com/libretro/libretro-crocods) / [cap 32](https://github.com/libretro/libretro-cap32)
  - **Commodore 64** : [vice x64](https://github.com/libretro/vice-libretro)
@@ -44,7 +45,7 @@ Voici la liste, non exhaustive, des émulateurs disponibles sur les systèmes Re
  - **NeoGeoCD** : [fbalpha](https://github.com/libretro/fbalpha)
  - **NeoGeo Pocket - NeoGeo Pocket Color** : [beetle-ngp](https://github.com/libretro/beetle-ngp-libretro)
  - **NES** : [fceumm](https://github.com/libretro/libretro-fceumm) / [fceu-next](https://github.com/libretro/fceu-next) / [nestopia](https://github.com/libretro/nestopia) / [QuickNES](https://github.com/libretro/QuickNES_Core)
- - **oric** : 
+ - **Oric** : 
  - **Panasonic 3do** : [4do](https://github.com/libretro/4do-libretro)
  - **Pc98** : [np2kai](https://github.com/libretro/NP2kai)
  - **PCEngine/PCEngine CD** : [libretro-beetle-pce-fast](https://github.com/libretro/beetle-pce-fast-libretro) / [beetle-supergrafx](https://github.com/libretro/beetle-supergrafx-libretro)
