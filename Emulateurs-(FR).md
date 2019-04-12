@@ -49,7 +49,7 @@ Voici la liste, des émulateurs disponibles sur les systèmes RecalboxOS:
  - **Oric** : oricatmos
  - **Panasonic 3do** : [4do](https://github.com/libretro/4do-libretro)
  - **PCEngine/PCEngine CD** : [beetle-pce-fast](https://github.com/libretro/beetle-pce-fast-libretro) / [beetle-supergrafx](https://github.com/libretro/beetle-supergrafx-libretro)
- - **PCfx** : 
+ - **PCfx** : [beetle pcfx](https://github.com/libretro/beetle-pcfx-libretro)
  - **Playstation** : [pcsx-rearmed](https://github.com/libretro/pcsx_rearmed) / [beetle-psx(-hw)](https://github.com/libretro/beetle-psx-libretro)
  - **Pokémini** : [pokemini](https://github.com/libretro/PokeMini)
  - **Samcoupé** : simcoupe
