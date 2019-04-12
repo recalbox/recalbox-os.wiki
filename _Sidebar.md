@@ -33,6 +33,7 @@
 - [[Boards compatibles|Boards compatibles-(FR)]]
 - [[PC Compatibles|PC Compatibles-(FR)]]
 - [[Périphériques compatibles|Compatibility-(EN)]]
+- [[Releases|Releases-(FR)]]
 - [[FAQ|FAQ]]
 - [[Sécurité|Sécurité-(FR)]]
 
