@@ -66,6 +66,25 @@ _Recalbox ( depuis la v3.3.0-beta-11)_
 * Vous pouvez trouver la liste des jeux compatibles sur la RecalBox à l'emplacement suivant _(bientôt)_
 * Vous trouverez le fichier .dat pour vérifier les roms avec clrmamepro à l'emplacement suivant [/recalbox/recalbox-os/master/wiki/dat/mame2003.dat](https://raw.githubusercontent.com/recalbox/recalbox-buildroot/rb-4.0.X/board/recalbox/fsoverlay/recalbox/share_init/roms/mame/clrmamepro/mame2003/mame2003.dat)
 
+**lr-mame2003-plus**
+
+MAME 2003-Plus (également appelé MAME 2003+ et mame2003-plus) est un noyau d'émulateur de système arcade libretro qui met l'accent sur des performances élevées et une compatibilité étendue avec les périphériques mobiles, les ordinateurs à carte unique, les systèmes intégrés et autres plates-formes similaires.
+
+Afin de tirer parti des performances et des exigences matérielles moindres d'une architecture MAME antérieure, MAME 2003-Plus a commencé avec le code base de MAME 2003, lui-même dérivé de xmame 0.78. Sur cette base, les contributeurs de MAME 2003-Plus ont rétro porté le support de plusieurs centaines de jeux supplémentaires, ainsi que d’autres fonctionnalités non présentes à l’origine dans MAME 0.78.
+
+Roms Dir: /home/pi/RetroPie/roms/mame-libretro
+Samples Dir: /home/pi/RetroPie/BIOS/mame2003-plus/samples/
+Binary Dir: /opt/retropie/libretrocores/lr-mame2003-plus
+Config Dir: /opt/retropie/configs/mame-libretro/retroarch.cfg
+MAME Version: 0.78-0.188 (MAME 0.78 en tant que ligne de base avec d'autres ROM basées sur des jeux de roms MAME ultérieurs)
+
+Active Sets: 4850
+BIOS: 15
+CHDs: 30
+Samples: 66 + 6 Optional "Soundtrack Samples"
+MAME 2003-Plus XML DAT File
+
+
 #### lr-mame2010
 _Recalbox (depuis recalbox 2018.02.x). Basé sur le romset mame 0.139
 * MAME Version: 0.139 (August 2010)
