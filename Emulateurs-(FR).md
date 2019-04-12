@@ -21,7 +21,7 @@ Voici la liste, non exhaustive, des émulateurs disponibles sur les systèmes Re
  - **DosBox**: voir aussi la [page Wiki DosBox](DosBox-(FR))
  - **Dreamcast** : [reicast](https://reicast.com/)
  - **Fairchild** : [freechaf](https://github.com/libretro/FreeChaF)
- - **Famicom Disk System** : [libretro-nestopia](https://github.com/libretro/nestopia)
+ - **Famicom Disk System** : [nestopia](https://github.com/libretro/nestopia)
  - **FBA** : 
 
 **version original porté sur Raspberry Pi par Squid** : [piFBA](https://code.google.com/p/pifba/)
@@ -49,8 +49,8 @@ Voici la liste, non exhaustive, des émulateurs disponibles sur les systèmes Re
  - **Pc98** : [np2kai](https://github.com/libretro/NP2kai)
  - **PCEngine/PCEngine CD** : [libretro-beetle-pce-fast](https://github.com/libretro/beetle-pce-fast-libretro) / [beetle-supergrafx](https://github.com/libretro/beetle-supergrafx-libretro)
  - **Playstation** : [pcsx-rearmed](https://github.com/libretro/pcsx_rearmed) / [beetle-psx and beetle-psx-hw](https://github.com/libretro/beetle-psx-libretro)
- - **Pokémini** :
- - **Sharp 68000** :  
+ - **Pokémini** : [pokemini](https://github.com/libretro/PokeMini)
+ - **Sharp 68000** :  [px68k](https://github.com/libretro/px68k-libretro)
  - **Sinclair ZXspectrum - Sinclair ZX81** : 
  - **Super Famicon Satellaview/Sufami Turbo** : [snes9x](https://github.com/libretro/snes9x) 
  - **Supergrafx** : [beetle-supergrafx](https://github.com/libretro/beetle-supergrafx-libretro)
@@ -61,8 +61,8 @@ Voici la liste, non exhaustive, des émulateurs disponibles sur les systèmes Re
  - **ScummVM**: voir aussi la [page Wiki ScummVM](ScummVM-(FR))
  - **ResidualVM**: voir aussi la [page Wiki ResidualVM](ResidualVM-(FR))
  - **Thomson MO/TO**: [theodore](https://github.com/libretro/theodore) voir aussi la [page Wiki Thomson](Thomson-TO8-sur-Recalbox-(FR))
- - **vectrex** : 
+ - **vectrex** : [vecx](https://github.com/libretro/libretro-vecx)
  - **VideoPack** : [O2em](https://github.com/libretro/libretro-o2em)
- - **VirtualBoy** : 
+ - **VirtualBoy** : [beetle vb](https://github.com/libretro/beetle-vb-libretro)
  - **WonderSwan - WonderSwan Color** : 
  - ...
