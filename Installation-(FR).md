@@ -1,7 +1,8 @@
 
 Vous pouvez installer **recalboxOS** sur une carte SD formatée en FAT32.   
 **Vous devez utiliser au moins une carte SD de 8GB, et nous recommandons les cartes Sandisk Ultra.**
-Sur une version Recalbox x86 et x86_64 Vous pouvez installer **recalboxOS** sur un disque dur ou une clé usb 
+
+Sur une version Recalbox x86 et x86_64 Vous pouvez installer **recalboxOS** sur un disque dur ou une clé usb. 
 
 Utilisez le logiciel de formatage disponible à cette adresse : https://www.sdcard.org/downloads/formatter_4/ si vous êtes sous Windows ou MacOSX, ou GParted si vous êtes sous Linux.  
 
