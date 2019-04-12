@@ -1,0 +1,1 @@
+[Boards compatibles](https://github.com/recalbox/recalbox-os/wiki/Board-Compatibility-%28EN%29)
