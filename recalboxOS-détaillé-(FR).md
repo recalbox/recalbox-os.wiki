@@ -32,24 +32,5 @@ Si vous voulez aller plus loin, et apprendre comment compiler et modifier **reca
 
 -La troisième partition de type EXT4, nommée SHARE, est montée sur le point de montage /recalbox/share et contient toutes les roms, bios, sauvegardes et captures d'écran.
 
-## Émulateurs
+## [Emulateurs](https://github.com/recalbox/recalbox-os/wiki/Emulateurs-%28FR%29#emulateurs)
 
-Voici la liste non exhaustive des émulateurs **recalboxOS** avec leurs systèmes:
-
-- **FBA** : piFBA porté sur raspberrypi par Squid (https://code.google.com/p/pifba/) et modifié par digitalLumberjack (https://github.com/digitalLumberjack/pifba)
-- retroarch créé par twinaphex (https://github.com/libretro/RetroArch)
-- **Atari 2600** : libretro-stella (https://github.com/libretro/stella-libretro)
-- **NES** : libretro-fceu-next (https://github.com/libretro/fceu-next)
-- **Game Boy/Game Boy color** : libretro-gambatte (https://github.com/libretro/gambatte-libretro)
-- **Game Boy Advance** : libretro-gpsp (https://github.com/libretro/gpsp)
-- **Super Nintendo** : libretro-pocketsnes (https://github.com/libretro/pocketsnes-libretro)
-- **Master System** : libretro-picodrive (https://github.com/libretro/picodrive)
-- **Megadrive (Genesis)** : libretro-picodrive (https://github.com/libretro/picodrive)
-- **iMame4all** : libretro-imame4all (https://github.com/libretro/imame4all-libretro)
-- **PCEngine/PCEngine CD** : libretro-beetle-pce-fast (https://github.com/libretro/beetle-pce-fast-libretro)
-- **MSX1/2** : libretro-fmsx (https://github.com/libretro/fmsx-libretro)
-- **Playstation** : libretro-pcsx-rearmed (https://github.com/libretro/pcsx_rearmed)
-- **Sega SG1000** : libretro-genesis-plus-gx (https://github.com/libretro/Genesis-Plus-GX)
-- **Sega CD** : libretro-picodrive (https://github.com/libretro/picodrive)
-- **Sega 32x** : libretro-picodrive (https://github.com/libretro/picodrive)
-- **Famicom Disk System** : libretro-nestopia (https://github.com/libretro/nestopia)
