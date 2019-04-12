@@ -60,34 +60,6 @@ _Recalbox (since v3.3.0-beta-11)_
 #### libretro FBA  
 *  libretro FBA is a libretro version of FBA. It brings new games compatibility and is only available on RPI2. For exemple, it's the only one can lauch capcom [CPSIII](https://en.wikipedia.org/wiki/CP_System_III#List_of_games) games.
 
-_Recalbox (v3.2.11)_
-* It uses the FBA romset version : *FBA 0.2.97.30** which is based on MAME 0.154 (Jul 2014)
- * Size : 9.15GB
- * Romsets emulated : 3,369 (includes clones etc...)
- * Active Sets 3369/3369
- * ·Parents 710/710
- * ·Clones 2146/2146
- * ·Others 508/508
- * ·BIOS 5/5  
-* _roms folder :_ fba_libretro
-* You can find the list of compatible games in your recalbox at  [/recalbox/board/recalbox/share/roms/fba_libretro/fba_libretro_gamelist.txt](https://raw.githubusercontent.com/digitalLumberjack/recalbox-buildroot/recalbox/board/recalbox/share/roms/fba_libretro/fba_libretro_gamelist.txt)
-* You can find the .dat file with rom checksum for clrmamepro at [/recalbox/share/roms/fba_libretro/clrmamepro/imame4all.dat](https://raw.githubusercontent.com/digitalLumberjack/recalbox-buildroot/recalbox/board/recalbox/share/roms/fba_libretro/clrmamepro/fbalibretro.dat)
-
-_Recalbox (v3.3.0-b7 to v3.3.0-b14)_
-* It uses the FBA romset version : *FBA 0.2.97.36* which is based on MAME 0.161 (April 2015)
- * Romsets emulated : 3 743 (includes clones etc...)
- * Active Sets 3743/3743
- * ·Parents 802/802
- * ·Clones 2408/2408
- * ·Others 533/533
- * ·BIOS 6/6  
-
-_Recalbox (v3.3.0-b15 to v4.0.3)_
-* It uses the FBA romset version : *FBA 0.2.97.37* which is based on MAME 0.167 (November 2015)
-* You can find the changelog at [fbalpha changelog](http://www.fbalpha.com/view/227/)
-* You can find the list of compatible games in your recalbox at [/libretro/libretro-fba/blob/master/gamelist.txt](https://github.com/libretro/libretro-fba/blob/master/gamelist.txt)
-* You can find the .dat file with rom checksum for clrmamepro at [/recalbox/recalbox-os/master/wiki/dat/fba_0.2.97.37.dat](https://raw.githubusercontent.com/recalbox/recalbox-os/master/wiki/dat/fba_0.2.97.37.dat)
-
 _Recalbox (since 6.0)_
 * It uses the FBA romset version : *FBA 0.2.97.44* which is based on MAME 0.189
 * You can find the changelog at [fbalpha changelog](https://www.fbalpha.com/view/240/)
