@@ -62,7 +62,10 @@ Le `;` au début d'une ligne, signifie que celle-ci est désactivée. Retirez le
 - **H - Configuration globale émulateurs - détaillée ci-dessous**
 - **I - Configuration des émulateurs par core**   
 - **J - Configuration Netplay**
-
+  - activer / désactiver le netplay
+  - définir le surnom afficher dans le lobby Netplay
+  - définir le port réseau
+  - activer / désactiver le MITM
 ## II - Configuration des émulateurs
 ### 1 - Configuration globale
 
