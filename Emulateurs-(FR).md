@@ -15,13 +15,13 @@ Voici la liste, des émulateurs disponibles sur les systèmes RecalboxOS:
  - **Atari Jaguar** : [virtualjaguar](https://github.com/libretro/virtualjaguar-libretro) 
  - **Atari ST** : [hatari](https://github.com/libretro/hatari)
  - **Atari Linx** : [handy](https://github.com/libretro/libretro-handy)
- - **Amiga** : 
+ - **Amiga CD32** : 
  - **Apple II** : [linapple]()
  - **Amstrad CPC** : [crocods](https://github.com/libretro/libretro-crocods) / [cap 32](https://github.com/libretro/libretro-cap32)
  - **Commodore 64** : [vice x64](https://github.com/libretro/vice-libretro)
  - **DosBox**: voir aussi la [page Wiki DosBox](DosBox-(FR))
  - **Dreamcast** : [reicast](https://reicast.com/)
- - **Fairchild** : [freechaf](https://github.com/libretro/FreeChaF)
+ - **Fairchild Channel F** : [freechaf](https://github.com/libretro/FreeChaF)
  - **Famicom Disk System** : [nestopia](https://github.com/libretro/nestopia)
  - **FBA** : 
 
@@ -41,16 +41,18 @@ Voici la liste, des émulateurs disponibles sur les systèmes RecalboxOS:
  - **MSX1/2** : [fmsx](https://github.com/libretro/fmsx-libretro)
  - **N64** : [glupen ](https://github.com/libretro/mupen64plus-libretro) / 
  - **Nds** : [desmume](https://github.com/libretro/desmume) / [melonDS](https://github.com/libretro/melonDS)
+ - **NEC Pc9801** : [np2kai](https://github.com/libretro/NP2kai)
  - **NeoGeo** : [mame 2003](https://github.com/libretro/mame2003-libretro) / [fbalpha](https://github.com/libretro/fbalpha) / [mame 2010](https://github.com/libretro/mame2010-libretro)
  - **NeoGeoCD** : [fbalpha](https://github.com/libretro/fbalpha)
  - **NeoGeo Pocket - NeoGeo Pocket Color** : [beetle-ngp](https://github.com/libretro/beetle-ngp-libretro)
  - **NES** : [fceumm](https://github.com/libretro/libretro-fceumm) / [fceu-next](https://github.com/libretro/fceu-next) / [nestopia](https://github.com/libretro/nestopia) / [QuickNES](https://github.com/libretro/QuickNES_Core)
  - **Oric** : 
  - **Panasonic 3do** : [4do](https://github.com/libretro/4do-libretro)
- - **Pc98** : [np2kai](https://github.com/libretro/NP2kai)
  - **PCEngine/PCEngine CD** : [libretro-beetle-pce-fast](https://github.com/libretro/beetle-pce-fast-libretro) / [beetle-supergrafx](https://github.com/libretro/beetle-supergrafx-libretro)
+ - **PCfx** : 
  - **Playstation** : [pcsx-rearmed](https://github.com/libretro/pcsx_rearmed) / [beetle-psx and beetle-psx-hw](https://github.com/libretro/beetle-psx-libretro)
  - **Pokémini** : [pokemini](https://github.com/libretro/PokeMini)
+ - **Samcoupé** : 
  - **Sharp 68000** :  [px68k](https://github.com/libretro/px68k-libretro)
  - **Sinclair ZXspectrum - Sinclair ZX81** : 
  - **Super Famicon Satellaview/Sufami Turbo** : [snes9x](https://github.com/libretro/snes9x) 
