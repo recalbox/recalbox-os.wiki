@@ -30,6 +30,7 @@
 - [[Traduction|Traduction-(FR)]]
 - [[Mini tutoriels|Mini-How-To-(FR)]]
 - [[Configuration Moonlight|Setup-moonlight-(FR)]]
+- [[Boards compatibles|Boards compatibles-(FR)]]
 - [[PC Compatibles|PC Compatibles-(FR)]]
 - [[Périphériques compatibles|Compatibility-(EN)]]
 - [[FAQ|FAQ]]
