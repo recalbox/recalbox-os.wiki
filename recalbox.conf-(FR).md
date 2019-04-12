@@ -3,9 +3,11 @@
 Recalbox possède un outil de configuration avancée nommé `recalbox.conf`qui vous permet de modifier des options qui ne sont pas disponibles dans emulationstation.
 
 Pour l'éditer vous pouvez utiliser soit : 
-- le moyen le plus simple est d'utiliser le webmanager. Ce dernier est accessible via :  
-Windows: `http://recalbox/` ou saisissez votre adresse IP.   
-Linux/Mac: `http://recalbox.local/` ou saisissez votre adresse IP.   
+- le moyen le plus simple est d'utiliser [le web manager](https://www.youtube.com/watch?v=pxq_8RXSRjg). Ce dernier est accessible via :  
+
+    Windows: `http://recalbox/` ou saisissez votre adresse IP.   
+    Linux/Mac: `http://recalbox.local/` ou saisissez votre adresse IP.
+   
 Dans le menu du gauche, allez maintenant dans `recalbox.conf`   
 - Les dossiers de recalbox partagés sur le réseau local. Le fichier **`recalbox.conf`** est disponible dans le répertoire nommé **`system`**.
 - Un [[accès root|accès-root-sur-Terminal--(FR)]] et éditer le fichier présent dans le système à l'emplacement `/recalbox/share/system/recalbox.conf`.
@@ -135,6 +137,7 @@ Chaque émulateur peut être configuré de manière indépendante. Utilisez le n
  _, segacd_
  _, dreamcast_
  _, neogeo_
+ _, neogeocd_
  _, mame_
  _, fba_
  _, fba_libretro_
@@ -149,7 +152,9 @@ Chaque émulateur peut être configuré de manière indépendante. Utilisez le n
  _, pcengine_
  _, pcenginecd_
  _, supergrafx_
+ _, atari800_
  _, atari2600_
+ _, atari5200_
  _, atari7800_
  _, atarist_
  _, apple2_
@@ -169,47 +174,78 @@ Chaque émulateur peut être configuré de manière indépendante. Utilisez le n
  _, psx_
  _, psp_
  _, moonlight_
-  
+ _, jaguar_
+ _, oric_
+ _, intellivision_
+ _, sharp x68000_
+ _, sinclair zx spectrum_
+ _, sinclair zx 81_
+
 
 **Liste des cores libretro de chaque système :**  
-
-  * **snes :** pocketsnes - snes9x_next - catsfc - snes9x  
- * **nes / fds :** fceumm - fceunext - nestopia  
- * **n64 :** mupen64plus  - glupen64  
- * **gamecube / wii :** dolphin  
- * **gb / gbc :** gambatte - tgbdual  
- * **gba :** gpsp - mgba - meteor  
- * **virtualboy :** vb  
- * **megadrive / mastersystem / gamegear / sega32x / segacd / sg1000 :** genesisplusgx - picodrive  
- * **dreamcast :** reicast  
- * **neogeo :** imame4all - mame2003 - mame2010 - fba  
- * **mame :** imame4all - mame2003 - mame2010   
- * **fba_libretro :** fba   
- * **ngp / ngpc :** mednafen_ngp  
- * **gw :** gw  
- * **vectrex :** vecx  
- * **lynx :** handy - mednafen_lynx  
- * **lutro :** lutro  
- * **wswan / wswanc :** mednafen_wswan  
- * **pcengine / pcenginecd /supergrafx :** mednafen_supergrafx - pce  
+ 
+ * **3d0 panasonic :** 4d0 
+ * **amstradcpc :** cap32 
+ * **atari800 :** atari800
  * **atari2600 :** stella  
+ * **atari5200 :** atari800
  * **atari7800 :** prosystem   
- * **atarist :** hatari  
- * **c64 :** vice  
- * **amstradcpc :** cap32  
- * **apple2 :** lineapple  
+ * **atarist :** hatari
+ * **c64 :** vice 
+ * **cavestory :** nxengine
+ * **colecovision :** bluemsx  
+ * **fairchild :** freechaf 
+ * **fba_libretro :** fba_alpha
+ * **gb / gbc :** gambatte - tgbdual -mgba
+ * **gba :** gpsp - mgba - meteor 
+ * **gw :** gw 
+ * **intellivision :** freeintv
+ * **jaguar:** virtualjaguar   
+ * **lynx :** handy - mednafen_lynx  
+ * **lutro :** lutro 
+ * **msx / msx1 / msx2:** bluemsx - fmsx  
+ * **mame :** imame4all - mame2003 - mame2010 - mame2003-plus
+ * **megadrive / mastersystem / gamegear / sega32x / segacd / sg1000 :** genesisplusgx - picodrive 
+ * **n64 :** mupen64plus  - glupen64 
+ * **nds :** desmume - melonds
+ * **neogeo :** imame4all - mame2003 - mame2010 - fba_alpha
+ * **neogeocd:** fba_alpha     
+ * **nes / fds :** fceumm - fceunext - nestopia 
+ * **ngp / ngpc :** mednafen_ngp 
+ * **o2em :** o2em 
+ * **pc98 :**  np2kai 
+ * **pcengine / pcenginecd /supergrafx :** mednafen_supergrafx - pce
+ * **pokémon mini :**  pokemini
+ * **prboom :** prboom  
+ * **psx :** pcsx_rearmed - mednafen_psx - mednafen_psx_hw
+ * **scummvm :** scummvm 
+ * **sharp x68000 :** px68k 
+ * **sinclair zx spectrum /sinclair zx81:** fuse    
+ * **snes / satellaview /sufami turbo :** snes9x2005 - snes9x2010 - snes9x
+ * **thomson  :** theodore
+ * **videopack :** o2em  
+ * **virtualboy :** vb  
+ * **vectrex :** vecx  
+ * **wswan / wswanc :** mednafen_wswan  
  * **zx81 :** zx81  
  * **zxspectrum :** fuse  
- * **o2em :** o2em  
- * **colecovision :** bluemsx  
- * **dos :** dosbox  
- * **scummvm :** scummvm  
- * **msx / msx1 / msx2:** bluemsx - fmsx  
- * **prboom :** prboom  
- * **psx :** pcsx_rearmed - mednafen_psx  
- * **psp :** ppsspp  
- * **cavestory :** nxengine  
- * **moonlight :** moonlight   
+
+liste des cores standalones : 
+
+ * **apple2 :** lineapple
+ * **dos :** dosbox 
+ * **dreamcast :** reicast
+ * **gamecube/wii :** dolphin
+ * **oric :** oricatmos
+ * **psp :** ppsspp
+
+
+
+
+
+
+
+
 
 **Variables disponibles :**
 * **videomode** : défini le mode vidéo (utilisez tvservice pour obtenir les valeurs compatibles).  
