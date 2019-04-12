@@ -15,7 +15,7 @@ Voici la liste, des émulateurs disponibles sur les systèmes RecalboxOS:
  - **Atari Jaguar** : [virtualjaguar](https://github.com/libretro/virtualjaguar-libretro) 
  - **Atari ST** : [hatari](https://github.com/libretro/hatari)
  - **Atari Linx** : [handy](https://github.com/libretro/libretro-handy)
- - **Amiga CD32** : 
+ - **Amiga CD32** : amiberry
  - **Apple II** : [linapple]()
  - **Amstrad CPC** : [crocods](https://github.com/libretro/libretro-crocods) / [cap 32](https://github.com/libretro/libretro-cap32)
  - **Commodore 64** : [vice x64](https://github.com/libretro/vice-libretro)
@@ -35,7 +35,7 @@ Voici la liste, des émulateurs disponibles sur les systèmes RecalboxOS:
  - **GameCube - Wii** : [dolphin-emu](https://fr.dolphin-emu.org/)
  - **GameGear** : [genesisplus-gx](https://github.com/libretro/Genesis-Plus-GX)
  - **intellivision** : [freeintv](https://github.com/libretro/FreeIntv)
- - **Mame** : [libretro-imame4all](https://github.com/libretro/imame4all-libretro) / [mame 2003](https://github.com/libretro/mame2003-libretro) / [mame 2003 plus](https://github.com/libretro/mame2003-plus-libretro) / [mame 2010](https://github.com/libretro/mame2010-libretro)
+ - **Mame** : [imame4all](https://github.com/libretro/imame4all-libretro) / [mame 2003](https://github.com/libretro/mame2003-libretro) / [mame 2003 plus](https://github.com/libretro/mame2003-plus-libretro) / [mame 2010](https://github.com/libretro/mame2010-libretro)
  - **Master System** : [picodrive](https://github.com/libretro/picodrive) / [genesisplus-gx](https://github.com/libretro/Genesis-Plus-GX)
  - **Megadrive (Genesis)** : [picodrive](https://github.com/libretro/picodrive) / [genesisplus-gx](https://github.com/libretro/Genesis-Plus-GX)
  - **MSX1/2** : [fmsx](https://github.com/libretro/fmsx-libretro)
@@ -46,15 +46,16 @@ Voici la liste, des émulateurs disponibles sur les systèmes RecalboxOS:
  - **NeoGeoCD** : [fbalpha](https://github.com/libretro/fbalpha)
  - **NeoGeo Pocket - NeoGeo Pocket Color** : [beetle-ngp](https://github.com/libretro/beetle-ngp-libretro)
  - **NES** : [fceumm](https://github.com/libretro/libretro-fceumm) / [fceu-next](https://github.com/libretro/fceu-next) / [nestopia](https://github.com/libretro/nestopia) / [QuickNES](https://github.com/libretro/QuickNES_Core)
- - **Oric** : 
+ - **Oric** : oricatmos
  - **Panasonic 3do** : [4do](https://github.com/libretro/4do-libretro)
- - **PCEngine/PCEngine CD** : [libretro-beetle-pce-fast](https://github.com/libretro/beetle-pce-fast-libretro) / [beetle-supergrafx](https://github.com/libretro/beetle-supergrafx-libretro)
+ - **PCEngine/PCEngine CD** : [beetle-pce-fast](https://github.com/libretro/beetle-pce-fast-libretro) / [beetle-supergrafx](https://github.com/libretro/beetle-supergrafx-libretro)
  - **PCfx** : 
- - **Playstation** : [pcsx-rearmed](https://github.com/libretro/pcsx_rearmed) / [beetle-psx and beetle-psx-hw](https://github.com/libretro/beetle-psx-libretro)
+ - **Playstation** : [pcsx-rearmed](https://github.com/libretro/pcsx_rearmed) / [beetle-psx(-hw)](https://github.com/libretro/beetle-psx-libretro)
  - **Pokémini** : [pokemini](https://github.com/libretro/PokeMini)
- - **Samcoupé** : 
+ - **Samcoupé** : simcoupe
  - **Sharp 68000** :  [px68k](https://github.com/libretro/px68k-libretro)
- - **Sinclair ZXspectrum - Sinclair ZX81** : 
+ - **Sinclair ZXspectrum** : fuse 
+ - **Sinclair ZX81** : 81
  - **Super Famicon Satellaview/Sufami Turbo** : [snes9x](https://github.com/libretro/snes9x) 
  - **Supergrafx** : [beetle-supergrafx](https://github.com/libretro/beetle-supergrafx-libretro)
  - **Sega SG1000** : [genesis-plus-gx](https://github.com/libretro/Genesis-Plus-GX)
