@@ -66,7 +66,7 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[Utiliser une télécommande infrarouge|Utiliser-une-telecommande-infrarouge-(FR)]]
 - [[Guide complet sur la configuration video|Guide-complet-sur-la-configuration-video-(FR)]]   
 - [[Audio HiFiBerry|Audio-HiFiBerry-(FR)]]
-- [[Changer la resolution, la sortie video sous x86 x86_64]]
+- [Changer-la-resolution-la-sortie-video-sous-x86-x86_64](https://github.com/recalbox/recalbox-os/wiki/Changer-la-resolution-la-sortie-video-sous-x86-x86_64)
 
 #### Contrôleurs
 - [[Les pilotes des manettes PS3|PS3-controllers-drivers-(FR)]]
