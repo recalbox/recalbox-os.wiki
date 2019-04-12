@@ -228,23 +228,6 @@ Chaque émulateur peut être configuré de manière indépendante. Utilisez le n
  * **zx81 :** zx81  
  * **zxspectrum :** fuse  
 
-liste des cores standalones : 
-
- * **apple2 :** lineapple
- * **dos :** dosbox 
- * **dreamcast :** reicast
- * **gamecube/wii :** dolphin
- * **oric :** oricatmos
- * **psp :** ppsspp
-
-
-
-
-
-
-
-
-
 **Variables disponibles :**
 * **videomode** : défini le mode vidéo (utilisez tvservice pour obtenir les valeurs compatibles).  
 exemple : `snes.videomode=CEA 4 HDMI`  
