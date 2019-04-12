@@ -28,5 +28,6 @@ La configuration de l'OS se fait via un fichier unique, nommé `recalbox.conf`. 
 - Support des contrôleurs Xin-Mo 2 joueurs. 
 - Gestion des favoris.
 - Support de gamepad virtuel [Miroof's Virtual Gamepad](https://github.com/miroof/node-virtual-gamepads), utilisez votre téléphone comme manette.
+ - Netplay retrogaming
 
 Suivant : [[Installation|Installation-(FR)]]
