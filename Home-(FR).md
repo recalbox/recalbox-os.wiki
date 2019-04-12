@@ -11,7 +11,8 @@ La configuration de l'OS se fait via un fichier unique, nommé `recalbox.conf`. 
 
 ### CARACTÉRISTIQUES ###
 
-- Les systèmes supportés : Atari 2600, Atari 7800, NES, Game Boy, Game Boy color, Game Boy Advance, Super Nintendo, Famicom Disk System, Master System, Megadrive (Genesis), Gamegear, Game and Watch, Lynx, NeoGeo, NeoGeo Pocket, FBA (subset), iMame4all (subset), PCEngine, Supergrafx, MSX1/2, PSX, Sega Cd, Sega 32X, Sega SG1000, Playstation, ScummVM, Vectrex, VirtualBoy, Wonderswan.
+- [Les systèmes supportés](https://github.com/recalbox/recalbox-os/wiki/Emulateurs-%28FR%29) 
+
 - Compilé avec buildroot, ce qui signifie que le système de fichier root ne pèse que 150Mo compressé.
 - Le système de secours est basé sur NOOBS : possibilité de réinstaller le système directement depuis la carte SD, ou en obtenant la dernière version sur Internet.
 - Support du wifi.
