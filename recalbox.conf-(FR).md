@@ -119,68 +119,63 @@ Chaque émulateur peut être configuré de manière indépendante. Utilisez le n
 
 **Systèmes disponibles :**
 
- _snes_
- _, nes_
- _, n64_
- _, gba_
- _, gb_
- _, gbc_
- _, fds_
- _, gamecube_
- _, wii_
- _, virtualboy_
- _, sg1000_
- _, mastersystem_
- _, megadrive_
- _, gamegear_
- _, sega32x_
- _, segacd_
- _, dreamcast_
- _, neogeo_
- _, neogeocd_
- _, mame_
- _, fba_
- _, fba_libretro_
- _, ngp_
- _, ngpc_
- _, gw_
- _, vectrex_
- _, lynx_
- _, lutro_
- _, wswan_
- _, wswanc_
- _, pcengine_
- _, pcenginecd_
- _, supergrafx_
- _, atari800_
+ _, 3do_
+ _, amstradcpc_
+ _, apple2_
  _, atari2600_
  _, atari5200_
  _, atari7800_
  _, atarist_
- _, apple2_
- _, amstradcpc_
  _, c64_
+ _, cavestory_
+ _, channelf_
  _, colecovision_
+ _, dreamcast_
+ _, dos_
+ _, fba_
+ _, fba_libretro_
+ _, fds_
+ _, gamegear_
+ _, gba_
+ _, gb_
+ _, gbc_
+ _, gw_
+ _, jaguar_
+ _, lutro_
+ _, lynx_
+ _, mame_
+ _, mastersystem_
+ _, megadrive_
+ _, moonlight_
  _, msx_
  _, msx1_
  _, msx2_
- _, dos_
- _, scummvm_
+ _, n64_
+ _, nds_
+ _, nes_
+ _, neogeo_
+ _, neogeocd_
+ _, ngp_
+ _, ngpc_
  _, o2em_
- _, zxspectrum_
- _, zx81_
+ _, pcengine_
+ _, pcenginecd_
  _, prboom_
- _, cavestory_
  _, psx_
- _, psp_
- _, moonlight_
- _, jaguar_
- _, oric_
- _, intellivision_
- _, sharp x68000_
- _, sinclair zx spectrum_
- _, sinclair zx 81_
-
+ _, satellaview_
+ _, scummvm_
+ _, sega32x_
+ _, segacd_
+ _, sg1000_
+ _, snes_
+ _, supergrafx_
+ _, vectrex_
+ _, virtualboy_
+ _, wswan_
+ _, wswanc_
+ _, zx81_
+ _, zxspectrum_
+ _, x68000_
 
 **Liste des cores libretro de chaque système :**  
  
