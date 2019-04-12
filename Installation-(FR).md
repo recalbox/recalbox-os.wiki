@@ -1,5 +1,7 @@
+
 Vous pouvez installer **recalboxOS** sur une carte SD formatée en FAT32.   
 **Vous devez utiliser au moins une carte SD de 8GB, et nous recommandons les cartes Sandisk Ultra.**
+Sur une version Recalbox x86 et x86_64 Vous pouvez installer **recalboxOS** sur un disque dur ou une clé usb 
 
 Utilisez le logiciel de formatage disponible à cette adresse : https://www.sdcard.org/downloads/formatter_4/ si vous êtes sous Windows ou MacOSX, ou GParted si vous êtes sous Linux.  
 
@@ -9,7 +11,7 @@ _Cartes SD de 64Go et + : le programme risque de formater la carte en exFat. Uti
 
 * Téléchargez le fichier recalbox.img.xz dans sa dernière version à l'adresse suivante : [https://archive.recalbox.com/](https://archive.recalbox.com/)
 
-* Flashez ensuite le fichier recalbox.img.xz directement sur votre carte SD avec l'aide d'Etcher.  
+* Flashez ensuite le fichier recalbox.img.xz directement sur votre carte SD  ou  autre support avec l'aide d'Etcher.  
 
 * Placez la carte SD dans votre Raspberry Pi, branchez le hdmi et l’alimentation micro-usb.  
 
