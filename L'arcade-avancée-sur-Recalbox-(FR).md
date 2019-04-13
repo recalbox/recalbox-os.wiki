@@ -72,17 +72,14 @@ MAME 2003-Plus (également appelé MAME 2003+ et mame2003-plus) est un noyau d'�
 
 Afin de tirer parti des performances et des exigences matérielles moindres d'une architecture MAME antérieure, MAME 2003-Plus a commencé avec le code base de MAME 2003, lui-même dérivé de xmame 0.78. Sur cette base, les contributeurs de MAME 2003-Plus ont rétro porté le support de plusieurs centaines de jeux supplémentaires, ainsi que d’autres fonctionnalités non présentes à l’origine dans MAME 0.78.
 
-Roms Dir: /home/pi/RetroPie/roms/mame-libretro
-Samples Dir: /home/pi/RetroPie/BIOS/mame2003-plus/samples/
-Binary Dir: /opt/retropie/libretrocores/lr-mame2003-plus
-Config Dir: /opt/retropie/configs/mame-libretro/retroarch.cfg
+
 MAME Version: 0.78-0.188 (MAME 0.78 en tant que ligne de base avec d'autres ROM basées sur des jeux de roms MAME ultérieurs)
 
-Active Sets: 4850
-BIOS: 15
-CHDs: 30
-Samples: 66 + 6 Optional "Soundtrack Samples"
-MAME 2003-Plus XML DAT File
+* Active Sets: 4850
+* BIOS: 15
+* CHDs: 30
+* Samples: 66 + 6 Optional "Soundtrack Samples"
+* [MAME 2003-Plus XML DAT File](https://github.com/libretro/mame2003-plus-libretro/blob/master/metadata/mame2003-plus.xml)
 
 
 #### lr-mame2010
@@ -111,11 +108,11 @@ Active Sets: 6166
 _Recalbox (depuis 6.0)_
 * Il utilise le set de rom FBA version : **FBA 0.2.97.44** qui est basé sur le set MAME 0.189
 * Vous pouvez trouver le changelog de FBA à l'emplacement suivant [fbalpha changelog](https://www.fbalpha.com/view/240/)
-* Vous pouvez trouver la liste des jeux compatibles sur la RecalBox [/libretro/libretro-fba/blob/master/gamelist.txt](https://gitlab.com/recalbox/recalbox/blob/master/package/recalbox-romfs/recalbox-romfs-fba_libretro/roms/fba_libretro/clrmamepro/fba_libretro_gamelist.txt)
-* Vous trouverez le fichier .dat pour vérifier les roms avec clrmamepro à l'emplacement suivant [/recalbox/recalbox-os/master/wiki/dat/fba_0.2.97.43.dat](https://gitlab.com/recalbox/blob/master/package/recalbox-romfs/recalbox-romfs-fba_libretro/roms/fba_libretro/clrmamepro/FB%20Alpha%20v0.2.97.43.dat)
+* Vous trouverez le fichier .dat pour vérifier les roms avec clrmamepro à l'emplacement suivant [/recalbox/recalbox-os/master/wiki/dat/fba_0.2.97.44.dat](https://github.com/libretro/fbalpha/blob/master/dats/FB%20Alpha%20(ClrMame%20Pro%20XML%2C%20Arcade%20only.dat)
 
 
 ##### Neogeo (simulé)    
 Le système Neogeo n'est pas un émulateur en soit.   
 Il permet d'isoler séparément les jeux neogeo des autres jeux d'arcade, ils apparaîtront alors comme un système dédié dans EmulationStation.   
-Par défaut il utilise FBA libretro
+Par défaut il utilise FBA libretro.
+Vous pouvez utiliser le fichier dat suivant pour créer et vérifier votre romset : [FBA 0.2.97.44 Neogeo Only](https://github.com/libretro/fbalpha/blob/master/dats/FB%20Alpha%20(ClrMame%20Pro%20XML%2C%20Neogeo%20only).dat)
