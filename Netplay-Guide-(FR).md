@@ -125,8 +125,10 @@ https://www.youtube.com/watch?v=vV8DxtdOCaU&index=15&list=PL2oNQ0AT7fx2ExiSNrfHU
 Le **HASH** est une empreinte numérique unique pour une **meilleure reconnaissance** lors du choix d’une partie (il s'agit d'un checksum CRC32 de la rom).
 
 pour vérifier le hash d'une ou plusieurs roms manuellement depuis votre ordinateur:
-windows: télécharge ce logiciel [md5sum](http://esrg.sourceforge.net/utils_win_up/md5sum/)
-linux: depuis un terminal `crc32`
+
+**Windows**: télécharge ce logiciel [md5sum](http://esrg.sourceforge.net/utils_win_up/md5sum/)
+
+**Linux**: depuis un terminal `crc32`
 
 **Le Hash est donc obligatoire pour le bon fonctionnement du Netplay.**
 
