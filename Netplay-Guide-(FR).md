@@ -295,6 +295,7 @@ Mais, une exception notable est le même jeu GB / GBC Netplay via les cores TGB-
 
 **B. Consoles :**
 
+
 * Master-System (picodrive)
 * Megadrive (picodrive)
 * Nes
@@ -309,24 +310,26 @@ Mais, une exception notable est le même jeu GB / GBC Netplay via les cores TGB-
 ### **8- Quels sont les cores Non compatible Netplay?**
 
 **A. Consoles :**
+* 3D0
+* amstradCPC (Caprice)
+* atari7800
+* atarist
+* dosbox
+* game and Watch
 * gb
 * gba
 * gbc
-* psx
 * n64
-* psp
-* prboom
 * nxengine
-* scummvm
-* dosbox
-* 3DS
-* atari7800
-* atarist
-* amstradCPC (Caprice)
-* vectrex
-* game and Watch
 * odyssey
-* ZSpectrum
+* prboom
+* psx
+* psp
+* scummvm
+* Sinclair ZxSpectrum
+* Sinclair Zx81
+* vectrex
+
 
 **B. Emulateurs standalones :**
 
