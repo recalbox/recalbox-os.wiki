@@ -271,13 +271,13 @@ Il existe une option de secours qui peut être utilisée par ceux qui ne peuvent
 
 ***
 
-### **5- Le netplay PSX / N64 / Dreamcast / GameCube / Wii / 3DS fonctionne-t-il?**
+### **5- Le netplay PSX / N64 / Dreamcast / GameCube / Wii / DS fonctionne-t-il?**
 
 Non, les exigences de performances de ces consoles rendent difficile le netplay.
 
 ***
 
-### **6- Puis-je jouer à des jeux GB / GBC / GBA / PSP / 3DS avec plusieurs personnes via Netplay?**
+### **6- Puis-je jouer à des jeux GB / GBC / GBA / PSP / DS avec plusieurs personnes via Netplay?**
 
 Non, le netplay de RetroArch n’est pas une émulation de câble de liaison.  
 Les GB, GBC, GBA et PSP ne sont actuellement pas possibles avec notre implémentation. Les échanges de Pokémons et autres sont donc impossibles.  
@@ -310,11 +310,12 @@ Mais, une exception notable est le même jeu GB / GBC Netplay via les cores TGB-
 ### **8- Quels sont les cores Non compatible Netplay?**
 
 **A. Consoles :**
-* 3D0
+
 * amstradCPC (Caprice)
 * atari7800
 * atarist
 * dosbox
+* Ds
 * game and Watch
 * gb
 * gba
@@ -333,7 +334,7 @@ Mais, une exception notable est le même jeu GB / GBC Netplay via les cores TGB-
 
 **B. Emulateurs standalones :**
 
-reicast,N64 MupenPlus, Amiga.  
+reicast, N64 MupenPlus, Amiga, Dolphin, Oric/atmos,  .  
   
 ***
 
