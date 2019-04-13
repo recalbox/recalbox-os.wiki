@@ -9,9 +9,9 @@ If you had any problem or any comment, put it in the notes section too.
 | Name                  | Status             | Recalbox version | Notes                                        | 
 | :-------------------- | :----------------: | :--------------: | :------------------------------------------: |
 | HP Slim Desktop 270-P026 i3-7100T | :white_check_mark: | 18.07.13  | 100% Compatible         |
-| Dell Optiplex 390 i5-2400 3.10GHz | :white_check_mark: | 6.0 Rc3   | 100% Compatible         |
+| Dell Optiplex 390 i5-2400 3.10GHz | :white_check_mark: | 6.0 DragonBlaze   | 100% Compatible         |
 | Dell Optiplex 990 i3 2100         | :white_check_mark: | 13.07.18  | 100% Compatible         |
-| Dell Optiplex 3020 micro i3 4150T | :white_check_mark: | 6.0 Rc3  | 100% Compatible         |
+| Dell Optiplex 3020 micro i3 4150T | :white_check_mark: | 6.0 DragonBlaze  | 100% Compatible         |
 | Intel NUC7i3BNK                   | :white_check_mark: | 4.1       | BIOS 0036:OK / BIOS 0052:No temp probe |
 | Taichi Z270 + I5 7500             | :white_check_mark: | 4.1       | Around 60 FPS for all console on x64   |
 | Intel NUC6I7KYK                   | :white_check_mark: | 4.1       | Around 60 FPS for all console on x64 , latest bios 0050, all hardware is ok: CPU Core i7-6770HQ, graphics Intel IRIS PRO 580 fully supported, wifi, bluetooth, sound, usbs, SSD SATA Samsung 1TB, all ok! |
@@ -28,11 +28,12 @@ If you had any problem or any comment, put it in the notes section too.
 # CPU
 | Name                | Status             | Recalbox version | Notes                                        |
 | :-----------------: | :----------------: | :--------------: | :------------------------------------------: |
-| Intel i3-4150T 3.00GHz |:white_check_mark:|6.0 Rc3    |  Around 60 FPS for all console on x64 version with defaults parameters dolphin work great with default parameters  |
+| Intel i3-4150T 3.00GHz |:white_check_mark:| 6.0 DragonBlaze    |  Around 60 FPS for all console on x64 version with defaults parameters dolphin work great with default parameters  |
 | Intel Core i3-7100T  | :white_check_mark: | 18.07.13        | Around 60 FPS for all console on x64 version with defaults parameters |
 | Intel Core i3-7100U | :white_check_mark: | 4.1              |                                              |
 | Intel Core i5 2400 3.10 GHz | :white_check_mark: | 4.1              | Working fine for all emulators except for gamecube's and wii's emulators (best perfomance with graphics card)|
-|Intel Core i5-3570K 3.40 GHz |:white_check_mark:|  6.0 Rc3   |Around 60 FPS for all console on x64 version with defaults parameters|
+|Intel Core i5-3470 3.20GHz | :white_check_mark: | 6.0 DragonBlaze ||
+|Intel Core i5-3570K 3.40 GHz |:white_check_mark:|  6.0 DragonBlaze   |Around 60 FPS for all console on x64 version with defaults parameters|
 | Intel Core i5 4570S | :white_check_mark: | 4.1              |                                              |
 | Intel Core i5-6500  | :white_check_mark: | 4.1              |                                              |
 | Intel Core i5-7500  | :white_check_mark: | 4.1              |                                              |
@@ -58,7 +59,7 @@ Please keep in mind a GPU driver is not enough, the kernel must also be able to 
 | Intel® Iris™ Plus Graphics 620 | :white_check_mark: | 4.1              |                                              |
 | Intel® Iris™ Pro Graphics 580 | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters |
 | Intel® HD Graphics 4600        | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters |
-| Intel® HD Graphics 4400        | :white_check_mark: | 6.0 rc3             | Around 60 FPS for all console on x64 version with defaults parameters |
+| Intel® HD Graphics 4400        | :white_check_mark: | DragonBlaze      | Around 60 FPS for all console on x64 version with defaults parameters |
 
 | GPU Nvidia            | Status             | Recalbox version | Notes                                        | 
 | :-------------------- | :----------------: | :--------------: | :------------------------------------------: |
