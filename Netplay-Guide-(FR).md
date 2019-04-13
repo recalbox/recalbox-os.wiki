@@ -6,9 +6,9 @@
 Le netplay est une fonctionnalité de retroarch permettant le mode multijoueur en réseau avec certains émulateurs, et d’avoir aussi des personnes pouvant rejoindre en mode spectateur. 
 
 **Recommandations:**
-* Utilisez des roms issues de romsets No-Intro pour les jeux de console (dumps plus proche des jeux originaux et tableau de compatibilité par rom disponible)
+* Utilisez des roms issues de romsets [No-Intro](http://www.no-intro.org/) pour les jeux de console (dumps plus proche des jeux originaux et tableau de compatibilité par rom disponible)
 * Connectez votre machine en Câble ethernet RJ45 (une connexion wifi étant bien moins stable)
-* Si vous utilisez un Raspberry Pi2 , Pi3-b et Pi3-b+ un overclock (À 1300 MHZ) est conseillé voir obligatoire.
+* Si vous utilisez un Raspberry Pi2 , Pi3-b et Pi3-b+ un **overclock** (À 1300 MHZ) est **conseillé voir obligatoire**.
 * Pour les versions Pc x86-64 (64bit), x86 (32bit) et l’Odroid l’overclock n’est pas nécessaire.
 * Avoir une box qui gère l'UPNP ou Ouvrir son port manuellement.
 
@@ -123,6 +123,10 @@ https://www.youtube.com/watch?v=vV8DxtdOCaU&index=15&list=PL2oNQ0AT7fx2ExiSNrfHU
 ***
 
 Le **HASH** est une empreinte numérique unique pour une **meilleure reconnaissance** lors du choix d’une partie (il s'agit d'un checksum CRC32 de la rom).
+
+pour vérifier le hash d'une ou plusieurs roms manuellement depuis votre ordinateur:
+windows: télécharge ce logiciel [md5sum](http://esrg.sourceforge.net/utils_win_up/md5sum/)
+linux: depuis un terminal `crc32`
 
 **Le Hash est donc obligatoire pour le bon fonctionnement du Netplay.**
 
