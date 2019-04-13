@@ -6,9 +6,12 @@ Ce logiciel va utiliser un fichier .dat qui contient les informations des roms p
 Premièrement récupérez le fichier .dat correspondant à l'émulateur que vous souhaitez utiliser :
 
 - piFBA : https://raw.githubusercontent.com/digitalLumberjack/recalbox-os/master/wiki/dat/fba_029671_od_release_10_working_roms.dat
-- iMame4All : https://raw.githubusercontent.com/digitalLumberjack/recalbox-os/master/wiki/dat/imame4all.dat    
-- Fba 0.2.97.39 : https://raw.githubusercontent.com/recalbox/recalbox-buildroot/master/board/recalbox/fsoverlay/recalbox/share_init/roms/fba_libretro/clrmamepro/FB%20Alpha%20v0.2.97.39.dat   
-- Mame 2003 : https://raw.githubusercontent.com/recalbox/recalbox-buildroot/rb-4.0.X/board/recalbox/fsoverlay/recalbox/share_init/roms/mame/clrmamepro/mame2003/mame2003.dat   
+- iMame4All : https://github.com/libretro/mame2000-libretro/blob/master/metadata/MAME%200.37b5%20XML.dat   
+- Fba 0.2.97.44 : https://github.com/libretro/fbalpha/blob/master/dats/FB%20Alpha%20(ClrMame%20Pro%20XML%2C%20Arcade%20only).dat  
+- Mame 2003 : https://github.com/libretro/mame2003-libretro/blob/master/metadata/mame2003.xml   
+- Mame 2003-plus : https://github.com/libretro/mame2003-plus-libretro/blob/master/metadata/mame2003-plus.xml     
+- Mame 2010 : https://github.com/libretro/mame2010-libretro/blob/master/metadata/mame2010.xml   
+  
 
 Télécharger ClrmamePro : 
 Utilisateur windows : http://mamedev.emulab.it/clrmamepro/ (fonctionne dans wine pour les utilisateurs linux)   
