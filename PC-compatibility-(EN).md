@@ -55,12 +55,12 @@ Please keep in mind a GPU driver is not enough, the kernel must also be able to 
 
 | GPU Intel             | Status             | Recalbox version | Notes                                        | 
 | :-------------------- | :----------------: | :--------------: | :------------------------------------------: |
-| Intel® HD Graphics 630         | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters |
-| Intel® HD Graphics 3000         | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters |
-| Intel® Iris™ Plus Graphics 620 | :white_check_mark: | 4.1              |                                              |
+| Intel® Iris™ Plus Graphics 620 | :white_check_mark: | 4.1             |                                           |
 | Intel® Iris™ Pro Graphics 580 | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters |
-| Intel® HD Graphics 4600        | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters |
-| Intel® HD Graphics 4400        | :white_check_mark: | 6.0 DragonBlaze      | Around 60 FPS for all console on x64 version with defaults parameters |
+| Intel® HD Graphics 630         | :white_check_mark: | 4.1             | Around 60 FPS for all console on x64 version with defaults parameters |
+| Intel® HD Graphics 3000         | :white_check_mark: | 4.1            | Around 60 FPS for all console on x64 version with defaults parameters |
+| Intel® HD Graphics 4600        | :white_check_mark: | 4.1             | Around 60 FPS for all console on x64 version with defaults parameters |
+| Intel® HD Graphics 4400 | :white_check_mark: | 6.0 DragonBlaze | Around 60 FPS for all console on x64 version with defaults parameters |
 |Intel® HD Graphics 4850 |:white_check_mark: | 6.0 DragonBlaze      | Around 60 FPS for all console on x64 version with defaults parameters |
 
 | GPU Nvidia            | Status             | Recalbox version | Notes                                        | 
