@@ -76,6 +76,12 @@ Please keep in mind a GPU driver is not enough, the kernel must also be able to 
 |ASUS V9250 128 Mb (AGP) | :x: | 4.1  | Not working (menu is very slow and unplayable FPS<=10 ES and missing images) |
 |NVIDIA GeForce 7500LE | :x: | 4.1  | Not working (menu is very slow and unplayable FPS<=5) |
 
+* since version 6.0 Dragon Blaze an **unofficial** version of recalbox with **proprietary drivers** is available on the forum:[[Non officiel] Recalbox PC x86_64 avec les drivers Nvidia !!](https://forum.recalbox.com/topic/15914/non-officiel-recalbox-pc-x86_64-avec-les-drivers-nvidia)
+
+for a list of GPUs go to the forum post
+
+**ATENTION no support would be possible by the team recalbox support this is only on the forum post**
+
 | GPU AMD               | Status             | Recalbox version | Notes                                        | 
 | :-------------------- | :----------------: | :--------------: | :------------------------------------------: |
 | AMD Radeon HD 4850 512mo | :white_check_mark: | 6.0 Rc3 | work with CPU intel i5-3570K |
