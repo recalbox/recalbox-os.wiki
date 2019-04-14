@@ -202,3 +202,7 @@ Mame (Pimame4all)
 12f370a3fc42c3e413c4a0771d6d089f  neogeo.zip
 
 ``` 
+
+
+- Neo-Geo CD: 
+Si tu souhaites jouer aux jeux Neo-Geo CD, tu dois ajouter les bios`neogeo.zip` et `neocdz.zip` dans le dossier /recalbox/bios.   
