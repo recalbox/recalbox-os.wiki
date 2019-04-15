@@ -23,79 +23,113 @@
 - [Setup Moonlight](https://github.com/recalbox/recalbox-os/wiki/Setup-moonlight-%28EN%29)
 - [Translation](https://github.com/recalbox/recalbox-os/wiki/Translation-%28EN%29)
 
+***
+
 # **Français**
 ![](https://images.emojiterra.com/google/android-oreo/512px/1f1eb-1f1f7.png)
-- [[Accueil|Home-(FR)]]
-- [[Installation|Installation-(FR)]]
-- [[Notice|Notice-(FR)]]
-- [[recalbox.conf|recalbox.conf-(FR)]]
-- [[Emulateurs|Emulateurs-(FR)]]
-- [[recalboxOS détaillé|recalboxOS détaillé-(FR)]]
-- [[Compilation & Modifications|Compilation-et-Modifications-(FR)]]
-- [[Signalement de bugs|Signalement de bugs-(FR)]]
-- [[Traduction|Traduction-(FR)]]
-- [[Mini tutoriels|Mini-How-To-(FR)]]
-- [[Configuration Moonlight|Setup-moonlight-(FR)]]
-- [[Boards compatibles|Boards compatibles-(FR)]]
-- [[PC Compatibles|PC Compatibles-(FR)]]
-- [[Périphériques compatibles|Compatibility-(EN)]]
-- [[Releases|Releases-(FR)]]
-- [[FAQ|FAQ]]
-- [[Sécurité|Sécurité-(FR)]]
 
-**Deutsch - WIKI**
-- [[Home|Home-(DE)]]
-- [[Installation|Installation-(DE)]]
-- [[Anleitung|Manual-(DE)]] - V1.08
-- [[recalbox.conf|recalbox.conf-(DE)]]
-- [[Emulatoren|Emulators-(DE)]]
-- [[recalboxOS im Detail|recalboxOS-detailed-(DE)]]
-- [[Veröffentlichungen|Releases-(DE)]]
-- [[Fehler melden|Bug report-(DE)]]
-- [[Mini How-To|Mini-How-To-(DE)]]
-- [[Peripherie - Kompatibilität|Compatibility-(EN)]]
-- [[System - Kompatibilität|Board-Compatibility-(EN)]] - V4.1
-- [[Sicherheit|Security-(DE)]]
-- [[Credits|Credits-(DE)]]
+### **Basique**
+- [Accueil](https://github.com/recalbox/recalbox-os/wiki/Home-%28FR%29)
+- [Notice](https://github.com/recalbox/recalbox-os/wiki/Notice-%28FR%29)
+- [Installation|Installation-(FR)](https://github.com/recalbox/recalbox-os/wiki/Installation-%28FR%29)
+- [Emulateurs](https://github.com/recalbox/recalbox-os/wiki/Emulateurs-%28FR%29)
+- [Mini tutoriels](https://github.com/recalbox/recalbox-os/wiki/Mini-How-To-%28FR%29)
+- [Boards compatibles](https://github.com/recalbox/recalbox-os/wiki/Board-Compatibility-%28EN%29)
+- [Périphériques compatibles](https://github.com/recalbox/recalbox-os/wiki/Compatibility-%28EN%29)
+- [PC Compatibles](https://github.com/recalbox/recalbox-os/wiki/PC-compatibility-%28EN%29)
+- [recalbox.conf](https://github.com/recalbox/recalbox-os/wiki/recalbox.conf-%28FR%29)
+- [Releases](https://github.com/recalbox/recalbox-os/wiki/Releases-%28FR%29)
+- [Sécurité](https://github.com/recalbox/recalbox-os/wiki/S%C3%A9curit%C3%A9-%28FR%29)
+- [FAQ](https://github.com/recalbox/recalbox-os/wiki/FAQ)
 
-**Español**
-- [[Home|Home-(ES)]]
-- [[Instalación|Instalación-(ES)]]
-- [[Manual |Manual-(ES)]]
-- [[recalbox.conf|recalbox.conf-(ES)]]
-- [[recalbox.conf 3.2.0 (old)|recalbox.conf-3.2.x-(ES)]]
-- [[Emuladores|Emuladores-(ES)]]
-- [[recalboxOS al detalle|recalboxOS-al-detalle-(ES)]]
-- [[Compilación y modificaciones|Compilación-y-modificaciones-(ES)]]
-- [[Reportar errores|Reportar-errores-(ES)]]
-- [[Traducción|Traducción-(ES)]]
-- [[Mini Como|Mini Como-(ES)]]
-- [[Periféricos compatibles|Compatibility-(EN)]]
-- [[Créditos|Créditos-(ES)]]
+### **Avancée**
+- [Signalement de bugs](https://github.com/recalbox/recalbox-os/wiki/Signalement-de-bugs-%28FR%29)
+- [Compilation & Modifications](https://github.com/recalbox/recalbox-os/wiki/Compilation-et-Modifications-%28FR%29)
+- [recalboxOS détaillé](https://github.com/recalbox/recalbox-os/wiki/recalboxOS-d%C3%A9taill%C3%A9-%28FR%29)
+- [Configuration Moonlight](https://github.com/recalbox/recalbox-os/wiki/Setup-moonlight-%28FR%29)
+- [Traduction](https://github.com/recalbox/recalbox-os/wiki/Traduction-%28FR%29)
 
-**Português**
-- [[Home|Home-(PT)]]
-- [[Instalação|Instalação-(PT)]]
-- [[Manual|Manual-(PT)]]
-- [[recalbox.conf|recalbox.conf-(PT)]]
-- [[Emuladores|Emuladores-(PT)]]
-- [[recalboxOS detalhado|recalboxOS-detalhado-(PT)]]
-- [[Compilação & Modificações|Compilação-e-Modificações-(PT)]]
-- [[Reportar bugs|Reportar-bugs-(PT)]]
-- [[Tradução|Tradução-(PT)]]
-- [[Mini-Tutoriais|Mini-Tutoriais-(PT)]]
-- [[Periféricos Compatíveis|Compatibility-(EN)]]
-- [[Créditos|Créditos-(PT)]]
+***
 
-**Italiano**
-- [[Home|Home-(IT)]]
-- [[Installazione|Installazione-(IT)]]
-- [[Manuale|Manuale-(IT)]]
-- [[recalbox.conf|recalbox.conf-(IT)]]
-- [[recalboxOS dettagliato|recalboxOS-dettagliato-(IT)]]
-- [[Compilazione & Modifiche|Compilazione e Modifiche-(IT)]]
-- [[Segnalare Errori|Segnalare Errori-(IT)]]
-- [[Traduzioni|Traduzioni-(IT)]]
-- [[Mini-Guida How-To|Mini-Guida How-To-(IT)]]
-- [[Periferiche compatibili|Compatibility-(EN)]]  
-- [[Crediti|Crediti-(IT)]]
+# **Deutsch**
+![](https://images.emojiterra.com/google/android-oreo/512px/1f1e9-1f1ea.png)
+
+### **Basic**
+- [Zuhause](https://github.com/recalbox/recalbox-os/wiki/Home-%28DE%29)
+- [[Anleitung](https://github.com/recalbox/recalbox-os/wiki/Manual-%28DE%29)
+- [Installation](https://github.com/recalbox/recalbox-os/wiki/Installation-%28DE%29)
+- [Emulatoren](https://github.com/recalbox/recalbox-os/wiki/Emulators-%28DE%29)
+- [Mini How-To](https://github.com/recalbox/recalbox-os/wiki/Mini-How-To-%28DE%29)
+- [System - Kompatibilität](https://github.com/recalbox/recalbox-os/wiki/Board-Compatibility-%28EN%29)
+- [Peripherie - Kompatibilität](https://github.com/recalbox/recalbox-os/wiki/Compatibility-%28EN%29)
+- [recalbox.conf](https://github.com/recalbox/recalbox-os/wiki/recalbox.conf-%28DE%29)
+- [Veröffentlichungen](https://github.com/recalbox/recalbox-os/wiki/Releases-%28DE%29)
+- [Sicherheit](https://github.com/recalbox/recalbox-os/wiki/Security-%28DE%29)
+- [Credits](https://github.com/recalbox/recalbox-os/wiki/Credits-%28DE%29)
+
+### **Fortgeschritten**
+- [Fehler melden](https://github.com/recalbox/recalbox-os/wiki/Bug-report-%28DE%29)
+- [recalboxOS im Detail](https://github.com/recalbox/recalbox-os/wiki/recalboxOS-detailed-%28DE%29)
+
+***
+
+# **Español**
+![](https://images.emojiterra.com/google/android-oreo/512px/1f1ea-1f1f8.png)
+
+### **Basic**
+- [Home](https://github.com/recalbox/recalbox-os/wiki/Home-%28ES%29)
+- [Manual](https://github.com/recalbox/recalbox-os/wiki/Manual-%28ES%29)
+- [Instalación](https://github.com/recalbox/recalbox-os/wiki/Instalaci%C3%B3n-%28ES%29)
+- [Emuladores](https://github.com/recalbox/recalbox-os/wiki/Emuladores-%28ES%29)
+- [Mini Como](https://github.com/recalbox/recalbox-os/wiki/Mini-COMO-%28ES%29)
+- [Periféricos compatibles](https://github.com/recalbox/recalbox-os/wiki/Compatibility-%28EN%29)
+- [recalbox.conf](https://github.com/recalbox/recalbox-os/wiki/recalbox.conf-%28ES%29)
+- [recalbox.conf 3.2.0 (old)](https://github.com/recalbox/recalbox-os/wiki/recalbox.conf-3.2.x-%28ES%29)
+- [Créditos](https://github.com/recalbox/recalbox-os/wiki/Cr%C3%A9ditos-%28ES%29)
+
+### **Avanzado**
+- [Reportar errores](https://github.com/recalbox/recalbox-os/wiki/Reportar-errores-%28ES%29)
+- [Compilación y modificaciones](https://github.com/recalbox/recalbox-os/wiki/Compilaci%C3%B3n-y-modificaciones-%28ES%29)
+- [recalboxOS al detalle](https://github.com/recalbox/recalbox-os/wiki/recalboxOS-al-detalle-%28ES%29)
+- [Traducción](https://github.com/recalbox/recalbox-os/wiki/Traducci%C3%B3n-%28ES%29)
+
+***
+
+# **Português**
+![](https://images.emojiterra.com/google/android-oreo/512px/1f1f5-1f1f9.png)
+
+### **Básico**
+- [Home](https://github.com/recalbox/recalbox-os/wiki/Home-%28PT%29)
+- [Manual](https://github.com/recalbox/recalbox-os/wiki/Manual-%28PT%29)
+- [Instalação](https://github.com/recalbox/recalbox-os/wiki/Instala%C3%A7%C3%A3o-%28PT%29)
+- [Emuladores](https://github.com/recalbox/recalbox-os/wiki/Emuladores-%28PT%29)
+- [Mini-Tutoriais](https://github.com/recalbox/recalbox-os/wiki/Mini-Tutoriais-%28PT%29)
+- [Periféricos Compatíveis](https://github.com/recalbox/recalbox-os/wiki/Compatibility-%28EN%29)
+- [recalbox.conf](https://github.com/recalbox/recalbox-os/wiki/recalbox.conf-%28PT%29)
+- [Créditos](https://github.com/recalbox/recalbox-os/wiki/Cr%C3%A9ditos-%28PT%29)
+
+### **Avançado**
+- [Reportar bugs](https://github.com/recalbox/recalbox-os/wiki/Reportar-bugs-%28PT%29)
+- [Compilação & Modificações](https://github.com/recalbox/recalbox-os/wiki/Compila%C3%A7%C3%A3o-e-Modifica%C3%A7%C3%B5es-%28PT%29)
+- [recalboxOS detalhado](https://github.com/recalbox/recalbox-os/wiki/recalboxOS-detalhado-%28PT%29)
+- [Tradução](https://github.com/recalbox/recalbox-os/wiki/Tradu%C3%A7%C3%A3o-%28PT%29)
+
+***
+
+# **Italiano**
+![](https://images.emojiterra.com/google/android-oreo/512px/1f1ee-1f1f9.png)
+
+### **Di base**
+- [Home](https://github.com/recalbox/recalbox-os/wiki/Home-%28IT%29)
+- [Manuale](https://github.com/recalbox/recalbox-os/wiki/Manuale-%28IT%29)
+- [Installazione](https://github.com/recalbox/recalbox-os/wiki/Installazione-%28IT%29)
+- [recalbox.conf](https://github.com/recalbox/recalbox-os/wiki/recalbox.conf-%28IT%29)
+- [Mini-Guida How-To](https://github.com/recalbox/recalbox-os/wiki/Mini-Guida-How-To-%28IT%29)
+- [Periferiche compatibili](https://github.com/recalbox/recalbox-os/wiki/Compatibility-%28EN%29)
+- [Crediti](https://github.com/recalbox/recalbox-os/wiki/Crediti-%28IT%29)
+
+### **Avanzate**
+- [Segnalare Errori](https://github.com/recalbox/recalbox-os/wiki/Segnalare-Errori-%28IT%29)
+- [Compilazione & Modifiche](https://github.com/recalbox/recalbox-os/wiki/Compilazione-e-Modifiche-%28IT%29)
+- [recalboxOS dettagliato](https://github.com/recalbox/recalbox-os/wiki/recalboxOS-dettagliato-%28IT%29)
+- [Traduzioni](https://github.com/recalbox/recalbox-os/wiki/Traduzioni-%28IT%29)
