@@ -68,7 +68,7 @@
 - [recalbox.conf](https://github.com/recalbox/recalbox-os/wiki/recalbox.conf-%28DE%29)
 - [Veröffentlichungen](https://github.com/recalbox/recalbox-os/wiki/Releases-%28DE%29)
 - [Sicherheit](https://github.com/recalbox/recalbox-os/wiki/Security-%28DE%29)
-- [[FAQ|FAQ(DE)]]
+- [FAQ](https://github.com/recalbox/recalbox-os/wiki/FAQ-(DE))
 - [Credits](https://github.com/recalbox/recalbox-os/wiki/Credits-%28DE%29)
 
 ### **Fortgeschritten**
@@ -111,7 +111,7 @@
 - [Mini-Tutoriais](https://github.com/recalbox/recalbox-os/wiki/Mini-Tutoriais-%28PT%29)
 - [Periféricos Compatíveis](https://github.com/recalbox/recalbox-os/wiki/Compatibility-%28EN%29)
 - [recalbox.conf](https://github.com/recalbox/recalbox-os/wiki/recalbox.conf-%28PT%29)
-- [[FAQ|FAQ(PT)]]
+- [FAQ](https://github.com/recalbox/recalbox-os/wiki/FAQ-(PT))
 - [Créditos](https://github.com/recalbox/recalbox-os/wiki/Cr%C3%A9ditos-%28PT%29)
 
 ### **Avançado**
@@ -132,7 +132,7 @@
 - [recalbox.conf](https://github.com/recalbox/recalbox-os/wiki/recalbox.conf-%28IT%29)
 - [Mini-Guida How-To](https://github.com/recalbox/recalbox-os/wiki/Mini-Guida-How-To-%28IT%29)
 - [Periferiche compatibili](https://github.com/recalbox/recalbox-os/wiki/Compatibility-%28EN%29)
-- [[FAQ|FAQ(IT)]]
+- [FAQ](https://github.com/recalbox/recalbox-os/wiki/FAQ-(IT))
 - [Crediti](https://github.com/recalbox/recalbox-os/wiki/Crediti-%28IT%29)
 
 ### **Avanzate**
