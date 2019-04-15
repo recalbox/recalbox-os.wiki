@@ -14,7 +14,7 @@ But we also provide an all in one configuration file, named [recalbox.conf](http
 - Build with [buildroot](https://github.com/recalbox/recalbox-os/wiki/Compilation-and-Modifications-%28EN%29), so the root file system is only 200MB compressed.
 - Rescue system based on [NOOBS](https://www.raspberrypi.org/downloads/noobs/) : reinstall directly from your SD card or get the last version from the web
 - Wifi support
-- Online update
+- Online update 
 - Network access to ROM folder, screenshots, saves, configuration file (via SAMBA and HTTP-Webfrontend)
 - Controller configuration in the frontend: configure once, play everywhere
 - Built-in controller support for PS3, Xbox360, 8BitDo and Bluetooth (associate a controller and play)
@@ -25,7 +25,7 @@ But we also provide an all in one configuration file, named [recalbox.conf](http
 - Favorites feature (mark your games as favorites and hide others)
 - English, French, Spanish, German, Italian and Portugues, maybe other to come if you participate
 - FBA optimized version with 4 player support
-- 
-- Netplay Retrogaming
+- Demo-mode : launches random game as standby screen !!
+- Netplay Retrogaming up to 4 simultaneous players
 
 Next : [[Installation|Installation-(EN)]]
