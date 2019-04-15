@@ -13,7 +13,7 @@
 - [recalbox.conf](https://github.com/recalbox/recalbox-os/wiki/recalbox.conf-%28EN%29)
 - [Releases](https://github.com/recalbox/recalbox-os/wiki/Releases-%28EN%29)
 - [Security](https://github.com/recalbox/recalbox-os/wiki/Security-%28EN%29)
-- [[FAQ|Faq US]]
+- [FAQ](https://github.com/recalbox/recalbox-os/wiki/Faq-(EN))
 - [Credits](https://github.com/recalbox/recalbox-os/wiki/Credits-%28EN%29)
 
 ### **Advanced**
