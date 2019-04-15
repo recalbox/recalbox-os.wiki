@@ -3,24 +3,26 @@
 **Basic**
 - [Home](https://github.com/recalbox/recalbox-os/wiki/Home-%28EN%29)
 - [Manual](https://github.com/recalbox/recalbox-os/wiki/Manual-%28EN%29)
-- [[Installation|Installation-(EN)]]
-- [[recalbox.conf|recalbox.conf-(EN)]]
-- [[Emulators|Emulators-(EN)]]
-- [[recalboxOS detailed|recalboxOS-detailed-(EN)]]
-- [[Compilation & Modifications|Compilation-and-Modifications-(EN)]]
-- [[Development - basics|Recalbox-development---basics-(EN)]]
-- [[Releases|Releases-(EN)]]
-- [[Bug report|Bug-report-(EN)]]
-- [[Translation|Translation-(EN)]]
-- [[Mini How-To|Mini-How-To-(EN)]]
-- [[Setup Moonlight|Setup-moonlight-(EN)]]
-- [[Peripheral Compatibility|Compatibility-(EN)]]
-- [[Board Compatibility|Board-Compatibility-(EN)]]
-- [[PC Compatibility list|PC-compatibility-(EN)]]
-- [[Security|Security-(EN)]]
-- [[Credits|Credits-(EN)]]
+- [Installation](https://github.com/recalbox/recalbox-os/wiki/Installation-%28EN%29)
+- [Emulators](https://github.com/recalbox/recalbox-os/wiki/Emulators-%28EN%29)
+- [Mini How-To](https://github.com/recalbox/recalbox-os/wiki/Mini-How-To-%28EN%29)
+- [Board Compatibility](https://github.com/recalbox/recalbox-os/wiki/Board-Compatibility-%28EN%29)
+- [Peripheral Compatibility](https://github.com/recalbox/recalbox-os/wiki/Compatibility-%28EN%29)
+- [PC Compatibility list](https://github.com/recalbox/recalbox-os/wiki/PC-compatibility-%28EN%29)
+- [recalbox.conf](https://github.com/recalbox/recalbox-os/wiki/recalbox.conf-%28EN%29)
+- [Releases](https://github.com/recalbox/recalbox-os/wiki/Releases-%28EN%29)
+- [Security](https://github.com/recalbox/recalbox-os/wiki/Security-%28EN%29)
+- [Credits](https://github.com/recalbox/recalbox-os/wiki/Credits-%28EN%29)
 
-**Français**
+**Advanced**
+- [Bug report](https://github.com/recalbox/recalbox-os/wiki/Bug-report-%28EN%29)
+- [Compilation & Modifications](https://github.com/recalbox/recalbox-os/wiki/Compilation-and-Modifications-%28EN%29)
+- [Development - basics](https://github.com/recalbox/recalbox-os/wiki/Recalbox-development---basics-%28EN%29)
+- [recalboxOS detailed](https://github.com/recalbox/recalbox-os/wiki/recalboxOS-detailed-%28EN%29)
+- [Setup Moonlight](https://github.com/recalbox/recalbox-os/wiki/Setup-moonlight-%28EN%29)
+- [Translation](https://github.com/recalbox/recalbox-os/wiki/Translation-%28EN%29)
+
+![](https://images.emojiterra.com/google/android-oreo/512px/1f1eb-1f1f7.png)
 - [[Accueil|Home-(FR)]]
 - [[Installation|Installation-(FR)]]
 - [[Notice|Notice-(FR)]]
