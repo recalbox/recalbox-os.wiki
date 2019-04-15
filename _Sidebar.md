@@ -42,7 +42,7 @@
 - [Releases](https://github.com/recalbox/recalbox-os/wiki/Releases-%28FR%29)
 - [Sécurité](https://github.com/recalbox/recalbox-os/wiki/S%C3%A9curit%C3%A9-%28FR%29)
 - [FAQ](https://github.com/recalbox/recalbox-os/wiki/FAQ)
-- [[Credits]]
+- [Credits](https://github.com/recalbox/recalbox-os/wiki/Credits-(FR))
 
 ### **Avancée**
 - [Signalement de bugs](https://github.com/recalbox/recalbox-os/wiki/Signalement-de-bugs-%28FR%29)
