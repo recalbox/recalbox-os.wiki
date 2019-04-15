@@ -23,6 +23,7 @@
 - [Setup Moonlight](https://github.com/recalbox/recalbox-os/wiki/Setup-moonlight-%28EN%29)
 - [Translation](https://github.com/recalbox/recalbox-os/wiki/Translation-%28EN%29)
 
+# **Français**
 ![](https://images.emojiterra.com/google/android-oreo/512px/1f1eb-1f1f7.png)
 - [[Accueil|Home-(FR)]]
 - [[Installation|Installation-(FR)]]
