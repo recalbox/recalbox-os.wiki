@@ -1,5 +1,5 @@
 **English**
-- 
+- [Home](https://github.com/recalbox/recalbox-os/wiki/Home-%28EN%29)
 - [[Installation|Installation-(EN)]]
 - [[Manual|Manual-(EN)]]
 - [[recalbox.conf|recalbox.conf-(EN)]]
@@ -8,7 +8,6 @@
 - [[Compilation & Modifications|Compilation-and-Modifications-(EN)]]
 - [[Development - basics|Recalbox-development---basics-(EN)]]
 - [[Releases|Releases-(EN)]]
-- [Home](https://github.com/recalbox/recalbox-os/wiki/Home-%28EN%29)
 - [[Bug report|Bug-report-(EN)]]
 - [[Translation|Translation-(EN)]]
 - [[Mini How-To|Mini-How-To-(EN)]]
