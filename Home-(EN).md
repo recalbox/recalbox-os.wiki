@@ -10,7 +10,7 @@ But we also provide an all in one configuration file, named [recalbox.conf](http
 
 ### FEATURES ###
 
-- Supports Amstrad CPC, Atari 800, Atari 2600, Atari 5200, Atari 7800, AtariST, Commodore64, Famicom Disk System, FBA (subset), Game Boy, Game Boy color, Game Boy Advance, Gamegear, Game and Watch, iMame4all (subset), Lynx, NeoGeo, NeoGeo Pocket, Master System, Megadrive (Genesis), MSX1/2, NES, PCEngine, Playstation, Pokémon Mini, Psp,Sam Coupe, Sega Cd, Sega 32X, Sega SG1000, ScummVM, Supergrafx, Super Nintendo, Vectrex, VirtualBoy, Wonderswan, ZX Spectrum, X68000 ! See [here](https://github.com/recalbox/recalbox-os/wiki/Board-Compatibility-(EN)) for more details
+- Supports Amstrad CPC, Atari 800, Atari 2600, Atari 5200, Atari 7800, AtariST, Commodore64, Famicom Disk System, FBA (subset), Game Boy, Game Boy color, Game Boy Advance, Gamegear, Game and Watch, iMame4all (subset), Lynx, NeoGeo, NeoGeo Pocket, Master System, Megadrive (Genesis), MSX1/2, NES, PCEngine, Playstation, Pokémon Mini, Psp, Sam Coupe, Sega Cd, Sega 32X, Sega SG1000, ScummVM, Supergrafx, Super Nintendo, Vectrex, VirtualBoy, Wonderswan, ZX Spectrum, X68000 ! See [here](https://github.com/recalbox/recalbox-os/wiki/Board-Compatibility-(EN)) for more details
 - Build with [buildroot](https://github.com/recalbox/recalbox-os/wiki/Compilation-and-Modifications-%28EN%29), so the root file system is only 200MB compressed.
 - Rescue system based on [NOOBS](https://www.raspberrypi.org/downloads/noobs/) : reinstall directly from your SD card or get the last version from the web
 - Wifi support
