@@ -89,7 +89,7 @@
 - [Periféricos compatibles](https://github.com/recalbox/recalbox-os/wiki/Compatibility-%28EN%29)
 - [recalbox.conf](https://github.com/recalbox/recalbox-os/wiki/recalbox.conf-%28ES%29)
 - [recalbox.conf 3.2.0 (old)](https://github.com/recalbox/recalbox-os/wiki/recalbox.conf-3.2.x-%28ES%29)
-- [[FAQ|FAQ(ES)]]
+- [FAQ](https://github.com/recalbox/recalbox-os/wiki/FAQ(ES))
 - [Créditos](https://github.com/recalbox/recalbox-os/wiki/Cr%C3%A9ditos-%28ES%29)
 
 ### **Avanzado**
