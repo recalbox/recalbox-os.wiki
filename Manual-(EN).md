@@ -1,4 +1,4 @@
-# Recalbox 4.1
+# Recalbox 6.0 DragonBlaze
 ## Manual v1.5.0
 
 ![](http://blog.recalbox.com/wp-content/uploads/2015/01/retrobox-etiquette.png)
