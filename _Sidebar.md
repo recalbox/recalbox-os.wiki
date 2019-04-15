@@ -1,7 +1,9 @@
-**English**
+![](https://images.emojiterra.com/google/android-oreo/512px/1f1fa-1f1f8.png)
+
+**Basic**
 - [Home](https://github.com/recalbox/recalbox-os/wiki/Home-%28EN%29)
+- [Manual](https://github.com/recalbox/recalbox-os/wiki/Manual-%28EN%29)
 - [[Installation|Installation-(EN)]]
-- [[Manual|Manual-(EN)]]
 - [[recalbox.conf|recalbox.conf-(EN)]]
 - [[Emulators|Emulators-(EN)]]
 - [[recalboxOS detailed|recalboxOS-detailed-(EN)]]
