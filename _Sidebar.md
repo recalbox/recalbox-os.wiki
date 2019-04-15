@@ -1,5 +1,5 @@
 **English**
-- [[Home|Home-(EN)]]
+- [Home](https://github.com/recalbox/recalbox-os/wiki/Home-%28EN%29)
 - [[Installation|Installation-(EN)]]
 - [[Manual|Manual-(EN)]]
 - [[recalbox.conf|recalbox.conf-(EN)]]
