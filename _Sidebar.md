@@ -1,6 +1,7 @@
-![](https://images.emojiterra.com/google/android-oreo/512px/1f1fa-1f1f8.png)
+# **Anglais**
+![](https://images.emojiterra.com/google/android-oreo/512px/1f1ec-1f1e7.png)
 
-**Basic**
+### **Basic**
 - [Home](https://github.com/recalbox/recalbox-os/wiki/Home-%28EN%29)
 - [Manual](https://github.com/recalbox/recalbox-os/wiki/Manual-%28EN%29)
 - [Installation](https://github.com/recalbox/recalbox-os/wiki/Installation-%28EN%29)
@@ -14,7 +15,7 @@
 - [Security](https://github.com/recalbox/recalbox-os/wiki/Security-%28EN%29)
 - [Credits](https://github.com/recalbox/recalbox-os/wiki/Credits-%28EN%29)
 
-**Advanced**
+### **Advanced**
 - [Bug report](https://github.com/recalbox/recalbox-os/wiki/Bug-report-%28EN%29)
 - [Compilation & Modifications](https://github.com/recalbox/recalbox-os/wiki/Compilation-and-Modifications-%28EN%29)
 - [Development - basics](https://github.com/recalbox/recalbox-os/wiki/Recalbox-development---basics-%28EN%29)
