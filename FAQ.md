@@ -14,3 +14,5 @@ Voici la liste des Frequently Asked Questions
 >/root/.emulationstation/themes
 
 - Comment couper les musiques ?
+
+>Touche Entrée sur le clavier ou Start sur la manette → Paramètre du son → Mettre sur Off
