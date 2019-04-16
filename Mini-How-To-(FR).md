@@ -8,16 +8,16 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 ### Avant de débuter
 - [[Liste des utilitaires nécessaires | toolsbox (FR)]]
 
-#### Netplay
+### Netplay
 - [[Guide Netplay | Netplay Guide-(FR)]]
 - [[Les Roms compatibles | Roms compatible-(FR)]]   
    
-#### Arcades
+### Arcades
 - [[L'arcade facile sur Recalbox|L'arcade facile sur Recalbox (FR)]]
 - [[L'arcade avancée sur Recalbox | L'arcade avancée sur Recalbox (FR)]]
 - [[Vérifier la version de vos roms avec clrmamepro | Vérifier la version de vos roms avec clrmamepro (FR)]]
 
-#### Jeux
+### Jeux
 - [[Configuration des shaders | Shaders-configuration-(FR)]]
 - [[Ajoutez des bios | Ajoutez des bios (FR)]]
 - [[Gestion multi-disc PSX | Gestion multidisc PSX]]
@@ -42,7 +42,8 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[Dreamcast : Accéder au menu des cartes mémoires (FR)]]
 - [[PSX : Activation de la carte mémoire 2 (FR)]]
     
-#### Emulateurs
+### Emulateurs
+- [[Dolphin bios GameCube | bios gamecube]]
 - [[Comment remapping son contrôleur sous FBA | Remapping controller FBA]]
 - [[Liste de compatibilité N64 |Compatibility list N64-(EN)]]
 - [[N64 - Audio mais pas de vidéo (old 3.2.11)|N64---Audio-mais-pas-de-vidéo-(FR)]]
@@ -55,8 +56,8 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [Playstation](/recalbox/recalbox-os/wiki/Playstation-(FR))
 - [Daphne](/recalbox/recalbox-os/wiki/Daphne-(FR))
 - [[Dolphin Mettre les jeux Wii/GameCube multi-langues en français | Mettre-les-jeux-wii-gamecube-multilangues-en-français-(FR)]]   
-- [[Dolphin bios GameCube | bios gamecube]]
-#### Audio / Vidéo
+
+### Audio / Vidéo
 - [[Connectez votre recalbox à un écran CRT en utilisant le composite | Connectez-votre-recalbox à un CRT-avec-composite- (FR)]]
 - [[Connectez votre recalbox à un écran DVI |Connectez-votre-recalbox-à un écran DVI-(FR)]]
 - [[Connectez votre recalbox à un écran CRT en utilisant le HDMI|Connectez-votre-recalbox-ecran-crt-avec-HDMI-(FR)]]
@@ -68,7 +69,7 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[Audio HiFiBerry|Audio-HiFiBerry-(FR)]]
 - [Changer-la-resolution-la-sortie-video-sous-x86-x86_64](https://github.com/recalbox/recalbox-os/wiki/Changer-la-resolution-la-sortie-video-sous-x86-x86_64)
 
-#### Contrôleurs
+### Contrôleurs
 - [[Les pilotes des manettes PS3|PS3-controllers-drivers-(FR)]]
 - [[Manettes PS4 blacklist audio|PS4-controllers-blacklist-audio-(FR)]]
 - [[Connectez manuellement votre contrôleur de bluetooth avec hcitool et hidd | Connectez-bluetooth-commande-avec-hcitool-et-hidd-commande manuelle (FR)]]
@@ -86,7 +87,7 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[Connecter Nintendo Joycon | Connecter-Nintendo-joycon-(FR)]]   
 - [[Connecter Manette IPEGA | Connecter-manette-ipega-(FR)]]
 
-#### Système
+### Système
 - [[Editer le fichier config.txt | Editer le fichier config.txt (FR)]]
 - [[Accès root via Terminal | accès root sur-Terminal- (FR)]]
 - [[Accès réseau via WinSCP | acces-via-WinSCP-(FR)]]
@@ -106,7 +107,7 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[Utiliser un périphérique USB de stockage sur recalbox (4.0.0)| Utiliser-un-périphérique-USB-de-stockage-sur-recalbox-(FR)]]
 
 
-#### Réseau
+### Réseau
 - [[Stockez vos Roms sur un NAS ou un partage réseau Samba | Charger-ses-rom-depuis-un-partage-réseau-Samba-(par-exemple-un-NAS)-(FR)]]
 - [[Montez le dossier share de recalbox à distance sur votre linux |Montez-le-dossier-share-de-recalbox-à-distance-sur-votre-linux-(FR)]]
 - [[Paramètres IP Manuel | Paramètres IP manuels (FR)]]
@@ -118,7 +119,7 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[Windows 10 - impossible d'accéder à Recalbox depuis le partage réseau|Windows-10---impossible-d'accéder-à-Recalbox-depuis-le-partage-réseau]]
 - [[[4.1.0] Partager un disque dur externe sur le réseau|Partager-un-disque-dur-externe-sur-le-réseau-(4.1)-(FR)]]
 
-#### Informations de dépannage
+### Informations de dépannage
 - [[Dmesg | Dépannage-dmesg-output- (FR)]]
 - [[Lister les modules chargés |Lister-les-modules-chargés-(FR)]]
 - [[Récupérer les informations sur les manettes|Récupérer-les-informations-sur-les-manettes(FR)]]
@@ -126,12 +127,12 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[Recalbox.log | Dépannage-recalbox.log- (FR)]]
 - [[[4.0.0] Recalbox Support|Recalbox-support- (FR)]]   
 
-#### Personnalisation du FrontEnd (EmulationStation/RetroArch)
+### Personnalisation du FrontEnd (EmulationStation/RetroArch)
 - [[Ajouter des thèmes à EmulationStation | Ajouter-des-thèmes-emulationstation-(FR)]]
 - [[Changer l'ordre des consoles dans EmulationStation (FR)]]
 - [[Changer le menu de RetroArch pour utiliser le menu XMB Driver Menu (FR)]]
 
-#### Autres
+### Autres
 - [[Créer un dualboot raspbian/recalbox-OS | Créer un dualboot raspbian-recalbox]]
 - [[Créer un dualboot archlinux/recalbox-OS 3.3 avec noobs lite | Creer un dualboot archlinux recalbox 3.3 avec noobs lite]]
 - [[Vérifier le CHECKSUM MD5 - signature des bios |Check-md5-checksum-(FR)]]
