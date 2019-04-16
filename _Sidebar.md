@@ -123,8 +123,8 @@
 - [Periféricos Compatíveis](https://github.com/recalbox/recalbox-os/wiki/Compatibility-%28EN%29)
 - [Compatibilidade com PC](https://github.com/recalbox/recalbox-os/wiki/PC-compatibility-%28EN%29)
 - [recalbox.conf](https://github.com/recalbox/recalbox-os/wiki/recalbox.conf-%28PT%29)
-- [Lançamentos]
-- [Segurança]
+- [[Lançamentos]]
+- [[Segurança]]
 - [FAQ](https://github.com/recalbox/recalbox-os/wiki/FAQ-(PT))
 - [Créditos](https://github.com/recalbox/recalbox-os/wiki/Cr%C3%A9ditos-%28PT%29)
 
