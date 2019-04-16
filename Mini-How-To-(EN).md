@@ -4,7 +4,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 ### Before starting
 - [[Recalbox toolbox |toolbox (EN)]]
 
-#### Netplay
+### Netplay
 - [[Netplay Guide|Netplay Guide-(EN)]]
 - [[Roms compatible|Roms compatible-(EN)]]   
    
@@ -13,7 +13,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Advanced Arcade on Recalbox|Advanced Arcade on Recalbox (EN)]]
 - [[Check your roms version with clrmamepro|Check-your-roms-version-with-clrmamepro-(EN)]]   
 
-#### Games
+### Games
 - [[Shaders configuration|Shaders-configuration-(EN)]]
 - [[Easy Arcade on Recalbox|Easy Arcade on Recalbox (EN)]]
 - [[Advanced Arcade on Recalbox|Advanced Arcade on Recalbox (EN)]]
@@ -37,7 +37,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[N64 : High Resolution Textures|N64 : high-resolution-textures-(EN)]]
 - [[N64 : High Resolution Textures - Different versions of the same game|N64 : high-resolution-textures-different-versions-of-the-same-game-(EN)]]
 
-#### Emulators
+### Emulators
 - [[Change controler mapping in FBA|Change controler mapping in FBA-(EN)]]
 - [[Compatibility list N64  (3.3.x)|Compatibility list N64-(EN)]]
 - [[N64 : sound ok but black screen (old 3.2.11)|N64 : sound ok but black screen-(EN)]]
@@ -52,7 +52,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [Playstation](/recalbox/recalbox-os/wiki/Playstation-(EN))
 - [Daphne](/recalbox/recalbox-os/wiki/Daphne-(EN))
 
-#### Audio / Video
+### Audio / Video
 - [[Connect your recalbox to a CRT with composite|Connect-your-recalbox-to-a-CRT-with-composite-(EN)]]
 - [[Connect your recalbox to a DVI screen|Connect-your-recalbox-to-a-DVI-screen-(EN)]]
 - [[Connect your recalbox to a CRT with HDMI/GPIO|Connect-your-recalbox-to-a-CRT-with-HDMI-GPIO-(EN)]]
@@ -71,7 +71,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Rotary Encoder via GPIO (Digital Volume Control)|Rotary-Encoder-via-GPIO-(EN)]]
 - [[Change display resolution on x86 / x86_64]]
 
-#### Controllers
+### Controllers
 - [[PS3 controllers|PS3-controllers-drivers-(EN)]]
 - [[PS4 controllers|PS4-controllers-blacklist-audio-(EN)]]
 - [[Connect bluetooth controller manually|Connect-bluetooth-controller-manually-(EN)]]
@@ -91,7 +91,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Connect Nintendo Joycon | Connect-nintendo-joycon-(EN)]]}
 - [Play using a PSP with FuSa Gamepad](https://github.com/recalbox/recalbox-os/wiki/Play-using-a-PSP-with-FuSa-Gamepad-%5BEN%5D)
 
-#### Filesystem
+### Filesystem
 - [[Edit the config.txt file|Edit-the-config.txt-file-(EN)]]
 - [[Root access on terminal|Root-access-on-terminal-(EN)]]
 - [[Network acces with WinSCP|Network-access-with-WinSCP-(EN)]]   
@@ -110,7 +110,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Use an external usb storage device on recalbox (3.3.0 and lower)|Auto-mount-of-usb-in-place-of-share-partition-(EN)]]
 - [[Use an external usb storage device on recalbox (4.0.0)|Use-an-external-usb-storage-device-on-recalbox-(EN)]]
 
-#### Network 
+### Network 
 - [[Load your roms from a network shared folder|Load-your-roms-from-a-network-shared-folder-(EN)]]
 - [[Mount the remote recalbox share directory on your linux|Mount-the-remote-recalbox-share-directory-on-your-linux-(EN)]]
 - [[Manual IP settings|Manual-IP-settings-(EN)]]
@@ -123,7 +123,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Windows 10 - cannot access Recalbox from network share|Windows-10---cannot-access-Recalbox-from-network-share]]
 - [[[4.1.0] Sharing a external usb hard drive on samba network|[4.1.0]-Sharing-a-external-usb-hard-drive-on-samba-network]]
 
-#### Troubleshooting Information
+### Troubleshooting Information
 - [[dmesg output|Troubleshooting-dmesg-output-(EN)]]
 - [[Loaded Kernel modules|Troubleshooting-loaded-kernel-modules-(EN)]]
 - [[Getting system information on plugged controllers|Troubleshooting-controllers-(EN)]]
@@ -131,13 +131,13 @@ The tricks beside do not appear in the Manual because they are not to be used by
   - [[recalbox.log|Troubleshooting-recalbox.log-(EN)]]
 - [[Recalbox Support (4.0.0)|Recalbox-support-(EN)]]   
 
-#### FrontEnd (EmulationStation/RetroArch) customization
+### FrontEnd (EmulationStation/RetroArch) customization
 - [[Add themes to EmulationStation | Add-emulationstation-themes-(EN)]]
 - [[Change Console entries order in EmulationStation (EN)]]
 - [[Change RetroArch Menu to use XMB Driver Menu (EN)]]
 - [[Add Custom Music to EmulationStation (EN)]]
 
-#### Others
+### Others
 - [[Setup a dual boot raspbian/recalboxOS|Setup a dual boot raspbian/recalboxOS-(EN)]]
 - [[Setup a dual boot archlinux/recalboxOS with noobs lite|Setup a dual boot archlinux/recalboxOS-(EN)]]
 - [[Check MD5 checksum|Check MD5 checksum-(EN)]]
