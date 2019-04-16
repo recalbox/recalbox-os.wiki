@@ -3,11 +3,11 @@ Estos trucos no aparecen en el [[manual|Manual-(ES)]] ya que no son necesarios p
 
 Mientras los traducimos la lista también enlaza a los artículos en inglés.
 
-#### Netplay
+### Netplay
 - [[Guía de Netplay | Guía de Netplay (ES)]]
 - [[Roms compatible | Roms compatible (ES)]]
 
-#### Juegos
+### Juegos
 - [[Configuración de Shaders|Shaders-configuration-(ES)]]
 - [[Add arcade games on recalbox|Add-arcade-games-(EN)]]
 - [[Revisa la versión de tus roms con clrmamepro|Revisa la versión de tus roms con clrmamepro (ES)]]
@@ -23,7 +23,7 @@ Mientras los traducimos la lista también enlaza a los artículos en inglés.
 - [[Play at 2 players on GameBoy|Play-with-two-GameBoy-(EN)]]
 - [[Play multiplayers on SNES|Play-from-3-to-4-players-to-SNES-(EN)]]
 
-#### Emuladores
+### Emuladores
 
 - [[Change controler mapping in FBA|Change controler mapping in FBA-(EN)]]
 - [[Compatibility list N64  (3.3.x)|Compatibility list N64-(EN)]]
@@ -31,13 +31,13 @@ Mientras los traducimos la lista también enlaza a los artículos en inglés.
 - [[Create custom config for emulators|How-to-use-custom-config-for-emulators-(EN)]]
 - [Prevent Enabling Rewind From Breaking Sega CD Emulation](https://github.com/digitalLumberjack/recalbox-os/wiki/Prevent-Enabling-Rewind-From-Breaking-Sega-CD-Emulation)
 
-#### Audio / Vídeo
+### Audio / Vídeo
 - [[Connect your recalbox to a CRT with composite|Connect-your-recalbox-to-a-CRT-with-composite-(EN)]]
 - [[Connect your recalbox to a DVI screen|Connect-your-recalbox-to-a-DVI-screen-(EN)]]
 - [[Set image size with overscan|Overscan-settings-(EN)]]
 - [[Kodi on recalbox|Kodi-on-recalbox-(EN)]]
 
-#### Mandos
+### Mandos
 - [[PS3 controllers|PS3-controllers-drivers-(EN)]]
 - [[Connect bluetooth controller with hcitool and hidd manually|Connect-bluetooth-controller-with-hcitool-and-hidd-manually-(EN)]]
 - [[Test your joysticks with jstest|Test-your-joystick-with-jstest-(EN)]]
@@ -49,7 +49,7 @@ Mientras los traducimos la lista también enlaza a los artículos en inglés.
 - [[Configure N64 controllers|Configure-N64-controllers-(EN)]]
 - [[Asignación específica de botones para cada sistema|Asignación específica de botones para cada sistema (ES)]]
 
-#### Sistema de archivos
+### Sistema de archivos
 - [[Edit the config.txt file|Edit-the-config.txt-file-(EN)]]
 - [[Acceso root en terminal (por traducir)|Acceso root en terminal (ES)]]
 - [[Network acces with WinSCP|Network-access-with-WinSCP-(EN)]]
@@ -63,13 +63,13 @@ Mientras los traducimos la lista también enlaza a los artículos en inglés.
 - [[Acces in Read-Only to the recalbox's partitions using Windows|Acces-in-RO-recalbox-partitions-Windows-(EN)]]
 - [[Install recalbox without keyboard (old 3.2.11)|Auto install recalbox without keyboard (EN)]]
 
-#### Red 
+### Red 
 - [[Mount a remote samba share on system directory|Mount-a-remote-samba-share-on-system-directory-(EN)]]
 - [[Mount the remote recalbox share directory on your linux|Mount-the-remote-recalbox-share-directory-on-your-linux-(EN)]]
 - [[Manual IP settings|Manual-IP-settings-(EN)]]
 - [[Identify your recalbox's IP on your network|Identify your recalbox's IP on your network (EN)]]
 
-#### Información para resolver problemas
+### Información para resolver problemas
 - [[dmesg output|Troubleshooting-dmesg-output-(EN)]]
 - [[Loaded Kernel modules|Troubleshooting-loaded-kernel-modules-(EN)]]
 - Logfiles
@@ -77,7 +77,7 @@ Mientras los traducimos la lista también enlaza a los artículos en inglés.
   - generateconfig.log
   - controllers.log
 
-#### Otros
+### Otros
 - [[Habilitar botón Gpio para cerrar el emulador con un solo botón|Habilitar botón Gpio para cerrar el emulador con un solo botón]]
 - [[Setup a dual boot raspbian/recalboxOS|Setup a dual boot raspbian/recalboxOS-(EN)]]
 - [[Setup a dual boot archlinux/recalboxOS with noobs lite|Setup a dual boot archlinux/recalboxOS-(EN)]]
