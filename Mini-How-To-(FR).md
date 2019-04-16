@@ -38,8 +38,8 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[Retroachievements | Configuration-Retroachievements-(FR)]]
 - [[Dreamcast : Accéder au menu des cartes mémoires (FR)]]
 - [[Dreamcast : Convertir le format GDI en CDI (FR)]]
-- [[N64 : Plusieurs pack de textures haute résolution différents sur le même jeu (FR)]]
 - [[N64 : Textures haute résolution (FR)]]
+- [[N64 : Plusieurs pack de textures haute résolution différents sur le même jeu (FR)]]
 - [[PSX : Activation de la carte mémoire 2 (FR)]]
     
 ### Emulateurs
