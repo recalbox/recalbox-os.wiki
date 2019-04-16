@@ -145,7 +145,7 @@
 - [Home](https://github.com/recalbox/recalbox-os/wiki/Home-%28IT%29)
 - [Manuale](https://github.com/recalbox/recalbox-os/wiki/Manuale-%28IT%29)
 - [Installazione](https://github.com/recalbox/recalbox-os/wiki/Installazione-%28IT%29)
-- [[Emulatori]]
+- [Emulatori](https://github.com/recalbox/recalbox-os/wiki/Emulatori-(IT))
 - [Mini-Guida How-To](https://github.com/recalbox/recalbox-os/wiki/Mini-Guida-How-To-%28IT%29)
 - [Schede compatibili](https://github.com/recalbox/recalbox-os/wiki/Board-Compatibility-%28EN%29)
 - [Periferiche compatibili](https://github.com/recalbox/recalbox-os/wiki/Compatibility-%28EN%29)
