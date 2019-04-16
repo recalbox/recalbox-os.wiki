@@ -74,7 +74,11 @@
 
 ### **Fortgeschritten**
 - [Fehler melden](https://github.com/recalbox/recalbox-os/wiki/Bug-report-%28DE%29)
+- [[Zusammenstellung & Änderungen]]
+- [[Entwicklung - Grundlagen]]
 - [recalboxOS im Detail](https://github.com/recalbox/recalbox-os/wiki/recalboxOS-detailed-%28DE%29)
+- [[Konfiguration Moonlight]]
+- [[Übersetzung]]
 
 ***
 
@@ -92,6 +96,8 @@
 - [Compatibilidad con PC](https://github.com/recalbox/recalbox-os/wiki/PC-compatibility-%28EN%29)
 - [recalbox.conf](https://github.com/recalbox/recalbox-os/wiki/recalbox.conf-%28ES%29)
 - [recalbox.conf 3.2.0 (old)](https://github.com/recalbox/recalbox-os/wiki/recalbox.conf-3.2.x-%28ES%29)
+- [[Lanzamientos]]
+- [[Seguridad]]
 - [FAQ](https://github.com/recalbox/recalbox-os/wiki/FAQ(ES))
 - [Créditos](https://github.com/recalbox/recalbox-os/wiki/Cr%C3%A9ditos-%28ES%29)
 
@@ -99,6 +105,7 @@
 - [Reportar errores](https://github.com/recalbox/recalbox-os/wiki/Reportar-errores-%28ES%29)
 - [Compilación y modificaciones](https://github.com/recalbox/recalbox-os/wiki/Compilaci%C3%B3n-y-modificaciones-%28ES%29)
 - [recalboxOS al detalle](https://github.com/recalbox/recalbox-os/wiki/recalboxOS-al-detalle-%28ES%29)
+- [[Configuración Moonlight]]
 - [Traducción](https://github.com/recalbox/recalbox-os/wiki/Traducci%C3%B3n-%28ES%29)
 
 ***
@@ -116,13 +123,17 @@
 - [Periféricos Compatíveis](https://github.com/recalbox/recalbox-os/wiki/Compatibility-%28EN%29)
 - [Compatibilidade com PC](https://github.com/recalbox/recalbox-os/wiki/PC-compatibility-%28EN%29)
 - [recalbox.conf](https://github.com/recalbox/recalbox-os/wiki/recalbox.conf-%28PT%29)
+- [Lançamentos]
+- [Segurança]
 - [FAQ](https://github.com/recalbox/recalbox-os/wiki/FAQ-(PT))
 - [Créditos](https://github.com/recalbox/recalbox-os/wiki/Cr%C3%A9ditos-%28PT%29)
 
 ### **Avançado**
 - [Reportar bugs](https://github.com/recalbox/recalbox-os/wiki/Reportar-bugs-%28PT%29)
 - [Compilação & Modificações](https://github.com/recalbox/recalbox-os/wiki/Compila%C3%A7%C3%A3o-e-Modifica%C3%A7%C3%B5es-%28PT%29)
+- [[Desenvolvimento - básico]]
 - [recalboxOS detalhado](https://github.com/recalbox/recalbox-os/wiki/recalboxOS-detalhado-%28PT%29)
+- [[Configuração do Moonlight]]
 - [Tradução](https://github.com/recalbox/recalbox-os/wiki/Tradu%C3%A7%C3%A3o-%28PT%29)
 
 ***
@@ -134,16 +145,21 @@
 - [Home](https://github.com/recalbox/recalbox-os/wiki/Home-%28IT%29)
 - [Manuale](https://github.com/recalbox/recalbox-os/wiki/Manuale-%28IT%29)
 - [Installazione](https://github.com/recalbox/recalbox-os/wiki/Installazione-%28IT%29)
+- [[Emulatori]]
 - [Mini-Guida How-To](https://github.com/recalbox/recalbox-os/wiki/Mini-Guida-How-To-%28IT%29)
 - [Schede compatibili](https://github.com/recalbox/recalbox-os/wiki/Board-Compatibility-%28EN%29)
 - [Periferiche compatibili](https://github.com/recalbox/recalbox-os/wiki/Compatibility-%28EN%29)
 - [Compatibilità con PC](https://github.com/recalbox/recalbox-os/wiki/PC-compatibility-%28EN%29)
 - [recalbox.conf](https://github.com/recalbox/recalbox-os/wiki/recalbox.conf-%28IT%29)
+- [[Comunicati]]
+- [[Sicurezza]]
 - [FAQ](https://github.com/recalbox/recalbox-os/wiki/FAQ-(IT))
 - [Crediti](https://github.com/recalbox/recalbox-os/wiki/Crediti-%28IT%29)
 
 ### **Avanzate**
 - [Segnalare Errori](https://github.com/recalbox/recalbox-os/wiki/Segnalare-Errori-%28IT%29)
 - [Compilazione & Modifiche](https://github.com/recalbox/recalbox-os/wiki/Compilazione-e-Modifiche-%28IT%29)
+- [[Sviluppo - basi]]
 - [recalboxOS dettagliato](https://github.com/recalbox/recalbox-os/wiki/recalboxOS-dettagliato-%28IT%29)
+- [[Configurazione Moonlight]]
 - [Traduzioni](https://github.com/recalbox/recalbox-os/wiki/Traduzioni-%28IT%29)
