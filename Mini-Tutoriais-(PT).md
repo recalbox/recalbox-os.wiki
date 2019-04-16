@@ -5,33 +5,33 @@ As dicas ao lado não aparecem no Manual porque não devem ser usados pela maior
 ### Antes de começar
 - [[Recalbox toolbox |toolbox (PT)]]
 
-#### Netplay
+### Netplay
 - [[Guia Netplay|Guia Netplay-(PT)]]
 - [[Roms compatível|Roms compatível-(PT)]]
 
 
-#### Games
+### Games
 
 
-#### Emuladores
+### Emuladores
 
 
-#### Áudio vídeo
+### Áudio vídeo
 
 
-#### Controllers
+### Controllers
 
 
-#### Sistema de arquivo
+### Sistema de arquivo
 
 
-#### Network
+### Network
 
 
-#### Informações sobre solução
+### Informações sobre solução
  
 
-#### FrontEnd (EmulationStation / RetroArch) personalização
+### FrontEnd (EmulationStation / RetroArch) personalização
 
 
-#### Outras
+### Outras
