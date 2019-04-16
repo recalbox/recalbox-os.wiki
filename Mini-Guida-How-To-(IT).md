@@ -8,30 +8,36 @@ Questi contenuti non compaiono nel [manuale] (https://github.com/recalbox/recalb
 /! \ **IMPORTANTE**: se partecipi alla traduzione, ricorda di tradurre i tuoi articoli con il wiki inglese, che è il wiki di riferimento.
  
 Non dimenticare di aggiungere la lingua tra parentesi alla fine del titolo della pagina: (IT)
+
 ### Prima di iniziare
 - [[Elenco delle utilità necessarie | Elenco delle utilità necessarie (IT)]]
 
-#### Netplay
+### Netplay
 - [[Guida Netplay | Guida Netplay- (IT)]]
 - [[Rom compatibili | Rom compatibili- (IT)]]
 
-#### Giochi
+### Giochi
 
     
-#### Emulatori
+### Emulatori
 
     
-#### Audio / Video
+### Audio / Video
 
 
-#### Controller
+### Controller
 
-#### Sistema
 
-#### Rete
+### Sistema
 
-#### Informazioni sulla risoluzione dei problemi
 
-#### Personalizzare FrontEnd
+### Rete
 
-#### Altri
+
+### Informazioni sulla risoluzione dei problemi
+
+
+### Personalizzare FrontEnd
+
+
+### Altri
