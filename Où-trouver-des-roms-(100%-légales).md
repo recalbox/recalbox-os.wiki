@@ -25,6 +25,8 @@ Cette page vise à recenser les différents moyens - **100% légaux** - pour se 
 
 # nes
 * Il existe des jeux "homebrews" créés par le **Shiru** et disponibles en **téléchargement libre** sur [son site](https://shiru.untergrund.net/software.shtml#snes).
+* Il y a également la possibilité d’acheter des bundle **Capcom** sur **Steam** (directement ou par 
+**Humble Bundle**. Depuis ces bundles, il est possible d’en extraire les roms .nes grâce à l’utilitaire [romextract](https://gitlab.com/vaiski/romextract/tree/master). Parmi les bundles proposés par Capcom depuis lesquels il est possible d’extraire les roms nes, il y a [Disney Afternoon Collection)[https://www.humblebundle.com/store/the-disney-afternoon-collection] et [Megaman Legacy Collection (le premier pack uniquement)](https://www.humblebundle.com/store/mega-man-legacy-collection).
 
 # snes
 * Il existe des jeux "homebrews" créés par le **Shiru** et disponibles en **téléchargement libre** sur [son site](https://shiru.untergrund.net/software.shtml#nes).
