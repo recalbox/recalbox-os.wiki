@@ -29,4 +29,4 @@ Cette page vise à recenser les différents moyens - **100% légaux** - pour se 
 # snes
 * Il existe des jeux "homebrews" créés par le **Shiru** et disponibles en **téléchargement libre** sur [son site](https://shiru.untergrund.net/software.shtml#nes).
 * **Blizzard** offre en **libre téléchargement** la rom du jeu **Rock 'N Roll Racing (USA)** sur [son site](https://us.battle.net/account/download/?show=classic).
-* Au niveau de l’offre commerciale, sur **Steam**, le oublieur [Piko Interactive](https://store.steampowered.com/publisher/Piko) propose certains titres du catalogue SNES. Ces jeux se présentent sous la forme d’un émulateur avec la rom du jeu.
+* Au niveau de l’offre commerciale, sur **Steam**, le publieur [Piko Interactive](https://store.steampowered.com/publisher/Piko) propose certains titres du catalogue SNES. Ces jeux se présentent sous la forme d’un émulateur avec la rom du jeu.
