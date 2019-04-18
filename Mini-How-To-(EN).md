@@ -84,6 +84,8 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Migrate your scrapes from v3 to v4 |Migrate-your-scraps-from-v3-to-v4-(EN)]]
 - [[Pixel Perfect mode |Pixel-Perfect-(EN)]]
 - [[Retroachievements]] 
+- [[Dreamcast: Access the Memory Card Menu (EN)]]
+- [[Dreamcast: Convert GDI to CDI (EN)]]
 - [[N64 : High Resolution Textures|N64 : high-resolution-textures-(EN)]]
 - [[N64 : High Resolution Textures - Different versions of the same game|N64 : high-resolution-textures-different-versions-of-the-same-game-(EN)]]
 
@@ -95,16 +97,16 @@ The tricks beside do not appear in the Manual because they are not to be used by
 
 ### Network 
 - [[Network not active before Kodi auto starts|Network not active before Kodi auto starts-(EN)]]
-- [[Emulator interactions via GPIO mapping|Emulator-interactions-via-GPIO-mapping-(EN)]]
-- [[Load your roms from a network shared folder|Load-your-roms-from-a-network-shared-folder-(EN)]]
 - [[Blacklist RPI 3 wifi module|Blacklist-rpi3-wifi-module-(EN)]]
 - [[Identify your recalbox's IP on your network|Identify your recalbox's IP on your network (EN)]]
+- [[Emulator interactions via GPIO mapping|Emulator-interactions-via-GPIO-mapping-(EN)]]
 - [[Debug WIFI|debug-wifi-(EN)]]
-- [[Mount the remote recalbox share directory on your linux|Mount-the-remote-recalbox-share-directory-on-your-linux-(EN)]]
 - [[Manual IP settings|Manual-IP-settings-(EN)]]
-- [[[4.1.0] Sharing a external usb hard drive on samba network|[4.1.0]-Sharing-a-external-usb-hard-drive-on-samba-network]]
 - [[Wifi country code|Wifi country code (EN)]]
 - [[Windows 10 - cannot access Recalbox from network share|Windows-10---cannot-access-Recalbox-from-network-share]]
+- [[Load your roms from a network shared folder|Load-your-roms-from-a-network-shared-folder-(EN)]]
+- [[Mount the remote recalbox share directory on your linux|Mount-the-remote-recalbox-share-directory-on-your-linux-(EN)]]
+- [[[4.1.0] Sharing a external usb hard drive on samba network|[4.1.0]-Sharing-a-external-usb-hard-drive-on-samba-network]]
 
 ### FrontEnd (EmulationStation/RetroArch) customization
 - [[Add Custom Music to EmulationStation (EN)]]
