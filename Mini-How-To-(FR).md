@@ -10,7 +10,9 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 
 ### Netplay
 - [[Guide Netplay | Netplay Guide-(FR)]]
-- [[Les Roms compatibles | Roms compatible-(FR)]]   
+- [[Les Roms compatibles | Roms compatible-(FR)]]
+- [[Jouer à 2 joueurs sur GameBoy | Jouer-avec-deux-GameBoy-(FR)]]
+- [[Jouer en multi-joueurs sur SNES | Jouer-de-3-à-4-joueurs-sur-SNES-(FR)]] 
    
 ### Arcades
 - [[L'arcade facile sur Recalbox|L'arcade facile sur Recalbox (FR)]]
@@ -28,8 +30,6 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[Convertir sauvegarde gme en srm|gme-to-srm-(FR)]]
 - [[Gestion multi-disc PSX | Gestion multidisc PSX]]
 - [[Jouer à Doom en utilisant PRBOOM|PRBOOM-(FR)]]
-- [[Jouer à 2 joueurs sur GameBoy | Jouer-avec-deux-GameBoy-(FR)]]
-- [[Jouer en multi-joueurs sur SNES | Jouer-de-3-à-4-joueurs-sur-SNES-(FR)]]
 - [[Les codes et tags (US, J, ! etc)  dans les noms de roms | Les codes et tags dans les noms de roms]]
 - [[Utiliser Neogeo Unibios dans PiFBA | Utiliser Neogeo Unibios dans PiFBA (FR)]]
 - [[Utiliser vos sauvegarde .mcr (ePsxe) dans retroarch PSX | Utiliser-vos-sauvegarde-mcr-(ePsxe)-dans-retroarch-PSX-(srm)-(FR)]]
