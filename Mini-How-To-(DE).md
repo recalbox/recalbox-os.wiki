@@ -7,6 +7,8 @@ Die folgenden Tipps erscheinen nicht in der offiziellen Anleitung, da sie für d
 ### Netplay
 - [[Netplay-Anleitung | Netplay-Anleitung- (DE)]]
 - [[Die roms kompatibel | Die roms kompatibel- (FR)]]
+- [[Spiele 2 Spieler Games mit GameBoy|Spiele-mit-zwei-GameBoys-(DE)]]
+- [[Multiplayer auf dem SNES|Multiplayer-auf-dem-SNES-(DE)]]
 
 ### Spiele
 - [[Shader-Konfiguration|Shader-Konfiguration-(DE)]]
@@ -21,8 +23,6 @@ Die folgenden Tipps erscheinen nicht in der offiziellen Anleitung, da sie für d
 - [[Installieren von Cave Story|Cave-Story-(DE)]]
 - [[Spielen von Doom mit PRBOOM|PRBOOM-(DE)]]
 - [[Moonlight-Konfiguration (4.0.0, 3.3.x)|Moonlight-Konfiguration-(DE)]]
-- [[Spiele 2 Spieler Games mit GameBoy|Spiele-mit-zwei-GameBoys-(DE)]]
-- [[Multiplayer auf dem SNES|Multiplayer-auf-dem-SNES-(DE)]]
 - [[Retroachievements (Erfolge)|Konfiguriere-Retroachievements-(Erfolge)-(DE)]]
 - [[Konvertiere "iso + cue + track wav/bin" zu "bin + cue"|Konvertiere-iso-+-cue-+-track-wav-/-bin-zu-bin-+-cue-(DE)]]
 - [[ATARI ST Button-Konfiguration|ATARI-ST-Konfiguration-(DE)]]
