@@ -12,26 +12,29 @@ Non dimenticare di aggiungere la lingua tra parentesi alla fine del titolo della
 ### Prima di iniziare
 - [[Elenco delle utilità necessarie | Elenco delle utilità necessarie (IT)]]
 
+### Arcade
+
+
+### Audio / Video
+
+
+### Controllore
+
+
+### Emulatori
+
+
+### Giochi
+
+
 ### Netplay
 - [[Guida Netplay | Guida Netplay- (IT)]]
 - [[Rom compatibili | Rom compatibili- (IT)]]
 
-### Giochi
-
-    
-### Emulatori
-
-    
-### Audio / Video
-
-
-### Controller
+### Rete
 
 
 ### Sistema
-
-
-### Rete
 
 
 ### Informazioni sulla risoluzione dei problemi
