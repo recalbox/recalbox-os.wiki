@@ -4,6 +4,11 @@ Die folgenden Tipps erscheinen nicht in der offiziellen Anleitung, da sie für d
 ### Vor dem Start
 - [[recalbox Toolbox |Toolbox-(DE)]]
 
+### Arcades
+- [[Die einfache Arkade bei Recalbox | Die einfache Arkade bei Recalbox(DE)]]
+- [[Die erweiterte Arkade in Recalbox | Die erweiterte Arkade auf Recalbox (DE)]]
+- [[Überprüfen Sie die Version Ihrer ROMs mit clrmamepro | Überprüfen Sie die Version Ihrer ROMs mit clrmamepro (DE)]]
+
 ### Audio / Video
 - [[Verbinde deine recalbox mit einem CRT (Kathodenstrahlröhrenbildschirm) per Composite|Verbinde-deine-recalbox-mit-einem-CRT-per-Composite-(DE)]]
 - [[Verbinde deine recalbox mit einem DVI Bildschirm|Verbinde-deine-recalbox-mit-einem-DVI-Bildschirm-(DE)]]
