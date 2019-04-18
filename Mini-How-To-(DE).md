@@ -4,10 +4,10 @@ Die folgenden Tipps erscheinen nicht in der offiziellen Anleitung, da sie für d
 ### Vor dem Start
 - [[recalbox Toolbox |Toolbox-(DE)]]
 
-### Arcades
-- [[Die einfache Arkade bei Recalbox | Die einfache Arkade bei Recalbox(DE)]]
-- [[Die erweiterte Arkade in Recalbox | Die erweiterte Arkade auf Recalbox (DE)]]
-- [[Überprüfen Sie die Version Ihrer ROMs mit clrmamepro | Überprüfen Sie die Version Ihrer ROMs mit clrmamepro (DE)]]
+### Arcade
+- [[Einfache Arcade auf der recalbox|Einfache-Arcade-auf-der-recalbox-(DE)]]
+- [[Fortgeschrittene Arcade auf der recalbox|Fortgeschrittene-Arcade-auf-der-recalbox-(DE)]]
+- [[Prüfen von ROM-Versionen mit ClrMamePro|Prüfen-von-ROM-Versionen-mit-ClrMamePro-(DE)]]
 
 ### Audio / Video
 - [[Verbinde deine recalbox mit einem CRT (Kathodenstrahlröhrenbildschirm) per Composite|Verbinde-deine-recalbox-mit-einem-CRT-per-Composite-(DE)]]
@@ -44,9 +44,6 @@ Die folgenden Tipps erscheinen nicht in der offiziellen Anleitung, da sie für d
 
 ### Spiele
 - [[Shader-Konfiguration|Shader-Konfiguration-(DE)]]
-- [[Einfache Arcade auf der recalbox|Einfache-Arcade-auf-der-recalbox-(DE)]]
-- [[Fortgeschrittene Arcade auf der recalbox|Fortgeschrittene-Arcade-auf-der-recalbox-(DE)]]
-- [[Prüfen von ROM-Versionen mit ClrMamePro|Prüfen-von-ROM-Versionen-mit-ClrMamePro-(DE)]]
 - [[Füge ein System BIOS hinzu|Füge-ein-System-BIOS-hinzu-(DE)]]
 - [[Multi-Disc-Management in PS1 Spielen|Multi-Disc-Management-in-PS1-Spielen-(DE)]]
 - [[Bezeichnungen in ROM Namen|Bezeichnungen-in-ROM-Namen-(DE)]]
