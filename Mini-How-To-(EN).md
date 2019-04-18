@@ -14,8 +14,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Analog Audio Output on Pi Zero|Analog-Audio-Pi-Zero-(EN)]]
 - [[Change display resolution on x86 / x86_64]]
 - [[Connect an I2C CLCD Display to your recalbox (EN)]]
-- [[Connect your recalbox to a CRT with composite|Connect-your-recalbox-to-a-CRT-with-composite-(EN)]]
-- [[Connect your recalbox to a CRT with HDMI/GPIO|Connect-your-recalbox-to-a-CRT-with-HDMI-GPIO-(EN)]]
+- [Connect your recalbox to a CRT with HDMI (EN)](https://github.com/recalbox/recalbox-os/wiki/Connect-your-recalbox-to-a-CRT-with-HDMI-(EN))
 - [[Connect your recalbox to a DVI screen|Connect-your-recalbox-to-a-DVI-screen-(EN)]]
 - [[Configure your 5" HDMI TFT screen |TFT5-Screen-HDMI-(EN)]]
 - [[Configure your cathodic screen on DPI Bus|Cathodic-Screen-DPI-Bus-(EN)]]
@@ -33,7 +32,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Create custom config and inputs for emulators|How-to-use-custom-config-for-emulators-(EN)]]
 - [[Configure N64 controllers|Configure-N64-controllers-(EN)]]
 - [[Xin-mo configuration|Xin-mo-(EN)]]
-- [[Connect Nintendo Joycon | Connect-nintendo-joycon-(EN)]]}
+- [[Connect Nintendo Joycon | Connect-nintendo-joycon-(EN)]]
 - [[Connecting IPEGA (FR) Controller]]
 - [[Connect bluetooth controller manually|Connect-bluetooth-controller-manually-(EN)]]
 - [[Play with your original controllers with DB9|DB9-controllers-(EN)]]
