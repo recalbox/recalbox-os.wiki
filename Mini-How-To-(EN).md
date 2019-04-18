@@ -59,7 +59,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[ATARI ST buttons configuration|ATARI-ST-(EN)]]
 - [[Daphne]]
 - [[Dolphin - GameCube Bios]]
-- [DOSbox - Emulate DOS games]]
+- [[DOSbox - Emulate DOS games]]
 - [[How to use DOSBox to emulate DOS games|How-to-use-DOSBox-to-emulate-DOS-games]]
 - [[N64 : sound ok but black screen (old 3.2.11)|N64 : sound ok but black screen-(EN)]]
 - [[N64 : no sound on jack outpout|N64 : no-sound-jack-output-(EN)]]
