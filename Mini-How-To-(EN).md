@@ -34,6 +34,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Configure N64 controllers|Configure-N64-controllers-(EN)]]
 - [[Xin-mo configuration|Xin-mo-(EN)]]
 - [[Connect Nintendo Joycon | Connect-nintendo-joycon-(EN)]]}
+- [[Connecting IPEGA (FR) Controller]]
 - [[Connect bluetooth controller manually|Connect-bluetooth-controller-manually-(EN)]]
 - [[Play with your original controllers with DB9|DB9-controllers-(EN)]]
 - [[Play with your original controllers with Gamecon|Gamecon-controllers-(EN)]]
@@ -43,6 +44,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[PS3 controllers|PS3-controllers-drivers-(EN)]]
 - [[PS4 controllers|PS4-controllers-blacklist-audio-(EN)]]
 - [[Test your joysticks with jstest|Test-your-joystick-with-jstest-(EN)]]
+- [[Test your joystick with sdl2-jstest|Test your joystick with sdl2-jstest (EN]]
 - [[Set recalbox for your USB keyboard encoder|keyboard-encoder-configuration-(EN)]]
 - [[Juyao controllers configuration|Juyao-(EN)]]
 - [Play using a PSP with FuSa Gamepad](https://github.com/recalbox/recalbox-os/wiki/Play-using-a-PSP-with-FuSa-Gamepad-%5BEN%5D)
