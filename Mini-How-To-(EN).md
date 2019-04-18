@@ -6,7 +6,9 @@ The tricks beside do not appear in the Manual because they are not to be used by
 
 ### Netplay
 - [[Netplay Guide|Netplay Guide-(EN)]]
-- [[Roms compatible|Roms compatible-(EN)]]   
+- [[Roms compatible|Roms compatible-(EN)]]
+- [[Play at 2 players on GameBoy|Play-with-two-GameBoy-(EN)]]
+- [[Play multiplayers on SNES|Play-from-3-to-4-players-to-SNES-(EN)]]
    
 ### Arcades   
 - [[Easy Arcade on Recalbox|Easy Arcade on Recalbox (EN)]]
@@ -24,8 +26,6 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Convert *.gme save game psx to *.srm save game for retroarch|gme-to-srm-(EN)]]
 - [[Install Cave Story|Cave-Story-(EN)]]
 - [[Play Doom with PRBOOM|PRBOOM-(EN)]]
-- [[Play at 2 players on GameBoy|Play-with-two-GameBoy-(EN)]]
-- [[Play multiplayers on SNES|Play-from-3-to-4-players-to-SNES-(EN)]]
 - [[Management multi-disc in PS1 games|How to switch multi-disc PS1 games-(EN)]]
 - [[Tags used in roms's name|Tags used in roms's name-(EN)]]
 - [[Use Neogeo Unibios|Use-Neogeo-Unibios-(EN)]]
