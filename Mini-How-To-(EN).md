@@ -66,9 +66,6 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[PSX : Definitive PSX Guide|Definitive-PSX-Guide-(EN)]] 
 
 ### Games
-- [[Easy Arcade on Recalbox|Easy Arcade on Recalbox (EN)]]
-- [[Advanced Arcade on Recalbox|Advanced Arcade on Recalbox (EN)]]
-- [[Check your roms version with clrmamepro|Check-your-roms-version-with-clrmamepro-(EN)]]
 - [[OBSOLETE Activate 6 buttons On retroarch emulator megadrive (old 3.2.11)|6 buttons for megadrive-(EN)]]
 - [[Add system bios|Add-system-bios-(EN)]]
 - [[Setup Moonlight (4.0.0, 3.3.x)|Setup-moonlight-(EN)]]
