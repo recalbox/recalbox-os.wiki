@@ -1,9 +1,9 @@
-##Kompatible Geräte und Voraussetzungen
+## Kompatible Geräte und Voraussetzungen
 Gewisse X-Arcade Controller werden ab ***recalbox*** v4.0.0 unterstützt. Die folgenden Geräte funktionieren:  
 * X-Arcade Tankstick
 * X-Arcade Dual Joystick
 
-##_recalbox_-Konfiguration
+## Recalbox Konfiguration
 Damit dein X-Arcade Controller funktioniert, musst du die **recalbox.conf**-Datei editieren und folgende Zeile wie folgt ändern:  
   
     controllers.xarcade.enabled=1  
