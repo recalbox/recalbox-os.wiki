@@ -116,6 +116,7 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[Stockez vos Roms sur un NAS ou un partage réseau Samba | Charger-ses-rom-depuis-un-partage-réseau-Samba-(par-exemple-un-NAS)-(FR)]]
 
 ### Personnalisation du FrontEnd (EmulationStation/RetroArch)
+- [[Ajouter une musique personnalisée à EmulationStation (FR)]]
 - [[Ajouter des thèmes à EmulationStation | Ajouter-des-thèmes-emulationstation-(FR)]]
 - [[Changer l'ordre des consoles dans EmulationStation (FR)]]
 - [[Changer le menu de RetroArch pour utiliser le menu XMB Driver Menu (FR)]]
