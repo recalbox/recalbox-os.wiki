@@ -32,7 +32,7 @@
 ### **Basique**
 - [Accueil](https://github.com/recalbox/recalbox-os/wiki/Home-%28FR%29)
 - [Notice](https://github.com/recalbox/recalbox-os/wiki/Notice-%28FR%29)
-- [Installation|Installation-(FR)](https://github.com/recalbox/recalbox-os/wiki/Installation-%28FR%29)
+- [Installation](https://github.com/recalbox/recalbox-os/wiki/Installation-%28FR%29)
 - [Emulateurs](https://github.com/recalbox/recalbox-os/wiki/Emulateurs-%28FR%29)
 - [Mini tutoriels](https://github.com/recalbox/recalbox-os/wiki/Mini-How-To-%28FR%29)
 - [Boards compatibles](https://github.com/recalbox/recalbox-os/wiki/Board-Compatibility-%28EN%29)
