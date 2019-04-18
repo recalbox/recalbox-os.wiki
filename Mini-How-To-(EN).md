@@ -19,7 +19,6 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Configure your 5" HDMI TFT screen |TFT5-Screen-HDMI-(EN)]]
 - [[Configure your cathodic screen on DPI Bus|Cathodic-Screen-DPI-Bus-(EN)]]
 - [[Configure your small TFT screen on SPI Bus |TFT-Screen-SPI-Bus-(EN)]]
-- [[Configure your small TFT screen on DPI Bus|TFT-Screen-DPI-Bus-(EN)]]
 - [[A complete guide about video configuration|Video-configuration-detailled-(EN)]]
 - [[Kodi on recalbox|Kodi-on-recalbox-(EN)]]
 - [[Plug any infrared remote control|Infra-red-remote-control-on-the-Recalbox-(EN)]]
