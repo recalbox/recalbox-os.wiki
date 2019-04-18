@@ -69,7 +69,7 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[N64 - Pas de son avec prise jack |N64-pas-de-son-jack-(FR)]]
 - [[N64 - Retour sous Emulationstation (recalbox 3.3.x)|N64-retour-sous-ES-(FR)]]
 - [Playstation](/recalbox/recalbox-os/wiki/Playstation-(FR))  
-- [[PSX - Guide Définitif
+- [[PSX - Guide Définitif]]
 
 ### Jeux
 - [[Ajoutez des bios | Ajoutez des bios (FR)]]
