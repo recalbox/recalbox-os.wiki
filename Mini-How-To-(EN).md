@@ -3,55 +3,11 @@ The tricks beside do not appear in the Manual because they are not to be used by
 
 ### Before starting
 - [[Recalbox toolbox |toolbox (EN)]]
-
-### Netplay
-- [[Netplay Guide|Netplay Guide-(EN)]]
-- [[Roms compatible|Roms compatible-(EN)]]
-- [[Play at 2 players on GameBoy|Play-with-two-GameBoy-(EN)]]
-- [[Play multiplayers on SNES|Play-from-3-to-4-players-to-SNES-(EN)]]
    
 ### Arcades   
 - [[Easy Arcade on Recalbox|Easy Arcade on Recalbox (EN)]]
 - [[Advanced Arcade on Recalbox|Advanced Arcade on Recalbox (EN)]]
-- [[Check your roms version with clrmamepro|Check-your-roms-version-with-clrmamepro-(EN)]]   
-
-### Games
-- [[Easy Arcade on Recalbox|Easy Arcade on Recalbox (EN)]]
-- [[Advanced Arcade on Recalbox|Advanced Arcade on Recalbox (EN)]]
 - [[Check your roms version with clrmamepro|Check-your-roms-version-with-clrmamepro-(EN)]]
-- [[OBSOLETE Activate 6 buttons On retroarch emulator megadrive (old 3.2.11)|6 buttons for megadrive-(EN)]]
-- [[Add system bios|Add-system-bios-(EN)]]
-- [[Setup Moonlight (4.0.0, 3.3.x)|Setup-moonlight-(EN)]]
-- [[Shaders configuration|Shaders-configuration-(EN)]]
-- [[Convert *.gme save game psx to *.srm save game for retroarch|gme-to-srm-(EN)]]
-- [[Install Cave Story|Cave-Story-(EN)]]
-- [[Play Doom with PRBOOM|PRBOOM-(EN)]]
-- [[Management multi-disc in PS1 games|How to switch multi-disc PS1 games-(EN)]]
-- [[Tags used in roms's name|Tags used in roms's name-(EN)]]
-- [[Use Neogeo Unibios|Use-Neogeo-Unibios-(EN)]]
-- [[How to use save .mcr (from ePsxe) with retroarch PSX | How-to-use-save-mcr-(from-ePsxe)-with-retroarch-PSX-(EN)]]
-- [[Retroachievements |Configure-Retroachievements-(EN)]]    
-- [[Convert "iso+cue+track wav/bin" to "bin+cue" |Convert-iso-track-wav-bin-to-bin-cue-(EN)]]
-- [[Migrate your scrapes from v3 to v4 |Migrate-your-scraps-from-v3-to-v4-(EN)]]
-- [[Pixel Perfect mode |Pixel-Perfect-(EN)]]
-- [[Retroachievements]] 
-- [[N64 : High Resolution Textures|N64 : high-resolution-textures-(EN)]]
-- [[N64 : High Resolution Textures - Different versions of the same game|N64 : high-resolution-textures-different-versions-of-the-same-game-(EN)]]
-
-### Emulators
-- [[Change controler mapping in FBA|Change controler mapping in FBA-(EN)]]
-- [[Create custom config and inputs for emulators|How-to-use-custom-config-for-emulators-(EN)]]
-- [[Compatibility list N64  (3.3.x)|Compatibility list N64-(EN)]]
-- [[How to use DOSBox to emulate DOS games|How-to-use-DOSBox-to-emulate-DOS-games]]
-- [[Retroarch : Setup overlays (4.1)|Retroarch-setup-overlays-(EN)]]
-- [[Amiga on Recalbox (EN)]]
-- [[ATARI ST buttons configuration|ATARI-ST-(EN)]]
-- [Daphne](/recalbox/recalbox-os/wiki/Daphne-(EN))
-- [[N64 : sound ok but black screen (old 3.2.11)|N64 : sound ok but black screen-(EN)]]
-- [[N64 : no sound on jack outpout|N64 : no-sound-jack-output-(EN)]]
-- [[N64 : return to Emulationstation (3.3.x)|N64 : return-to-ES-(EN)]]
-- [Playstation](/recalbox/recalbox-os/wiki/Playstation-(EN))
-- [[PSX : Definitive PSX Guide|Definitive-PSX-Guide-(EN)]]
 
 ### Audio / Video
 - [[Audio HiFiBerry|Audio-HiFiBerry-(EN)]]
@@ -92,6 +48,21 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [Play using a PSP with FuSa Gamepad](https://github.com/recalbox/recalbox-os/wiki/Play-using-a-PSP-with-FuSa-Gamepad-%5BEN%5D)
 - [[Using your XArcade device|XArcade-configuration-(EN)]]
 
+### Emulators
+- [[Change controler mapping in FBA|Change controler mapping in FBA-(EN)]]
+- [[Create custom config and inputs for emulators|How-to-use-custom-config-for-emulators-(EN)]]
+- [[Compatibility list N64  (3.3.x)|Compatibility list N64-(EN)]]
+- [[How to use DOSBox to emulate DOS games|How-to-use-DOSBox-to-emulate-DOS-games]]
+- [[Retroarch : Setup overlays (4.1)|Retroarch-setup-overlays-(EN)]]
+- [[Amiga on Recalbox (EN)]]
+- [[ATARI ST buttons configuration|ATARI-ST-(EN)]]
+- [Daphne](/recalbox/recalbox-os/wiki/Daphne-(EN))
+- [[N64 : sound ok but black screen (old 3.2.11)|N64 : sound ok but black screen-(EN)]]
+- [[N64 : no sound on jack outpout|N64 : no-sound-jack-output-(EN)]]
+- [[N64 : return to Emulationstation (3.3.x)|N64 : return-to-ES-(EN)]]
+- [Playstation](/recalbox/recalbox-os/wiki/Playstation-(EN))
+- [[PSX : Definitive PSX Guide|Definitive-PSX-Guide-(EN)]] 
+
 ### Filesystem
 - [[Access in Read-Only to the recalbox's partitions using Windows|Access in RO recalbox partitions Windows (EN)]]
 - [[Root access on terminal|Root-access-on-terminal-(EN)]]
@@ -110,6 +81,41 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[RPI2 more power to usb ports| RPI2-more power to usb ports (EN)]]
 - [[Install recalbox without keyboard (old 3.2.11)|Auto install recalbox without keyboard (EN)]]
 - [[Use an external usb storage device on recalbox (4.0.0)|Use-an-external-usb-storage-device-on-recalbox-(EN)]]
+
+### FrontEnd (EmulationStation/RetroArch) customization
+- [[Add Custom Music to EmulationStation (EN)]]
+- [[Add themes to EmulationStation | Add-emulationstation-themes-(EN)]]
+- [[Change Console entries order in EmulationStation (EN)]]
+- [[Change RetroArch Menu to use XMB Driver Menu (EN)]]
+
+### Games
+- [[Easy Arcade on Recalbox|Easy Arcade on Recalbox (EN)]]
+- [[Advanced Arcade on Recalbox|Advanced Arcade on Recalbox (EN)]]
+- [[Check your roms version with clrmamepro|Check-your-roms-version-with-clrmamepro-(EN)]]
+- [[OBSOLETE Activate 6 buttons On retroarch emulator megadrive (old 3.2.11)|6 buttons for megadrive-(EN)]]
+- [[Add system bios|Add-system-bios-(EN)]]
+- [[Setup Moonlight (4.0.0, 3.3.x)|Setup-moonlight-(EN)]]
+- [[Shaders configuration|Shaders-configuration-(EN)]]
+- [[Convert *.gme save game psx to *.srm save game for retroarch|gme-to-srm-(EN)]]
+- [[Install Cave Story|Cave-Story-(EN)]]
+- [[Play Doom with PRBOOM|PRBOOM-(EN)]]
+- [[Management multi-disc in PS1 games|How to switch multi-disc PS1 games-(EN)]]
+- [[Tags used in roms's name|Tags used in roms's name-(EN)]]
+- [[Use Neogeo Unibios|Use-Neogeo-Unibios-(EN)]]
+- [[How to use save .mcr (from ePsxe) with retroarch PSX | How-to-use-save-mcr-(from-ePsxe)-with-retroarch-PSX-(EN)]]
+- [[Retroachievements |Configure-Retroachievements-(EN)]]    
+- [[Convert "iso+cue+track wav/bin" to "bin+cue" |Convert-iso-track-wav-bin-to-bin-cue-(EN)]]
+- [[Migrate your scrapes from v3 to v4 |Migrate-your-scraps-from-v3-to-v4-(EN)]]
+- [[Pixel Perfect mode |Pixel-Perfect-(EN)]]
+- [[Retroachievements]] 
+- [[N64 : High Resolution Textures|N64 : high-resolution-textures-(EN)]]
+- [[N64 : High Resolution Textures - Different versions of the same game|N64 : high-resolution-textures-different-versions-of-the-same-game-(EN)]]
+
+### Netplay
+- [[Netplay Guide|Netplay Guide-(EN)]]
+- [[Roms compatible|Roms compatible-(EN)]]
+- [[Play at 2 players on GameBoy|Play-with-two-GameBoy-(EN)]]
+- [[Play multiplayers on SNES|Play-from-3-to-4-players-to-SNES-(EN)]]
 
 ### Network 
 - [[Network not active before Kodi auto starts|Network not active before Kodi auto starts-(EN)]]
@@ -131,12 +137,6 @@ The tricks beside do not appear in the Manual because they are not to be used by
   - [[recalbox.log|Troubleshooting-recalbox.log-(EN)]]
 - [[Recalbox Support (4.0.0)|Recalbox-support-(EN)]]
 - [[Getting system information on plugged controllers|Troubleshooting-controllers-(EN)]] 
-
-### FrontEnd (EmulationStation/RetroArch) customization
-- [[Add Custom Music to EmulationStation (EN)]]
-- [[Add themes to EmulationStation | Add-emulationstation-themes-(EN)]]
-- [[Change Console entries order in EmulationStation (EN)]]
-- [[Change RetroArch Menu to use XMB Driver Menu (EN)]]
 
 ### Others
 - [[Add a start/stop button to your recalbox|Add-a-start-stop-button-to-your-recalbox-(EN)]]
