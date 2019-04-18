@@ -49,7 +49,6 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[Manettes PS4 blacklist audio|PS4-controllers-blacklist-audio-(FR)]]
 - [[Testez votre joystick avec jstest | Testez-votre-joystick-avec-jstest-(FR)]](old)
 - [[Testez votre joystick avec sdl2-jstest | Testez-votre-joystick-avec-sdl2-jstest-(FR)]]
-- [[Touches du clavier via GPIO | Touches-du-clavier-via-GPIO-(FR)]]
 - [[Recalbox pour votre encodeur de clavier USB | clavier-encoder-configuration- (EN)]]
 - [[Configuration des contrôleurs Juyao | Juyao- (EN)]]
 - [[Jouez en utilisant une PSP avec la manette de jeu FuSa | Jouez en utilisant une PSP avec la manette de jeu FuSa]]
