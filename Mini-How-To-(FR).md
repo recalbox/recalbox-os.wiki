@@ -60,6 +60,7 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[Liste de compatibilité N64 |Compatibility list N64-(EN)]]
 - [[Retroarch : Configurer des overlays (4.1)|Retroarch-setup-overlays-(FR)]]
 - [[Amiga sur Recalbox (FR)]]
+- [[Configuration boutons ATARI ST | ATARI-ST (FR)]]
 - [Daphne](/recalbox/recalbox-os/wiki/Daphne-(FR))
 - [[Dolphin bios GameCube | bios gamecube]]
 - [[Dolphin Mettre les jeux Wii/GameCube multi-langues en français | Mettre-les-jeux-wii-gamecube-multilangues-en-français-(FR)]] 
@@ -68,10 +69,10 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[N64 - Pas de son avec prise jack |N64-pas-de-son-jack-(FR)]]
 - [[N64 - Retour sous Emulationstation (recalbox 3.3.x)|N64-retour-sous-ES-(FR)]]
 - [Playstation](/recalbox/recalbox-os/wiki/Playstation-(FR))  
+- [[PSX - Guide Définitif
 
 ### Jeux
 - [[Ajoutez des bios | Ajoutez des bios (FR)]]
-- [[Configuration boutons ATARI ST | ATARI-ST (FR)]]
 - [[Configuration de Moonlight (3.3.X) | Configuration-moonlight-(FR)]]
 - [[Configuration des shaders | Shaders-configuration-(FR)]]
 - [[Configuration des shaders (old 3.2.11) | Configuration shaders]]
@@ -79,17 +80,18 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[Convertir roms PSX .BIN en .ISO | Convertir-roms-PSX-.BIN-en-.ISO-(FR)]]
 - [[Convertir sauvegarde gme en srm|gme-to-srm-(FR)]]
 - [[Gestion multi-disc PSX | Gestion multidisc PSX]]
-- [[Jouer à Doom en utilisant PRBOOM|PRBOOM-(FR)]]
 - [[Les codes et tags (US, J, ! etc)  dans les noms de roms | Les codes et tags dans les noms de roms]]
 - [[Utiliser Neogeo Unibios dans PiFBA | Utiliser Neogeo Unibios dans PiFBA (FR)]]
 - [[Utiliser vos sauvegarde .mcr (ePsxe) dans retroarch PSX | Utiliser-vos-sauvegarde-mcr-(ePsxe)-dans-retroarch-PSX-(srm)-(FR)]]
 - [[Migration des données scrap v3.0.0 vers 4.0.0| deplacer-scrap data-3.0.0-vers-4.0.0-(FR)]]
 - [[Pixel Perfect mode |Pixel-Perfect-(FR)]]
 - [[Retroachievements | Configuration-Retroachievements-(FR)]]
+- [[Cave Story - Installation]]
 - [[Dreamcast : Accéder au menu des cartes mémoires (FR)]]
 - [[Dreamcast : Convertir le format GDI en CDI (FR)]]
 - [[N64 : Textures haute résolution (FR)]]
 - [[N64 : Plusieurs pack de textures haute résolution différents sur le même jeu (FR)]]
+- [[Jouer à Doom en utilisant PRBOOM|PRBOOM-(FR)]]
 - [[PSX : Activation de la carte mémoire 2 (FR)]]
 - [[Romulus - Guide pour trier et mettre à jour ses roms]]
 
@@ -103,13 +105,15 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[Attendre le réseau avant le démarrage de Kodi|Attendre le réseau avant le démarrage de Kodi (FR)]]
 - [[Blacklist wifi intégré du RPI 3|blacklist-wifi-rpi3-(FR)]]
 - [[Connaitre l'IP sur son réseau | Know-IP-reseau (FR)]]
-- [[Debugger WIFI | debug-wifi (FR)]]
-- [[Montez le dossier share de recalbox à distance sur votre linux |Montez-le-dossier-share-de-recalbox-à-distance-sur-votre-linux-(FR)]]
+- [[Interactions d'émulateur via un mappage GPIO (FR)]]
+- [[Debugger WIFI | debug-wifi (FR)]]X
 - [[Paramètres IP Manuel | Paramètres IP manuels (FR)]]
-- [[[4.1.0] Partager un disque dur externe sur le réseau|Partager-un-disque-dur-externe-sur-le-réseau-(4.1)-(FR)]]
-- [[Stockez vos Roms sur un NAS ou un partage réseau Samba | Charger-ses-rom-depuis-un-partage-réseau-Samba-(par-exemple-un-NAS)-(FR)]]
 - [[Wifi country code|Wifi country code (EN)]]
 - [[Windows 10 - impossible d'accéder à Recalbox depuis le partage réseau|Windows-10---impossible-d'accéder-à-Recalbox-depuis-le-partage-réseau]]
+- [[Chargez vos roms depuis un dossier partagé du réseau (FR)]]
+- [[Montez le dossier share de recalbox à distance sur votre linux |Montez-le-dossier-share-de-recalbox-à-distance-sur-votre-linux-(FR)]]
+- [[[4.1.0] Partager un disque dur externe sur le réseau|Partager-un-disque-dur-externe-sur-le-réseau-(4.1)-(FR)]]
+- [[Stockez vos Roms sur un NAS ou un partage réseau Samba | Charger-ses-rom-depuis-un-partage-réseau-Samba-(par-exemple-un-NAS)-(FR)]]
 
 ### Personnalisation du FrontEnd (EmulationStation/RetroArch)
 - [[Ajouter des thèmes à EmulationStation | Ajouter-des-thèmes-emulationstation-(FR)]]
