@@ -21,7 +21,6 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[Connectez votre recalbox à un écran CRT en utilisant le composite | Connectez-votre-recalbox à un CRT-avec-composite- (FR)]]
 - [[Connectez votre recalbox à un écran CRT en utilisant le HDMI|Connectez-votre-recalbox-ecran-crt-avec-HDMI-(FR)]]
 - [[Connectez votre recalbox à un écran DVI |Connectez-votre-recalbox-à un écran DVI-(FR)]]
-- [[Connectez votre recalbox à un écran DVI | Connectez votre votre recalbox à un écran DVI- (EN)]]
 - [[Configurez votre écran TFT HDMI 5"| Configurez votre écran TFT HDMI 5" (FR)]]
 - [[Configurez votre écran cathodique sur le bus DPI|Configurez votre écran cathodique sur le bus DPI (FR)]]
 - [[Configurez votre petit écran TFT sur le bus SPI|Configurez votre petit écran TFT sur le bus SPI (FR)]]
@@ -45,11 +44,16 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[Jouez avec votre manette originale en utilisant Gamecon | Contrôleur-Gamecon-(FR)]]
 - [[Jouez avec votre smartphone en utilisant Virtual Gamepad | Virtual-Gamepad-(FR)]]
 - [[Les contrôleurs GPIO | GPIO-controllers-(FR)]]
+- [[Touches du clavier via GPIO | Touches-du-clavier-via-GPIO-(FR)]]
 - [[Les pilotes des manettes PS3|PS3-controllers-drivers-(FR)]]
 - [[Manettes PS4 blacklist audio|PS4-controllers-blacklist-audio-(FR)]]
 - [[Testez votre joystick avec jstest | Testez-votre-joystick-avec-jstest-(FR)]](old)
 - [[Testez votre joystick avec sdl2-jstest | Testez-votre-joystick-avec-sdl2-jstest-(FR)]]
 - [[Touches du clavier via GPIO | Touches-du-clavier-via-GPIO-(FR)]]
+- [[Recalbox pour votre encodeur de clavier USB | clavier-encoder-configuration- (EN)]]
+- [[Configuration des contrôleurs Juyao | Juyao- (EN)]]
+- [[Jouez en utilisant une PSP avec la manette de jeu FuSa | Jouez en utilisant une PSP avec la manette de jeu FuSa]]
+- [[Utilisation de votre périphérique XArcade | XArcade-configuration- (EN)]]
 
 ### Emulateurs
 - [[Comment remapping son contrôleur sous FBA | Remapping controller FBA]]
