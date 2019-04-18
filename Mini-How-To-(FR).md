@@ -7,56 +7,11 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 
 ### Avant de débuter
 - [[Liste des utilitaires nécessaires | toolsbox (FR)]]
-
-### Netplay
-- [[Guide Netplay | Netplay Guide-(FR)]]
-- [[Les Roms compatibles | Roms compatible-(FR)]]
-- [[Jouer à 2 joueurs sur GameBoy | Jouer-avec-deux-GameBoy-(FR)]]
-- [[Jouer en multi-joueurs sur SNES | Jouer-de-3-à-4-joueurs-sur-SNES-(FR)]] 
    
 ### Arcades
 - [[L'arcade facile sur Recalbox|L'arcade facile sur Recalbox (FR)]]
 - [[L'arcade avancée sur Recalbox | L'arcade avancée sur Recalbox (FR)]]
 - [[Vérifier la version de vos roms avec clrmamepro | Vérifier la version de vos roms avec clrmamepro (FR)]]
-
-### Jeux
-- [[Ajoutez des bios | Ajoutez des bios (FR)]]
-- [[Configuration boutons ATARI ST | ATARI-ST (FR)]]
-- [[Configuration de Moonlight (3.3.X) | Configuration-moonlight-(FR)]]
-- [[Configuration des shaders | Shaders-configuration-(FR)]]
-- [[Configuration des shaders (old 3.2.11) | Configuration shaders]]
-- [[Convertir iso+cue+ track wav/bin en bin+cue | Convertir iso-track-wav-bin-en-bin-cue-(FR)]]
-- [[Convertir roms PSX .BIN en .ISO | Convertir-roms-PSX-.BIN-en-.ISO-(FR)]]
-- [[Convertir sauvegarde gme en srm|gme-to-srm-(FR)]]
-- [[Gestion multi-disc PSX | Gestion multidisc PSX]]
-- [[Jouer à Doom en utilisant PRBOOM|PRBOOM-(FR)]]
-- [[Les codes et tags (US, J, ! etc)  dans les noms de roms | Les codes et tags dans les noms de roms]]
-- [[Utiliser Neogeo Unibios dans PiFBA | Utiliser Neogeo Unibios dans PiFBA (FR)]]
-- [[Utiliser vos sauvegarde .mcr (ePsxe) dans retroarch PSX | Utiliser-vos-sauvegarde-mcr-(ePsxe)-dans-retroarch-PSX-(srm)-(FR)]]
-- [[Migration des données scrap v3.0.0 vers 4.0.0| deplacer-scrap data-3.0.0-vers-4.0.0-(FR)]]
-- [[Pixel Perfect mode |Pixel-Perfect-(FR)]]
-- [[Retroachievements | Configuration-Retroachievements-(FR)]]
-- [[Dreamcast : Accéder au menu des cartes mémoires (FR)]]
-- [[Dreamcast : Convertir le format GDI en CDI (FR)]]
-- [[N64 : Textures haute résolution (FR)]]
-- [[N64 : Plusieurs pack de textures haute résolution différents sur le même jeu (FR)]]
-- [[PSX : Activation de la carte mémoire 2 (FR)]]
-- [[Romulus - Guide pour trier et mettre à jour ses roms]]
-    
-### Emulateurs
-- [[Comment remapping son contrôleur sous FBA | Remapping controller FBA]]
-- [[Créer une configuration custom par emulateur|Créer-une-configuration-custom-par-emulateur-(FR)]]
-- [[Liste de compatibilité N64 |Compatibility list N64-(EN)]]
-- [[Retroarch : Configurer des overlays (4.1)|Retroarch-setup-overlays-(FR)]]
-- [[Amiga sur Recalbox (FR)]]
-- [Daphne](/recalbox/recalbox-os/wiki/Daphne-(FR))
-- [[Dolphin bios GameCube | bios gamecube]]
-- [[Dolphin Mettre les jeux Wii/GameCube multi-langues en français | Mettre-les-jeux-wii-gamecube-multilangues-en-français-(FR)]] 
-- [DOSbox pour émuler des jeux DOS](https://github.com/recalbox/recalbox-os/wiki/DOSBox-pour-%C3%A9muler-des-jeux-DOS)
-- [[N64 - Audio mais pas de vidéo (old 3.2.11)|N64---Audio-mais-pas-de-vidéo-(FR)]]
-- [[N64 - Pas de son avec prise jack |N64-pas-de-son-jack-(FR)]]
-- [[N64 - Retour sous Emulationstation (recalbox 3.3.x)|N64-retour-sous-ES-(FR)]]
-- [Playstation](/recalbox/recalbox-os/wiki/Playstation-(FR))  
 
 ### Audio / Vidéo
 - [[Audio HiFiBerry|Audio-HiFiBerry-(FR)]]
@@ -88,6 +43,68 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[Testez votre joystick avec sdl2-jstest | Testez-votre-joystick-avec-sdl2-jstest-(FR)]]
 - [[Touches du clavier via GPIO | Touches-du-clavier-via-GPIO-(FR)]]
 
+### Emulateurs
+- [[Comment remapping son contrôleur sous FBA | Remapping controller FBA]]
+- [[Créer une configuration custom par emulateur|Créer-une-configuration-custom-par-emulateur-(FR)]]
+- [[Liste de compatibilité N64 |Compatibility list N64-(EN)]]
+- [[Retroarch : Configurer des overlays (4.1)|Retroarch-setup-overlays-(FR)]]
+- [[Amiga sur Recalbox (FR)]]
+- [Daphne](/recalbox/recalbox-os/wiki/Daphne-(FR))
+- [[Dolphin bios GameCube | bios gamecube]]
+- [[Dolphin Mettre les jeux Wii/GameCube multi-langues en français | Mettre-les-jeux-wii-gamecube-multilangues-en-français-(FR)]] 
+- [DOSbox pour émuler des jeux DOS](https://github.com/recalbox/recalbox-os/wiki/DOSBox-pour-%C3%A9muler-des-jeux-DOS)
+- [[N64 - Audio mais pas de vidéo (old 3.2.11)|N64---Audio-mais-pas-de-vidéo-(FR)]]
+- [[N64 - Pas de son avec prise jack |N64-pas-de-son-jack-(FR)]]
+- [[N64 - Retour sous Emulationstation (recalbox 3.3.x)|N64-retour-sous-ES-(FR)]]
+- [Playstation](/recalbox/recalbox-os/wiki/Playstation-(FR))  
+
+### Jeux
+- [[Ajoutez des bios | Ajoutez des bios (FR)]]
+- [[Configuration boutons ATARI ST | ATARI-ST (FR)]]
+- [[Configuration de Moonlight (3.3.X) | Configuration-moonlight-(FR)]]
+- [[Configuration des shaders | Shaders-configuration-(FR)]]
+- [[Configuration des shaders (old 3.2.11) | Configuration shaders]]
+- [[Convertir iso+cue+ track wav/bin en bin+cue | Convertir iso-track-wav-bin-en-bin-cue-(FR)]]
+- [[Convertir roms PSX .BIN en .ISO | Convertir-roms-PSX-.BIN-en-.ISO-(FR)]]
+- [[Convertir sauvegarde gme en srm|gme-to-srm-(FR)]]
+- [[Gestion multi-disc PSX | Gestion multidisc PSX]]
+- [[Jouer à Doom en utilisant PRBOOM|PRBOOM-(FR)]]
+- [[Les codes et tags (US, J, ! etc)  dans les noms de roms | Les codes et tags dans les noms de roms]]
+- [[Utiliser Neogeo Unibios dans PiFBA | Utiliser Neogeo Unibios dans PiFBA (FR)]]
+- [[Utiliser vos sauvegarde .mcr (ePsxe) dans retroarch PSX | Utiliser-vos-sauvegarde-mcr-(ePsxe)-dans-retroarch-PSX-(srm)-(FR)]]
+- [[Migration des données scrap v3.0.0 vers 4.0.0| deplacer-scrap data-3.0.0-vers-4.0.0-(FR)]]
+- [[Pixel Perfect mode |Pixel-Perfect-(FR)]]
+- [[Retroachievements | Configuration-Retroachievements-(FR)]]
+- [[Dreamcast : Accéder au menu des cartes mémoires (FR)]]
+- [[Dreamcast : Convertir le format GDI en CDI (FR)]]
+- [[N64 : Textures haute résolution (FR)]]
+- [[N64 : Plusieurs pack de textures haute résolution différents sur le même jeu (FR)]]
+- [[PSX : Activation de la carte mémoire 2 (FR)]]
+- [[Romulus - Guide pour trier et mettre à jour ses roms]]
+
+### Netplay
+- [[Guide Netplay | Netplay Guide-(FR)]]
+- [[Les Roms compatibles | Roms compatible-(FR)]]
+- [[Jouer à 2 joueurs sur GameBoy | Jouer-avec-deux-GameBoy-(FR)]]
+- [[Jouer en multi-joueurs sur SNES | Jouer-de-3-à-4-joueurs-sur-SNES-(FR)]] 
+
+### Réseau
+- [[Attendre le réseau avant le démarrage de Kodi|Attendre le réseau avant le démarrage de Kodi (FR)]]
+- [[Blacklist wifi intégré du RPI 3|blacklist-wifi-rpi3-(FR)]]
+- [[Connaitre l'IP sur son réseau | Know-IP-reseau (FR)]]
+- [[Debugger WIFI | debug-wifi (FR)]]
+- [[Montez le dossier share de recalbox à distance sur votre linux |Montez-le-dossier-share-de-recalbox-à-distance-sur-votre-linux-(FR)]]
+- [[Paramètres IP Manuel | Paramètres IP manuels (FR)]]
+- [[[4.1.0] Partager un disque dur externe sur le réseau|Partager-un-disque-dur-externe-sur-le-réseau-(4.1)-(FR)]]
+- [[Stockez vos Roms sur un NAS ou un partage réseau Samba | Charger-ses-rom-depuis-un-partage-réseau-Samba-(par-exemple-un-NAS)-(FR)]]
+- [[Wifi country code|Wifi country code (EN)]]
+- [[Windows 10 - impossible d'accéder à Recalbox depuis le partage réseau|Windows-10---impossible-d'accéder-à-Recalbox-depuis-le-partage-réseau]]
+
+### Personnalisation du FrontEnd (EmulationStation/RetroArch)
+- [[Ajouter des thèmes à EmulationStation | Ajouter-des-thèmes-emulationstation-(FR)]]
+- [[Changer l'ordre des consoles dans EmulationStation (FR)]]
+- [[Changer le menu de RetroArch pour utiliser le menu XMB Driver Menu (FR)]]
+
 ### Système
 - [[Accéder en lecture aux partitons de la carte SD de la Recalbox sous Windows| Accéder en lecture aux partitons de la carte SD de la Recalbox sous Windows (FR)]]
 - [[Accès root via Terminal | accès root sur-Terminal- (FR)]]
@@ -107,19 +124,6 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[Installation auto de recalbox sans clavier (old 3.2.11)| Installation auto de recalbox sans clavier (FR)]]
 - [[Utiliser un périphérique USB de stockage sur recalbox (4.0.0)| Utiliser-un-périphérique-USB-de-stockage-sur-recalbox-(FR)]]
 
-
-### Réseau
-- [[Attendre le réseau avant le démarrage de Kodi|Attendre le réseau avant le démarrage de Kodi (FR)]]
-- [[Blacklist wifi intégré du RPI 3|blacklist-wifi-rpi3-(FR)]]
-- [[Connaitre l'IP sur son réseau | Know-IP-reseau (FR)]]
-- [[Debugger WIFI | debug-wifi (FR)]]
-- [[Montez le dossier share de recalbox à distance sur votre linux |Montez-le-dossier-share-de-recalbox-à-distance-sur-votre-linux-(FR)]]
-- [[Paramètres IP Manuel | Paramètres IP manuels (FR)]]
-- [[[4.1.0] Partager un disque dur externe sur le réseau|Partager-un-disque-dur-externe-sur-le-réseau-(4.1)-(FR)]]
-- [[Stockez vos Roms sur un NAS ou un partage réseau Samba | Charger-ses-rom-depuis-un-partage-réseau-Samba-(par-exemple-un-NAS)-(FR)]]
-- [[Wifi country code|Wifi country code (EN)]]
-- [[Windows 10 - impossible d'accéder à Recalbox depuis le partage réseau|Windows-10---impossible-d'accéder-à-Recalbox-depuis-le-partage-réseau]]
-
 ### Informations de dépannage
 - [[Dmesg | Dépannage-dmesg-output- (FR)]]
 - [[Lister les modules chargés |Lister-les-modules-chargés-(FR)]]
@@ -127,11 +131,6 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[Recalbox.log | Dépannage-recalbox.log- (FR)]]
 - [[[4.0.0] Recalbox Support|Recalbox-support- (FR)]]
 - [[Récupérer les informations sur les manettes|Récupérer-les-informations-sur-les-manettes(FR)]]
-
-### Personnalisation du FrontEnd (EmulationStation/RetroArch)
-- [[Ajouter des thèmes à EmulationStation | Ajouter-des-thèmes-emulationstation-(FR)]]
-- [[Changer l'ordre des consoles dans EmulationStation (FR)]]
-- [[Changer le menu de RetroArch pour utiliser le menu XMB Driver Menu (FR)]]
 
 ### Autres
 - [[Ajouter un bouton on/off a votre recalbox|Ajouter-un-bouton-on-off-a-votre-recalbox-(FR)]]
