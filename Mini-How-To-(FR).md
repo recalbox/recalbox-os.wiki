@@ -15,14 +15,22 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 
 ### Audio / Vidéo
 - [[Audio HiFiBerry|Audio-HiFiBerry-(FR)]]
-- [Changer-la-resolution-la-sortie-video-sous-x86-x86_64](https://github.com/recalbox/recalbox-os/wiki/Changer-la-resolution-la-sortie-video-sous-x86-x86_64)
+- [Changer la résolution la sortie video sous x86-x86_64](https://github.com/recalbox/recalbox-os/wiki/Changer-la-resolution-la-sortie-video-sous-x86-x86_64)
+- [[Sortie audio analogique sur Pi Zero|Sortie audio analogique sur Pi Zero (FR)]]
 - [[Connectez un afficheur LCD avec I2C à votre recalbox (FR)]]
 - [[Connectez votre recalbox à un écran CRT en utilisant le composite | Connectez-votre-recalbox à un CRT-avec-composite- (FR)]]
 - [[Connectez votre recalbox à un écran CRT en utilisant le HDMI|Connectez-votre-recalbox-ecran-crt-avec-HDMI-(FR)]]
 - [[Connectez votre recalbox à un écran DVI |Connectez-votre-recalbox-à un écran DVI-(FR)]]
+- [[Connectez votre recalbox à un écran DVI | Connectez votre votre recalbox à un écran DVI- (EN)]]
+- [[Configurez votre écran TFT HDMI 5"| Configurez votre écran TFT HDMI 5" (FR)]]
+- [[Configurez votre écran cathodique sur le bus DPI|Configurez votre écran cathodique sur le bus DPI (FR)]]
+- [[Configurez votre petit écran TFT sur le bus SPI|Configurez votre petit écran TFT sur le bus SPI (FR)]]
+- [[Configurez votre petit écran TFT sur le bus DPI|Configurez votre petit écran TFT sur le bus DPI (FR)]]
 - [[Guide complet sur la configuration video|Guide-complet-sur-la-configuration-video-(FR)]]
 - [[Kodi dans recalbox|Kodi-dans-recalbox-(FR)]]
 - [[Utiliser une télécommande infrarouge|Utiliser-une-telecommande-infrarouge-(FR)]]
+- [[Codeur rotatif via GPIO (Contrôle du volume numérique)|Codeur rotatif via GPIO (Contrôle du volume numérique) (FR)]]
+- [[Utilitaire et utilisation du programme fbcp (frame buffer copy)|Utilitaire et utilisation du programme fbcp (frame buffer copy) (FR)]]
 - [[Réglage de la taille de l'image en utilisant l'overscan|Overscan-settings-(FR)]]
 
 ### Contrôleurs
