@@ -63,31 +63,6 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [Playstation](/recalbox/recalbox-os/wiki/Playstation-(EN))
 - [[PSX : Definitive PSX Guide|Definitive-PSX-Guide-(EN)]] 
 
-### Filesystem
-- [[Access in Read-Only to the recalbox's partitions using Windows|Access in RO recalbox partitions Windows (EN)]]
-- [[Root access on terminal|Root-access-on-terminal-(EN)]]
-- [[Network acces with WinSCP|Network-access-with-WinSCP-(EN)]]   
-- [[Network acces with Cyberduck (MacOS users) |Network-access-with-Cyberduck-(EN)]]
-- [[Add your own startup script|Add-your-own-startup-script-(EN)]]
-- [[Clone your SD card|Clone your SD card (EN)]]
-- [[Edit the config.txt file|Edit-the-config.txt-file-(EN)]]
-- [[Customizing Recalbox with the System directory | Customizing-System-directory-(EN)]]
-- [[Use an external usb storage device on recalbox (3.3.0 and lower)|Auto-mount-of-usb-in-place-of-share-partition-(EN)]]
-- [[[4.0.0] Make a partition writable|Make-a-partition-writable-(EN)]]
-- [[Skip noobs screen|Skip-noobs-screen-(EN)]]
-- [[Backup your scrape|Backup your scrape (EN)]]
-- [[Scrape your games with your PC|Scrape your games with your PC (EN)]]
-- [[Recalbox-Manager web interface | recalbox-manager-web-interface (EN)]]
-- [[RPI2 more power to usb ports| RPI2-more power to usb ports (EN)]]
-- [[Install recalbox without keyboard (old 3.2.11)|Auto install recalbox without keyboard (EN)]]
-- [[Use an external usb storage device on recalbox (4.0.0)|Use-an-external-usb-storage-device-on-recalbox-(EN)]]
-
-### FrontEnd (EmulationStation/RetroArch) customization
-- [[Add Custom Music to EmulationStation (EN)]]
-- [[Add themes to EmulationStation | Add-emulationstation-themes-(EN)]]
-- [[Change Console entries order in EmulationStation (EN)]]
-- [[Change RetroArch Menu to use XMB Driver Menu (EN)]]
-
 ### Games
 - [[Easy Arcade on Recalbox|Easy Arcade on Recalbox (EN)]]
 - [[Advanced Arcade on Recalbox|Advanced Arcade on Recalbox (EN)]]
@@ -129,6 +104,31 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[[4.1.0] Sharing a external usb hard drive on samba network|[4.1.0]-Sharing-a-external-usb-hard-drive-on-samba-network]]
 - [[Wifi country code|Wifi country code (EN)]]
 - [[Windows 10 - cannot access Recalbox from network share|Windows-10---cannot-access-Recalbox-from-network-share]]
+
+### FrontEnd (EmulationStation/RetroArch) customization
+- [[Add Custom Music to EmulationStation (EN)]]
+- [[Add themes to EmulationStation | Add-emulationstation-themes-(EN)]]
+- [[Change Console entries order in EmulationStation (EN)]]
+- [[Change RetroArch Menu to use XMB Driver Menu (EN)]]
+
+### Filesystem
+- [[Access in Read-Only to the recalbox's partitions using Windows|Access in RO recalbox partitions Windows (EN)]]
+- [[Root access on terminal|Root-access-on-terminal-(EN)]]
+- [[Network acces with WinSCP|Network-access-with-WinSCP-(EN)]]   
+- [[Network acces with Cyberduck (MacOS users) |Network-access-with-Cyberduck-(EN)]]
+- [[Add your own startup script|Add-your-own-startup-script-(EN)]]
+- [[Clone your SD card|Clone your SD card (EN)]]
+- [[Edit the config.txt file|Edit-the-config.txt-file-(EN)]]
+- [[Customizing Recalbox with the System directory | Customizing-System-directory-(EN)]]
+- [[Use an external usb storage device on recalbox (3.3.0 and lower)|Auto-mount-of-usb-in-place-of-share-partition-(EN)]]
+- [[[4.0.0] Make a partition writable|Make-a-partition-writable-(EN)]]
+- [[Skip noobs screen|Skip-noobs-screen-(EN)]]
+- [[Backup your scrape|Backup your scrape (EN)]]
+- [[Scrape your games with your PC|Scrape your games with your PC (EN)]]
+- [[Recalbox-Manager web interface | recalbox-manager-web-interface (EN)]]
+- [[RPI2 more power to usb ports| RPI2-more power to usb ports (EN)]]
+- [[Install recalbox without keyboard (old 3.2.11)|Auto install recalbox without keyboard (EN)]]
+- [[Use an external usb storage device on recalbox (4.0.0)|Use-an-external-usb-storage-device-on-recalbox-(EN)]]
 
 ### Troubleshooting Information
 - [[dmesg output|Troubleshooting-dmesg-output-(EN)]]
