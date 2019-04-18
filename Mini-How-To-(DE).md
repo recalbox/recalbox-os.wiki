@@ -4,42 +4,6 @@ Die folgenden Tipps erscheinen nicht in der offiziellen Anleitung, da sie für d
 ### Vor dem Start
 - [[recalbox Toolbox |Toolbox-(DE)]]
 
-### Netplay
-- [[Netplay-Anleitung | Netplay-Anleitung- (DE)]]
-- [[Die roms kompatibel | Die roms kompatibel- (FR)]]
-- [[Spiele 2 Spieler Games mit GameBoy|Spiele-mit-zwei-GameBoys-(DE)]]
-- [[Multiplayer auf dem SNES|Multiplayer-auf-dem-SNES-(DE)]]
-
-### Spiele
-- [[Shader-Konfiguration|Shader-Konfiguration-(DE)]]
-- [[Einfache Arcade auf der recalbox|Einfache-Arcade-auf-der-recalbox-(DE)]]
-- [[Fortgeschrittene Arcade auf der recalbox|Fortgeschrittene-Arcade-auf-der-recalbox-(DE)]]
-- [[Prüfen von ROM-Versionen mit ClrMamePro|Prüfen-von-ROM-Versionen-mit-ClrMamePro-(DE)]]
-- [[Füge ein System BIOS hinzu|Füge-ein-System-BIOS-hinzu-(DE)]]
-- [[Multi-Disc-Management in PS1 Spielen|Multi-Disc-Management-in-PS1-Spielen-(DE)]]
-- [[Bezeichnungen in ROM Namen|Bezeichnungen-in-ROM-Namen-(DE)]]
-- [[NeoGeo UniBIOS|NeoGeo-UniBIOS-(DE)]]
-- [[Wie benutzt man die .mcr Speicherdatei (von ePsxe) mit Retroarch PSX|Wie-benutzt-man-die-.mcr-Speicherdatei-(von-ePsxe)-mit-Retroarch-PSX-(DE)]]
-- [[Installieren von Cave Story|Cave-Story-(DE)]]
-- [[Spielen von Doom mit PRBOOM|PRBOOM-(DE)]]
-- [[Moonlight-Konfiguration (4.0.0, 3.3.x)|Moonlight-Konfiguration-(DE)]]
-- [[Retroachievements (Erfolge)|Konfiguriere-Retroachievements-(Erfolge)-(DE)]]
-- [[Konvertiere "iso + cue + track wav/bin" zu "bin + cue"|Konvertiere-iso-+-cue-+-track-wav-/-bin-zu-bin-+-cue-(DE)]]
-- [[ATARI ST Button-Konfiguration|ATARI-ST-Konfiguration-(DE)]]
-- [[Migriere deine Scrapes von v3 zu v4|Migriere-deine-Scrapes-von-v3-zu-v4-(DE)]]
-- [[Pixel Perfect Modus |Pixel-Perfect-(DE)]]   
-- [[Konvertiere *.gme Speicherdatei für PSX zu *.srm Speicherdatei für RetroArch|gme-to-srm-(DE)]]
-- [[N64: High Resolution Texturen|N64: high-resolution-texturen-(DE)]]
-- [[N64: High Resolution Texturen - Verschiedene Versionen von einem Spiel|N64: High-Resolution-Texturen-Verschiedene-Versionen-von-einem-Spiel-(DE)]]
-
-### Emulatoren
-- [[Controller Zuordnung in FBA ändern|Controller-Zuordnung-in-FBA-ändern-(DE)]]
-- [[Kompatibilitätsliste N64 (3.3.x)|Kompatibilitätsliste-N64-(DE)]]
-- [[N64: Ton funktioniert, jedoch bleibt der Bildschirm schwarz (Alt 3.2.11)|N64:-Ton-funktioniert,-jedoch-bleibt-der-Bildschirm-schwarz-(DE)]]
-- [[N64: Kein Ton am Jack Ausgang|N64:-Kein-Ton-am-Jack-Ausgang-(DE)]]
-- [[N64: Springt zurück zu Emulationstation (3.3.x)|N64:-Springt-zurück-zu-ES-(DE)]]
-- [[Erzeuge individuell angepasste Konfigurationen und Eingänge für Emulatoren|Wie-man-individuelle-Konfigurationen-für-Emulatoren-benutzt-(DE)]]
-
 ### Audio / Video
 - [[Verbinde deine recalbox mit einem CRT (Kathodenstrahlröhrenbildschirm) per Composite|Verbinde-deine-recalbox-mit-einem-CRT-per-Composite-(DE)]]
 - [[Verbinde deine recalbox mit einem DVI Bildschirm|Verbinde-deine-recalbox-mit-einem-DVI-Bildschirm-(DE)]]
@@ -65,6 +29,58 @@ Die folgenden Tipps erscheinen nicht in der offiziellen Anleitung, da sie für d
 - [[Einrichten von recalbox für USB Tastatur-Encoder|Tastatur-Encoder-Konfiguration-(DE))]]
 - [[Juyao Controller Konfiguration|Juyao-(DE)]]
 
+### Emulatoren
+- [[Controller Zuordnung in FBA ändern|Controller-Zuordnung-in-FBA-ändern-(DE)]]
+- [[Kompatibilitätsliste N64 (3.3.x)|Kompatibilitätsliste-N64-(DE)]]
+- [[N64: Ton funktioniert, jedoch bleibt der Bildschirm schwarz (Alt 3.2.11)|N64:-Ton-funktioniert,-jedoch-bleibt-der-Bildschirm-schwarz-(DE)]]
+- [[N64: Kein Ton am Jack Ausgang|N64:-Kein-Ton-am-Jack-Ausgang-(DE)]]
+- [[N64: Springt zurück zu Emulationstation (3.3.x)|N64:-Springt-zurück-zu-ES-(DE)]]
+- [[Erzeuge individuell angepasste Konfigurationen und Eingänge für Emulatoren|Wie-man-individuelle-Konfigurationen-für-Emulatoren-benutzt-(DE)]]
+
+### Spiele
+- [[Shader-Konfiguration|Shader-Konfiguration-(DE)]]
+- [[Einfache Arcade auf der recalbox|Einfache-Arcade-auf-der-recalbox-(DE)]]
+- [[Fortgeschrittene Arcade auf der recalbox|Fortgeschrittene-Arcade-auf-der-recalbox-(DE)]]
+- [[Prüfen von ROM-Versionen mit ClrMamePro|Prüfen-von-ROM-Versionen-mit-ClrMamePro-(DE)]]
+- [[Füge ein System BIOS hinzu|Füge-ein-System-BIOS-hinzu-(DE)]]
+- [[Multi-Disc-Management in PS1 Spielen|Multi-Disc-Management-in-PS1-Spielen-(DE)]]
+- [[Bezeichnungen in ROM Namen|Bezeichnungen-in-ROM-Namen-(DE)]]
+- [[NeoGeo UniBIOS|NeoGeo-UniBIOS-(DE)]]
+- [[Wie benutzt man die .mcr Speicherdatei (von ePsxe) mit Retroarch PSX|Wie-benutzt-man-die-.mcr-Speicherdatei-(von-ePsxe)-mit-Retroarch-PSX-(DE)]]
+- [[Installieren von Cave Story|Cave-Story-(DE)]]
+- [[Spielen von Doom mit PRBOOM|PRBOOM-(DE)]]
+- [[Moonlight-Konfiguration (4.0.0, 3.3.x)|Moonlight-Konfiguration-(DE)]]
+- [[Retroachievements (Erfolge)|Konfiguriere-Retroachievements-(Erfolge)-(DE)]]
+- [[Konvertiere "iso + cue + track wav/bin" zu "bin + cue"|Konvertiere-iso-+-cue-+-track-wav-/-bin-zu-bin-+-cue-(DE)]]
+- [[ATARI ST Button-Konfiguration|ATARI-ST-Konfiguration-(DE)]]
+- [[Migriere deine Scrapes von v3 zu v4|Migriere-deine-Scrapes-von-v3-zu-v4-(DE)]]
+- [[Pixel Perfect Modus |Pixel-Perfect-(DE)]]   
+- [[Konvertiere *.gme Speicherdatei für PSX zu *.srm Speicherdatei für RetroArch|gme-to-srm-(DE)]]
+- [[N64: High Resolution Texturen|N64: high-resolution-texturen-(DE)]]
+- [[N64: High Resolution Texturen - Verschiedene Versionen von einem Spiel|N64: High-Resolution-Texturen-Verschiedene-Versionen-von-einem-Spiel-(DE)]]
+
+### Netplay
+- [[Netplay-Anleitung | Netplay-Anleitung- (DE)]]
+- [[Die roms kompatibel | Die roms kompatibel- (FR)]]
+- [[Spiele 2 Spieler Games mit GameBoy|Spiele-mit-zwei-GameBoys-(DE)]]
+- [[Multiplayer auf dem SNES|Multiplayer-auf-dem-SNES-(DE)]]
+
+### Netzwerk
+- [[Lade deine ROMs von einem Netzwerk-Ordner|Lade-deine-ROMs-von-einem-Netzwerk-Ordner-(DE)]]
+- [[recalbox “share”-Verzeichnis auf Linux installieren|recalbox-„share“-Verzeichnis-auf-Linux-installieren-(DE)]]
+- [[Manuelle IP-Einstellungen|Manuelle-IP-Einstellungen-(DE)]]
+- [[Erhalte die IP-Adresse deiner recalbox in deinem Netzwerk|Erhalte-die-IP-deiner-recalbox-in-deinem-Netzwerk-(DE)]]
+- [[WIFI debuggen|WIFI-debuggen-(DE)]]
+- [[Netzwerk noch nicht bereit nach KODI-Autostart|Netzwerk-noch-nicht-bereit-nach-KODI-Autostart-(DE)]]
+- [[Blacklist RPi3 WIFI Module|Blacklist-RPi3-WIFI-Module-(DE)]]
+- [[Emulator-Interaktionen mit GPIO|Emulator-Interaktionen-mit-GPIO-(DE)]]
+
+### FrontEnd (EmulationStation/RetroArch) Anpassung
+- [[Themes hinzufügen | Add-emulationstation-themes-(DE)]]
+- [[Konsolenreihenfolge in EmulationStation ändern|Konsolenreihenfolge-in-EmulationStation-ändern-(DE)]]
+- [[RetroArch-Menü ändern um XBM-Menü-Treiber zu benutzen|RetroArch-Menü-ändern-um-XBM-Menü-Treiber-zu-benutzen-(DE)]]
+- [[Eigene Musik hinzufügen|Eigene-Musik-zu-EmulationStation-hinzufügen-(DE)]]
+
 ### Dateisystem
 - [[Ändern der config.txt - Datei|Ändern-der-config.txt-Datei-(DE)]]
 - [[Root-Zugriff auf dem Terminal|Root-Zugriff-auf-dem-Terminal-(DE)]]
@@ -83,16 +99,6 @@ Die folgenden Tipps erscheinen nicht in der offiziellen Anleitung, da sie für d
 - [[recalbox ohne Tastatur installieren (Alt 3.2.11)|recalbox-ohne-Tastatur-installieren-(DE)]]
 - [[Externer USB-Speicher für recalbox benutzen (4.0.0)|Externer-USB-Speicher-benutzen-(DE)]]
 
-### Netzwerk
-- [[Lade deine ROMs von einem Netzwerk-Ordner|Lade-deine-ROMs-von-einem-Netzwerk-Ordner-(DE)]]
-- [[recalbox “share”-Verzeichnis auf Linux installieren|recalbox-„share“-Verzeichnis-auf-Linux-installieren-(DE)]]
-- [[Manuelle IP-Einstellungen|Manuelle-IP-Einstellungen-(DE)]]
-- [[Erhalte die IP-Adresse deiner recalbox in deinem Netzwerk|Erhalte-die-IP-deiner-recalbox-in-deinem-Netzwerk-(DE)]]
-- [[WIFI debuggen|WIFI-debuggen-(DE)]]
-- [[Netzwerk noch nicht bereit nach KODI-Autostart|Netzwerk-noch-nicht-bereit-nach-KODI-Autostart-(DE)]]
-- [[Blacklist RPi3 WIFI Module|Blacklist-RPi3-WIFI-Module-(DE)]]
-- [[Emulator-Interaktionen mit GPIO|Emulator-Interaktionen-mit-GPIO-(DE)]]
-
 ### Informationen zu Problemlösungen
 - [[dmesg Ausgang|Problemlösung:-dmesg-Ausgang-(DE)]]
 - [[Geladene Kernel Module|Problemlösung:-Geladene-Kernel-Module-(DE)]]
@@ -100,12 +106,6 @@ Die folgenden Tipps erscheinen nicht in der offiziellen Anleitung, da sie für d
 - Logdateien
   - [[recalbox.log|Problemlösung:-recalbox.log-(DE)]]
 - [[recalbox Support (4.0.0)|recalbox-Support-(DE)]]
-
-### FrontEnd (EmulationStation/RetroArch) Anpassung
-- [[Themes hinzufügen | Add-emulationstation-themes-(DE)]]
-- [[Konsolenreihenfolge in EmulationStation ändern|Konsolenreihenfolge-in-EmulationStation-ändern-(DE)]]
-- [[RetroArch-Menü ändern um XBM-Menü-Treiber zu benutzen|RetroArch-Menü-ändern-um-XBM-Menü-Treiber-zu-benutzen-(DE)]]
-- [[Eigene Musik hinzufügen|Eigene-Musik-zu-EmulationStation-hinzufügen-(DE)]]
 
 ### Sonstiges
 - [[Dual-Boot einrichten: Raspbian / recalboxOS|Dual-Boot-einrichten:-Raspbian-/-recalboxOS-(DE)]]
