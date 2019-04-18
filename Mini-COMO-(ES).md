@@ -6,6 +6,8 @@ Mientras los traducimos la lista también enlaza a los artículos en inglés.
 ### Netplay
 - [[Guía de Netplay | Guía de Netplay (ES)]]
 - [[Roms compatible | Roms compatible (ES)]]
+- [[Play at 2 players on GameBoy|Play-with-two-GameBoy-(EN)]]
+- [[Play multiplayers on SNES|Play-from-3-to-4-players-to-SNES-(EN)]]
 
 ### Juegos
 - [[Configuración de Shaders|Shaders-configuration-(ES)]]
@@ -20,8 +22,6 @@ Mientras los traducimos la lista también enlaza a los artículos en inglés.
 - [[Jugar Doom con PRBOOM|PRBOOM-(ES)]]
 - [[Activar control de 6 botones en emulador de Megadrive|6 botones en Megadrive (ES)]]
 - [[Setup Moonlight (3.3.x)|Setup-moonlight-(EN)]]
-- [[Play at 2 players on GameBoy|Play-with-two-GameBoy-(EN)]]
-- [[Play multiplayers on SNES|Play-from-3-to-4-players-to-SNES-(EN)]]
 
 ### Emuladores
 
