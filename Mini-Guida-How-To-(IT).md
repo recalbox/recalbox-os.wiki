@@ -13,7 +13,9 @@ Non dimenticare di aggiungere la lingua tra parentesi alla fine del titolo della
 - [[Elenco delle utilità necessarie | Elenco delle utilità necessarie (IT)]]
 
 ### Arcade
-
+- [[Arcade facile su Recalbox | Arcade facile su Recalbox (IT)]]
+- [[Arcade progresso su Recalbox | Arcade progresso su Recalbox (IT)]]
+- [[Controlla la versione delle tue rom con clrmamepro | Controlla la versione delle tue rom con clrmamepro (IT)]]
 
 ### Audio / Video
 
@@ -34,13 +36,13 @@ Non dimenticare di aggiungere la lingua tra parentesi alla fine del titolo della
 ### Rete
 
 
+### Personalizzare FrontEnd
+
+
 ### Sistema
 
 
 ### Informazioni sulla risoluzione dei problemi
-
-
-### Personalizzare FrontEnd
 
 
 ### Altri
