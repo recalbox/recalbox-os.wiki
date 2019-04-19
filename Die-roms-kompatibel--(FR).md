@@ -8,16 +8,16 @@ Die für Netplay verwendeten ROMs sind No-Intro.
 - bessere Kompatibilität haben
 
 ## A- Arcade Roms:
-** Für Roms Arcade-Download: **
+**Für Roms Arcade-Download:**
 - Fba Libretro Fullset-Version (0.2.97.44)
 - Neo-Geo-Fullset-Version (0.2.97.44)
-- Mame
-Mame 2003 Romset mame (0,78) [Standardkern]
-Mame 2010 Romset Mame (0,139)
+- Mame  
+Mame 2003 Romset mame (0,78) [Standardkern]  
+Mame 2010 Romset Mame (0,139)  
 imame4all Romset mame (0.37b5)
 
 ## B- Konsolen Roms:
-** Für Rom-Konsolen-Download: '' Fullsets No-Intro '' **
+**Für Rom-Konsolen-Download: '' Fullsets No-Intro ''**
 
 32X / Master-System / Megadrive / Nes / PC-Engine / SG1000 / Supergrafx / Super Nintendo
 ***
