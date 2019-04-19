@@ -10,13 +10,21 @@ Die folgenden Tipps erscheinen nicht in der offiziellen Anleitung, da sie für d
 - [[Prüfen von ROM-Versionen mit ClrMamePro|Prüfen-von-ROM-Versionen-mit-ClrMamePro-(DE)]]
 
 ### Audio / Video
+- [[Audio HiFiBerry|Audio-HiFiBerry-(DE)]]
+- [[Analoger Audioausgang an Pi Zero | Analog-Audio-Pi-Zero- (DE)]]
+- [[Anzeigeauflösung bei x86 / x86_64 ändern]]
+- [[Verbinden Sie ein I2C CLCD-Display mit Ihrer Recalbox (DE)]]
+- [[Verbinden Sie Ihre Recalbox mit einem CRT mit HDMI / GPIO | Verbinden Sie Ihre Recalbox mit einem CRT-mit-HDMI-GPIO- (DE)]]
 - [[Verbinde deine recalbox mit einem CRT (Kathodenstrahlröhrenbildschirm) per Composite|Verbinde-deine-recalbox-mit-einem-CRT-per-Composite-(DE)]]
 - [[Verbinde deine recalbox mit einem DVI Bildschirm|Verbinde-deine-recalbox-mit-einem-DVI-Bildschirm-(DE)]]
-- [[Einstellen der Bildgrösse mit Overscan|Overscan-Einstellungen-(DE)]]
+- [[Konfigurieren Sie Ihren 5 "HDMI TFT-Bildschirm | TFT5-Screen-HDMI- (DE)]]
+- [[Kathodischen Bildschirm auf DPI-Bus konfigurieren (DE)]]
+- [[Konfigurieren Sie Ihren kleinen TFT-Bildschirm auf SPI-Bus (DE)]]
+- [[Konfigurieren Sie Ihren kleinen TFT-Bildschirm auf DPI-Bus | TFT-Bildschirm-DPI-Bus- (DE)]]
+- [[Eine komplette Anleitung für die Video Einstellungen|Video-Konfiguration-im-Detail-(DE)]]
 - [[Kodi auf der recalbox|Kodi-auf-der-recalbox-(DE)]]
 - [[Infrarot-Fernbedienung für die recalbox|Infrarot-Fernbedienung-für-die-recalbox-(DE)]]
-- [[Eine komplette Anleitung für die Video Einstellungen|Video-Konfiguration-im-Detail-(DE)]]
-- [[Audio HiFiBerry|Audio-HiFiBerry-(DE)]]
+- [[Einstellen der Bildgrösse mit Overscan|Overscan-Einstellungen-(DE)]]
 
 ### Controller
 - [[PS3 Controller|PS3-Controller-Treiber-(DE)]]
