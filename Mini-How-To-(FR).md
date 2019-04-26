@@ -12,6 +12,7 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[L'arcade facile sur Recalbox|L'arcade facile sur Recalbox (FR)]]
 - [[L'arcade avancée sur Recalbox | L'arcade avancée sur Recalbox (FR)]]
 - [[Vérifier la version de vos roms avec clrmamepro | Vérifier la version de vos roms avec clrmamepro (FR)]]
+- [[Utiliser Neogeo Unibios dans PiFBA | Utiliser Neogeo Unibios dans PiFBA (FR)]]
 
 ### Audio / Vidéo
 - [[Audio HiFiBerry|Audio-HiFiBerry-(FR)]]
@@ -70,30 +71,38 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[N64 - Retour sous Emulationstation (recalbox 3.3.x)|N64-retour-sous-ES-(FR)]]
 - [Playstation](/recalbox/recalbox-os/wiki/Playstation-(FR))  
 - [[PSX - Guide Définitif]]
+- [[Pixel Perfect mode |Pixel-Perfect-(FR)]]
 
 ### Jeux
+#### Généralité
 - [[Ajoutez des bios | Ajoutez des bios (FR)]]
-- [[Configuration de Moonlight (3.3.X) | Configuration-moonlight-(FR)]]
+- [[Romulus - Guide pour trier et mettre à jour ses roms]]
 - [[Configuration des shaders | Shaders-configuration-(FR)]]
 - [[Configuration des shaders (old 3.2.11) | Configuration shaders]]
+- [[Les codes et tags (US, J, ! etc)  dans les noms de roms | Les codes et tags dans les noms de roms]]
+- [[Retroachievements | Configuration-Retroachievements-(FR)]]
+#### PSX
 - [[Convertir iso+cue+ track wav/bin en bin+cue | Convertir iso-track-wav-bin-en-bin-cue-(FR)]]
 - [[Convertir roms PSX .BIN en .ISO | Convertir-roms-PSX-.BIN-en-.ISO-(FR)]]
 - [[Convertir sauvegarde gme en srm|gme-to-srm-(FR)]]
 - [[Gestion multi-disc PSX | Gestion multidisc PSX]]
-- [[Les codes et tags (US, J, ! etc)  dans les noms de roms | Les codes et tags dans les noms de roms]]
-- [[Utiliser Neogeo Unibios dans PiFBA | Utiliser Neogeo Unibios dans PiFBA (FR)]]
 - [[Utiliser vos sauvegarde .mcr (ePsxe) dans retroarch PSX | Utiliser-vos-sauvegarde-mcr-(ePsxe)-dans-retroarch-PSX-(srm)-(FR)]]
-- [[Migration des données scrap v3.0.0 vers 4.0.0| deplacer-scrap data-3.0.0-vers-4.0.0-(FR)]]
-- [[Pixel Perfect mode |Pixel-Perfect-(FR)]]
-- [[Retroachievements | Configuration-Retroachievements-(FR)]]
+- [[PSX : Activation de la carte mémoire 2 (FR)]]
+#### Ports
 - [[Cave Story - Installation]]
+- [[Jouer à Doom en utilisant PRBOOM|PRBOOM-(FR)]]
+#### Dreamcast
 - [[Dreamcast : Accéder au menu des cartes mémoires (FR)]]
 - [[Dreamcast : Convertir le format GDI en CDI (FR)]]
+#### N64
 - [[N64 : Textures haute résolution (FR)]]
 - [[N64 : Plusieurs pack de textures haute résolution différents sur le même jeu (FR)]]
-- [[Jouer à Doom en utilisant PRBOOM|PRBOOM-(FR)]]
-- [[PSX : Activation de la carte mémoire 2 (FR)]]
-- [[Romulus - Guide pour trier et mettre à jour ses roms]]
+#### Moonlight
+- [[Configuration de Moonlight (3.3.X) | Configuration-moonlight-(FR)]]
+
+
+#### Obsolète
+- [[Migration des données scrap v3.0.0 vers 4.0.0| deplacer-scrap data-3.0.0-vers-4.0.0-(FR)]]
 
 ### Netplay
 - [[Guide Netplay | Netplay Guide-(FR)]]
@@ -145,7 +154,7 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[Lister les modules chargés |Lister-les-modules-chargés-(FR)]]
 - Logfiles
 - [[Recalbox.log | Dépannage-recalbox.log- (FR)]]
-- [[[4.0.0] Recalbox Support|Recalbox-support- (FR)]]
+- [[Recalbox Support|Recalbox-support- (FR)]]
 - [[Récupérer les informations sur les manettes|Récupérer-les-informations-sur-les-manettes(FR)]]
 
 ### Autres
