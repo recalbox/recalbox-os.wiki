@@ -48,7 +48,6 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[Touches du clavier via GPIO | Touches-du-clavier-via-GPIO-(FR)]]
 - [[Les pilotes des manettes PS3|PS3-controllers-drivers-(FR)]]
 - [[Manettes PS4 blacklist audio|PS4-controllers-blacklist-audio-(FR)]]
-- [[Testez votre joystick avec jstest | Testez-votre-joystick-avec-jstest-(FR)]](old)
 - [[Testez votre joystick avec sdl2-jstest | Testez-votre-joystick-avec-sdl2-jstest-(FR)]]
 - [[Recalbox pour votre encodeur de clavier USB | clavier-encoder-configuration- (EN)]]
 - [[Configuration des contrôleurs Juyao | Juyao- (EN)]]
@@ -99,10 +98,6 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[N64 : Plusieurs pack de textures haute résolution différents sur le même jeu (FR)]]
 #### Moonlight
 - [[Configuration de Moonlight (3.3.X) | Configuration-moonlight-(FR)]]
-
-
-#### Obsolète
-- [[Migration des données scrap v3.0.0 vers 4.0.0| deplacer-scrap data-3.0.0-vers-4.0.0-(FR)]]
 
 ### Netplay
 - [[Guide Netplay | Netplay Guide-(FR)]]
@@ -167,4 +162,8 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[Mausberry-Switch-Power-On-off | Mausberry-Switch-Power-On-off-(FR)]]
 - [[Monter la partition share au format ext4 sur un mac | Mount-ext4-share-partition-on-mac-(FR)]]
 - [[Scraper les artworks avec Fullscrape|Scraper-les-artworks-avec-Fullscrape-(FR)]]
+
+### Obsolète
+- [[Migration des données scrap v3.0.0 vers 4.0.0| deplacer-scrap data-3.0.0-vers-4.0.0-(FR)]]
+- [[Testez votre joystick avec jstest | Testez-votre-joystick-avec-jstest-(FR)]](old)
 - [[Vérifier le CHECKSUM MD5 - signature des bios |Check-md5-checksum-(FR)]]
