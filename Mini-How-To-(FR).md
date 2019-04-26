@@ -39,8 +39,8 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 
 ### Contrôleurs
 #### Configuration / Test
-- [[Connectez manuellement votre contrôleur de bluetooth avec hcitool et hidd | Connectez-bluetooth-commande-avec-hcitool-et-hidd-commande manuelle (FR)]]
 - [[Testez votre joystick avec sdl2-jstest | Testez-votre-joystick-avec-sdl2-jstest-(FR)]]
+- [[Comment remapper son contrôleur sous FBA | Remapping controller FBA]]
 #### GPIO
 - [[Brancher un Monnayeur Comparatif sur un Raspberry Pi (toutes versions) | Brancher un Monnayeur Comparatif sur un Raspberry Pi (toutes versions) (FR)]]
 - [[Jouez avec votre manette originale en utilisant DB9 | DB9-controllers-(FR)]]
@@ -66,21 +66,14 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 
 
 ### Emulateurs
-- [[Comment remapping son contrôleur sous FBA | Remapping controller FBA]]
-- [[Créer une configuration custom par emulateur|Créer-une-configuration-custom-par-emulateur-(FR)]]
-- [[Liste de compatibilité N64 |Compatibility list N64-(EN)]]
-- [[Retroarch : Configurer des overlays (4.1)|Retroarch-setup-overlays-(FR)]]
+#### Guides
 - [[Amiga sur Recalbox (FR)]]
 - [[Configuration boutons ATARI ST | ATARI-ST (FR)]]
 - [Daphne](/recalbox/recalbox-os/wiki/Daphne-(FR))
-- [[Dolphin bios GameCube | bios gamecube]]
-- [[Dolphin Mettre les jeux Wii/GameCube multi-langues en français | Mettre-les-jeux-wii-gamecube-multilangues-en-français-(FR)]] 
 - [DOSbox pour émuler des jeux DOS](https://github.com/recalbox/recalbox-os/wiki/DOSBox-pour-%C3%A9muler-des-jeux-DOS)
-- [[N64 - Audio mais pas de vidéo (old 3.2.11)|N64---Audio-mais-pas-de-vidéo-(FR)]]
-- [[N64 - Pas de son avec prise jack |N64-pas-de-son-jack-(FR)]]
-- [[N64 - Retour sous Emulationstation (recalbox 3.3.x)|N64-retour-sous-ES-(FR)]]
-- [Playstation](/recalbox/recalbox-os/wiki/Playstation-(FR))  
-- [[PSX - Guide Définitif]]
+#### Personnalisation
+- [[Créer une configuration custom par emulateur|Créer-une-configuration-custom-par-emulateur-(FR)]]
+- [[Retroarch : Configurer des overlays (4.1)|Retroarch-setup-overlays-(FR)]]
 - [[Pixel Perfect mode |Pixel-Perfect-(FR)]]
 
 ### Jeux
@@ -91,24 +84,33 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[Configuration des shaders (old 3.2.11) | Configuration shaders]]
 - [[Les codes et tags (US, J, ! etc)  dans les noms de roms | Les codes et tags dans les noms de roms]]
 - [[Retroachievements | Configuration-Retroachievements-(FR)]]
-#### PSX
+#### Dolphin (X86_X64)
+- [[Dolphin bios GameCube | bios gamecube]]
+- [[Dolphin Mettre les jeux Wii/GameCube multi-langues en français | Mettre-les-jeux-wii-gamecube-multilangues-en-français-(FR)]] 
+#### Dreamcast
+- [[Dreamcast : Accéder au menu des cartes mémoires (FR)]]
+- [[Dreamcast : Convertir le format GDI en CDI (FR)]]
+#### Moonlight
+- [[Configuration de Moonlight (3.3.X) | Configuration-moonlight-(FR)]]
+#### Nintendo 64 (N64)
+- [[N64 : Textures haute résolution (FR)]]
+- [[N64 : Plusieurs pack de textures haute résolution différents sur le même jeu (FR)]]
+- [[Liste de compatibilité N64 |Compatibility list N64-(EN)]]
+- [[N64 - Audio mais pas de vidéo (old 3.2.11)|N64---Audio-mais-pas-de-vidéo-(FR)]]
+- [[N64 - Pas de son avec prise jack |N64-pas-de-son-jack-(FR)]]
+- [[N64 - Retour sous Emulationstation (recalbox 3.3.x)|N64-retour-sous-ES-(FR)]]
+#### Playstation 1 (PSX)
 - [[Convertir iso+cue+ track wav/bin en bin+cue | Convertir iso-track-wav-bin-en-bin-cue-(FR)]]
 - [[Convertir roms PSX .BIN en .ISO | Convertir-roms-PSX-.BIN-en-.ISO-(FR)]]
 - [[Convertir sauvegarde gme en srm|gme-to-srm-(FR)]]
 - [[Gestion multi-disc PSX | Gestion multidisc PSX]]
 - [[Utiliser vos sauvegarde .mcr (ePsxe) dans retroarch PSX | Utiliser-vos-sauvegarde-mcr-(ePsxe)-dans-retroarch-PSX-(srm)-(FR)]]
 - [[PSX : Activation de la carte mémoire 2 (FR)]]
+- [Playstation](/recalbox/recalbox-os/wiki/Playstation-(FR))  
+- [[PSX - Guide Définitif]]
 #### Ports
 - [[Cave Story - Installation]]
 - [[Jouer à Doom en utilisant PRBOOM|PRBOOM-(FR)]]
-#### Dreamcast
-- [[Dreamcast : Accéder au menu des cartes mémoires (FR)]]
-- [[Dreamcast : Convertir le format GDI en CDI (FR)]]
-#### N64
-- [[N64 : Textures haute résolution (FR)]]
-- [[N64 : Plusieurs pack de textures haute résolution différents sur le même jeu (FR)]]
-#### Moonlight
-- [[Configuration de Moonlight (3.3.X) | Configuration-moonlight-(FR)]]
 
 ### Netplay
 - [[Guide Netplay | Netplay Guide-(FR)]]
@@ -146,7 +148,7 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[Editer le fichier config.txt | Editer le fichier config.txt (FR)]]
 - [[Modifier Recalbox en éditant le dossier système|Customizer-le-dossier-systeme-(FR)]]
 - [[Montage automatique de l'USB à la place de la partition share | Auto-montage-de-usb-en-place-du-part-partitionnement (FR)]]
-- [[[4.0.0] Passer en une partition en écriture | partition-en-ecriture (FR)]]
+- [[Passer en une partition en écriture | partition-en-ecriture (FR)]]
 - [[Passer l'écran de démarrage noobs | Passer l'écran de démarrage noobs (FR)]]
 - [[Sauvegardez vos données de scrape | Sauvegardez vos données de scrape (FR)]]
 - [[Scrapez vos jeux avec votre PC | Scrapez vos jeux avec votre PC (FR)]]
