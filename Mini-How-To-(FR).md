@@ -14,45 +14,56 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[Vérifier la version de vos roms avec clrmamepro | Vérifier la version de vos roms avec clrmamepro (FR)]]
 - [[Utiliser Neogeo Unibios dans PiFBA | Utiliser Neogeo Unibios dans PiFBA (FR)]]
 
-### Audio / Vidéo
+### Audio
 - [[Audio HiFiBerry|Audio-HiFiBerry-(FR)]]
-- [Changer la résolution la sortie video sous x86-x86_64](https://github.com/recalbox/recalbox-os/wiki/Changer-la-resolution-la-sortie-video-sous-x86-x86_64)
 - [[Sortie audio analogique sur Pi Zero|Sortie audio analogique sur Pi Zero (FR)]]
+
+### Video
+- [[Guide complet sur la configuration video|Guide-complet-sur-la-configuration-video-(FR)]]
 - [[Connectez un afficheur LCD avec I2C à votre recalbox (FR)]]
 - [[Connectez votre recalbox à un écran CRT en utilisant le composite | Connectez-votre-recalbox à un CRT-avec-composite- (FR)]]
+- [Changer la résolution la sortie video sous x86-x86_64](https://github.com/recalbox/recalbox-os/wiki/Changer-la-resolution-la-sortie-video-sous-x86-x86_64)
 - [[Connectez votre recalbox à un écran CRT en utilisant le HDMI|Connectez-votre-recalbox-ecran-crt-avec-HDMI-(FR)]]
 - [[Connectez votre recalbox à un écran DVI |Connectez-votre-recalbox-à un écran DVI-(FR)]]
 - [[Configurez votre écran TFT HDMI 5"| Configurez votre écran TFT HDMI 5" (FR)]]
 - [[Configurez votre écran cathodique sur le bus DPI|Configurez votre écran cathodique sur le bus DPI (FR)]]
 - [[Configurez votre petit écran TFT sur le bus SPI|Configurez votre petit écran TFT sur le bus SPI (FR)]]
 - [[Configurez votre petit écran TFT sur le bus DPI|Configurez votre petit écran TFT sur le bus DPI (FR)]]
-- [[Guide complet sur la configuration video|Guide-complet-sur-la-configuration-video-(FR)]]
-- [[Kodi dans recalbox|Kodi-dans-recalbox-(FR)]]
-- [[Utiliser une télécommande infrarouge|Utiliser-une-telecommande-infrarouge-(FR)]]
 - [[Codeur rotatif via GPIO (Contrôle du volume numérique)|Codeur rotatif via GPIO (Contrôle du volume numérique) (FR)]]
 - [[Utilitaire et utilisation du programme fbcp (frame buffer copy)|Utilitaire et utilisation du programme fbcp (frame buffer copy) (FR)]]
 - [[Réglage de la taille de l'image en utilisant l'overscan|Overscan-settings-(FR)]]
 
+### KODI
+- [[Kodi dans recalbox|Kodi-dans-recalbox-(FR)]]
+- [[Utiliser une télécommande infrarouge|Utiliser-une-telecommande-infrarouge-(FR)]]
+
 ### Contrôleurs
-- [[Brancher un Monnayeur Comparatif sur un Raspberry Pi (toutes versions) | Brancher un Monnayeur Comparatif sur un Raspberry Pi (toutes versions) (FR)]]
-- [[Créer une configuration custom par emulateur|Créer-une-configuration-custom-par-emulateur-(FR)]]
-- [[3.3.0 - Configurez des contrôleurs sous N64 | Configuration-controleurs-n64-(FR)]]
-- [[Configurez des contrôleurs Xin-mo | Xin-mo-(FR)]]
-- [[Connecter Nintendo Joycon | Connecter-Nintendo-joycon-(FR)]]   
-- [[Connecter Manette IPEGA | Connecter-manette-ipega-(FR)]]
+#### Configuration / Test
 - [[Connectez manuellement votre contrôleur de bluetooth avec hcitool et hidd | Connectez-bluetooth-commande-avec-hcitool-et-hidd-commande manuelle (FR)]]
+- [[Testez votre joystick avec sdl2-jstest | Testez-votre-joystick-avec-sdl2-jstest-(FR)]]
+#### GPIO
+- [[Brancher un Monnayeur Comparatif sur un Raspberry Pi (toutes versions) | Brancher un Monnayeur Comparatif sur un Raspberry Pi (toutes versions) (FR)]]
 - [[Jouez avec votre manette originale en utilisant DB9 | DB9-controllers-(FR)]]
-- [[Jouez avec votre manette originale en utilisant Gamecon | Contrôleur-Gamecon-(FR)]]
-- [[Jouez avec votre smartphone en utilisant Virtual Gamepad | Virtual-Gamepad-(FR)]]
 - [[Les contrôleurs GPIO | GPIO-controllers-(FR)]]
 - [[Touches du clavier via GPIO | Touches-du-clavier-via-GPIO-(FR)]]
-- [[Les pilotes des manettes PS3|PS3-controllers-drivers-(FR)]]
-- [[Manettes PS4 blacklist audio|PS4-controllers-blacklist-audio-(FR)]]
-- [[Testez votre joystick avec sdl2-jstest | Testez-votre-joystick-avec-sdl2-jstest-(FR)]]
-- [[Recalbox pour votre encodeur de clavier USB | clavier-encoder-configuration- (EN)]]
+- [[Jouez avec votre manette originale en utilisant Gamecon | Contrôleur-Gamecon-(FR)]]
+#### Configuration des boutons personnalisées
+- [[Créer une configuration custom par emulateur|Créer-une-configuration-custom-par-emulateur-(FR)]]
+- [[Configurez des contrôleurs sous N64 | Configuration-controleurs-n64-(FR)]]
+#### Encodeurs USB
+- [[Configurez des contrôleurs Xin-mo | Xin-mo-(FR)]]
 - [[Configuration des contrôleurs Juyao | Juyao- (EN)]]
-- [[Jouez en utilisant une PSP avec la manette de jeu FuSa | Jouez en utilisant une PSP avec la manette de jeu FuSa]]
+- [[Recalbox pour votre encodeur de clavier USB | clavier-encoder-configuration- (EN)]]
+#### Manettes
+- [[Connecter Nintendo Joycon | Connecter-Nintendo-joycon-(FR)]]   
+- [[Connecter Manette IPEGA | Connecter-manette-ipega-(FR)]]
+- [[Les pilotes des manettes PS3|PS3-controllers-drivers-(FR)]]
+- [[Jouez avec votre smartphone en utilisant Virtual Gamepad | Virtual-Gamepad-(FR)]]
 - [[Utilisation de votre périphérique XArcade | XArcade-configuration- (EN)]]
+#### Divers
+- [[Manettes PS4 blacklist audio|PS4-controllers-blacklist-audio-(FR)]]
+- [[Jouez en utilisant une PSP avec la manette de jeu FuSa | Jouez en utilisant une PSP avec la manette de jeu FuSa]]
+
 
 ### Emulateurs
 - [[Comment remapping son contrôleur sous FBA | Remapping controller FBA]]
