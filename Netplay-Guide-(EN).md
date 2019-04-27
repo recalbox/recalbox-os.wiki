@@ -25,11 +25,12 @@ You must respect 5 steps so that your roms are prepared to play in Netplay.
 
 ### **1. Arcades:**
 
-* Fba_libretro> Romset fba_libretro 0.2.97.43)
+* Fba_libretro> Romset fba_libretro 0.2.97.44)
 
 * **Mame** According to (Choose the romset according to the core wanting to be play)
-* Mame 2003> Romset mame (0.78) [Default Core]
-* Mame 2010> Romset mame (0.139)
+* Mame2003> Romset mame (0.78) [Default Core]
+* Mame2003Plus> Romset mame2003plus
+* Mame2010> Romset mame (0.139)
 * imame4all> Romset mame (0.37b5)
 * Neo-geo> core fba libretro 0.2.97.43)
 
