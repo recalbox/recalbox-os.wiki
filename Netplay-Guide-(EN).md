@@ -32,7 +32,7 @@ You must respect 5 steps so that your roms are prepared to play in Netplay.
 * Mame2003Plus> Romset mame2003plus
 * Mame2010> Romset mame (0.139)
 * imame4all> Romset mame (0.37b5)
-* Neo-geo> core fba libretro 0.2.97.43)
+* Neo-geo> core fba libretro 0.2.97.44)
 
 ### **2. Consoles:**
 * Master-System (picodrive)
