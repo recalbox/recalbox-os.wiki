@@ -108,7 +108,7 @@ Active Sets: 6166
 _Recalbox (depuis 6.0)_
 * Il utilise le set de rom FBA version : **FBA 0.2.97.44** qui est basé sur le set MAME 0.189
 * Vous pouvez trouver le changelog de FBA à l'emplacement suivant [fbalpha changelog](https://www.fbalpha.com/view/240/)
-* Vous trouverez le fichier .dat pour vérifier les roms avec clrmamepro à l'emplacement suivant [/recalbox/recalbox-os/master/wiki/dat/fba_0.2.97.44.dat](https://github.com/libretro/fbalpha/blob/master/dats/FB%20Alpha%20(ClrMame%20Pro%20XML%2C%20Arcade%20only.dat)
+* Vous trouverez le fichier .dat pour vérifier les roms avec clrmamepro à l'emplacement suivant [fba 0.2.9.44.dat](https://github.com/libretro/fbalpha/blob/master/dats/FB%20Alpha%20(ClrMame%20Pro%20XML%2C%20Arcade%20only.dat)
 
 
 ##### Neogeo (simulé)    
