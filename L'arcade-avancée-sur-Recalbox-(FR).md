@@ -115,4 +115,4 @@ _Recalbox (depuis 6.0)_
 Le système Neogeo n'est pas un émulateur en soit.   
 Il permet d'isoler séparément les jeux neogeo des autres jeux d'arcade, ils apparaîtront alors comme un système dédié dans EmulationStation.   
 Par défaut il utilise FBA libretro.
-Vous pouvez utiliser le fichier dat suivant pour créer et vérifier votre romset : [FBA 0.2.97.44 Neogeo Only](https://github.com/libretro/fbalpha/blob/master/dats/FB%20Alpha%20(ClrMame%20Pro%20XML%2C%20Neogeo%20only).dat)
+Vous pouvez utiliser le fichier dat suivant pour créer et vérifier votre romset : [FBA 0.2.97.44 Neogeo Only](https://github.com/libretro/fbalpha/blob/master/dats/FB%20Alpha%20(ClrMame%20Pro%20XML%2C%20Arcade%20only).dat)
