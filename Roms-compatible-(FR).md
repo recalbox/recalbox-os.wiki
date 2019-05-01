@@ -10,9 +10,9 @@ Nous les utilisons car les No-Intro ne prennent que:
 **Pour les roms Arcade télécharger:**
 - Fba Libretro      Fullset version (0.2.97.44)
 - Neo-Geo           Fullset version (0.2.97.44)
-- Mame
-Mame 2003           Romset mame (0.78) [Default Core]
-Mame 2010           Romset mame (0.139)
+- Mame  
+Mame 2003           Romset mame (0.78) [Default Core]  
+Mame 2010           Romset mame (0.139)  
 imame4all           Romset mame (0.37b5)
 
 ## II) Consoles Roms : 
