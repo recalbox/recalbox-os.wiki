@@ -20,17 +20,17 @@ imame4all           Romset mame (0.37b5)
 
 32X/Master-System/Megadrive/Nes/PC- Engine/SG1000/Supergrafx/Super Nintendo
 ***
-# Tableau des Roms compatibles Netplay 
+# Tableaux des Roms compatibles Netplay 
 ![](https://cdn.discordapp.com/attachments/438019269490638853/557299895812489216/netplay_table.png)
 
  Ce tableau des roms **No-Intro** compatibles en Netplay a été mis en place avec ces descriptions :
 * Le Nom de la Rom
-* Son CRC
-* Si elle est Compatible Netplay
+* Si c'set une rom clone 
+* Ses codes d'identification: CRC32, MD5 et SHA1
 * Le Nombre de joueurs
+* Si elle est Compatible Netplay
 * Le Core à utiliser 
 * Le Type de Multi-Joueurs
-* Les Retroachievements
 * Les Remarques constatées en jeux
 * La croix dans Fixed signifie que la Rom est vérifiée et verrouillée.
 
@@ -38,4 +38,6 @@ imame4all           Romset mame (0.37b5)
 
 Nous invitons toutes les personnes volontaires (avec les bons set en no-intro) à contacter le Netplay Staff sur Discord  !!! Merci aux futurs Testeurs !!!!  
 
-**Lien du Tableau:** https://docs.google.com/spreadsheets/d/1KWvi64hQzGP_RdI-j1x-6k_rkUyftqUcCT0bvxlLlw8/ 
+**Lien du Tableau No-Intro:** https://docs.google.com/spreadsheets/d/1KWvi64hQzGP_RdI-j1x-6k_rkUyftqUcCT0bvxlLlw8/ 
+
+**Lien du Tableau Arcade:** https://docs.google.com/spreadsheets/d/11WxTHRVJRvxIezRKoz6w7VSmn7DY-EN4hhJaTjFPjZo/edit?usp=sharing
