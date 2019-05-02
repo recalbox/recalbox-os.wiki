@@ -30,6 +30,29 @@ Vous pouvez quitter le jeu et obtenir les options ScummVM en utilisant le raccou
 ## Est-ce que tous les jeux Scumm sont compatibles ?
 Veuillez lire la [liste de compatibilité](<http://scummvm.org/compatibility/>) sur le site Web de ScummVM. Il contient une liste à jour des jeux supportés et leur niveau de compatibilité.
 
+## Contrôles
+Depuis la version 6 de Recalbox, les contrôles ont été standardisés dans ScummVM:
+
+| Contrôle | Définition |
+|:-------:|------------|
+| ![Joystick gauche](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/joystick_left.png) | Déplacement du curseur souris |
+| ![Bouton B](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_b.png) | Action principale (bouton gauche de la souris) |
+| ![Bouton A](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_a.png) | Action secondaire (bouton droit de la souris) |
+| ![Bouton Y](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_y.png) | Passer le dialogue (touche point) |
+| ![Gachette droite](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_r.png) + ![Bouton Y](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_y.png) | Pause (touche espace) |
+| ![Bouton X](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_x.png) | Passer la cinématique (touche escape) |
+| ![Bouton Select](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_select.png) | Clavier virtuel |
+| ![Bouton Start](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_start.png) | Menu ScummVM |
+| ![Gachette gauche](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_l.png) | Menu du jeu |
+| ![Haut](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/dpad_up.png) | Haut|
+| ![Gachette droite](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_r.png) + ![Haut](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/dpad_up.png) | Haut+Droite |
+| ![Bas](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/dpad_down.png) | Bas |
+| ![Gachette droite](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_r.png) + ![Bas](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/dpad_down.png) | Bas+Gauche |
+| ![Gauche](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/dpad_left.png) | Gauche |
+| ![Gachette droite](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_r.png) + ![Gauche](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/dpad_left.png) | Haut+Gauche |
+| ![Droite](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/dpad_right.png) | Droite |
+| ![Gachette droite](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_r.png) + ![Droite](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/dpad_right.png) | Bas+Droite |
+
 ## Comment configurer l'émulation Roland MT-32 pour les jeux ScummVM ?
 D'abord, vous devez copier les ROMs MT32 (**MT32_CONTROL.ROM** et **MT32_PCM.ROM**) dans un répertoire, par exemple /recalbox/share/bios.
 Ensuite, éditez votre fichier de configuration ScummVM (scummvm.ini ou .scummvmrc) et ajoutez les lignes suivantes dans la section `[scummvm]`:
