@@ -28,6 +28,6 @@ Pour les jeux jouables au joystick, les contrôles ne sont pas standards. La tab
 | ![Bouton X](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_x.png) | Inventaire |
 | ![Bouton Select](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_select.png) | Clavier virtuel |
 | ![Bouton Start](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_start.png) | Menu du jeu |
-| ![Gachette gauche](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_l.png) | Passer le cinématique |
+| ![Gachette gauche](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_l.png) | Passer la cinématique |
 | ![Gachette droite](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_r.png) | Courir |
 | ![R3](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_r3.png) | Passer le dialogue/Tourner la tête |
