@@ -128,7 +128,13 @@ pour vérifier le hash d'une ou plusieurs roms manuellement depuis votre ordinat
 
 **Windows**: télécharge ce logiciel [md5sum](http://esrg.sourceforge.net/utils_win_up/md5sum/)
 
-**Linux**: depuis un terminal `crc32`
+**Linux**: depuis un `terminal` `crc32 /path/to/file`
+Remplacer /path/to/file par le chemin de votre fichier.
+
+**Mac**: Ouvrir votre `terminal` saisir `crc32 /path/to/file` 
+Remplacer `/path/to/file` par le chemin de votre fichier.
+`clic droit` sur votre fichier puis choisir `copier`, `coller` (cmd+v) dans la fenêtre du `terminal`.
+
 
 **Le Hash est donc obligatoire pour le bon fonctionnement du Netplay.**
 
