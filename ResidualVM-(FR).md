@@ -15,7 +15,7 @@ Vous trouverez la [liste complète de compatibilité](http://www.residualvm.org/
 Notez bien que, pour le moment, **Escape from Monkey Island** coince après l'introduction sur les plateformes RPI.
 
 ## Contrôles
-Pour les jeux jouables uniquement avec une souris (**Myst 3**), les contrôles sont identiques à ceux de ScummVM. Consultez cette page pour plus d'informations.
+Pour les jeux jouables uniquement avec une souris (**Myst 3**), les contrôles sont identiques à ceux de [[ScummVM-(FR)]]. Consultez cette page pour plus d'informations.
 
 Pour les jeux jouables au joystick, les contrôles ne sont pas standards. La table suivante donne les détails pour chaque jeu:
 
