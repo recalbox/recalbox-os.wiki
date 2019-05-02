@@ -71,12 +71,17 @@ using this page http://www.dragons-lair-project.com/tech/dips/dle20.asp, indicat
 - no test or diagnostics
 - game mode = standard
 
-## Joystick buttons
-Only one joystick is supported, player 1 only.
+## Controls
+Only one joystick is supported, player 1 only:
 
-Use the left stick to move and standard buttons for actions. For most games, only the **B** button is used (A for Xbox controllers, X for Playstation).<br/>
-Add a coin with **select/back** button and start the game with **start** button.<br/>
-To quit the emulator, press the **hotkey** button. If hotkey is mapped to an already used button (select, for instance), the **pagedown** button is used instead to quit.
+| Control | Definition |
+|:-------:|------------|
+| ![B Button](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_b.png) | Action button |
+| ![Left joystick](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/joystick_left.png) | Direction |
+| ![Select button](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_select.png) | Insert coin |
+| ![Start button](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_start.png) | Start game |
+| ![Hotkey](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_hotkey.png) | Quit |
+| ![Right shoulder](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_r.png) | Quit (if hotkey not defined) |
 
 ## Where can I find games ?
 Some games can be directly and legally downloaded by the **DaphneLoader** tool of the [Daphne's Windows distribution](<http://www.daphne-emu.com/site3/index_hi.php>).<br/>
