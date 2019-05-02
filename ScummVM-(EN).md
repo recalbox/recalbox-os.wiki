@@ -30,6 +30,29 @@ You can quit the game and get Scummvm options by using the *Ctrl* + *F5* shortcu
 ## Are all SCUMM Games compatible?
 Please see the [Compatibility List](<http://scummvm.org/compatibility/>) on the ScummVM website that contains an up to date list of which games work, and how well they work.
 
+## Controls
+Since Recalbox v6, the controls have been standardized in ScummVM:
+
+| Control | Definition |
+|:-------:|------------|
+| ![Left joystick](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/joystick_left.png) | Mouse cursor movement |
+| ![B Button](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_b.png) | Standard action (left button of the mouse) |
+| ![A Button](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_a.png) | Alternate action (right button of the mouse) |
+| ![Y Button](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_y.png) | Skip dialog (period key) |
+| ![Right shoulder](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_r.png) + ![Y Button](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_y.png) | Pause (space key) |
+| ![X Button](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_x.png) | Skip cutscene (escape key) |
+| ![Select button](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_select.png) | Virtual keyboard |
+| ![Start button](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_start.png) | ScummVM menu |
+| ![Left shoulder](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_l.png) | Game menu |
+| ![Up](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/dpad_up.png) | Up |
+| ![Right shoulder](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_r.png) + ![Up](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/dpad_up.png) | Up+Right |
+| ![Down](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/dpad_down.png) | Down |
+| ![Right shoulder](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_r.png) + ![Down](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/dpad_down.png) | Down+Left |
+| ![Left](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/dpad_left.png) | Left |
+| ![Right shoulder](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_r.png) + ![Left](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/dpad_left.png) | Up+Left |
+| ![Right](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/dpad_right.png) | Right |
+| ![Right shoulder](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_r.png) + ![Right](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/dpad_right.png) | Down+Right |
+
 ## How to configure Roland MT-32 emulation for ScummVM games?
 Some games which contain MIDI music data also have improved tracks designed for the MT-32 sound module. ScummVM can now emulate this device, however you must provide original MT-32 ROMs to make it work.
 
