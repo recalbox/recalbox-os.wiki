@@ -72,12 +72,17 @@ la page http://www.dragons-lair-project.com/tech/dips/dle20.asp nous indique que
 - pas de test ou diagnostique
 - mode de jeu standard
 
-## Boutons du joystick
-Un seul joystick est supporté, seulement le joueur 1.
+## Contrôles
+Une seule manette est supportée, celle du premier joueur:
 
-Utilisez le stick gauche pour les déplacements et les boutons standards pour les actions. Pour la plupart des jeux, seul le bouton **B** est utilisé (A pour les controlleurs Xbox, X pour Playstation).<br/>
-Ajoutez une pièce avec le bouton **select** et démarrez une partie avec le bouton **start**.<br/>
-Pour quitter l'émulateur, appuyez sur le bouton **hotkey**. Si hotkey correspond à un bouton déjà utilisé (select, par exemple), le bouton **pagedown** est utilisé pour quitter.
+| Contrôle | Définition |
+|:-------:|------------|
+| ![Bouton B](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_b.png) | Bouton d'action |
+| ![Joystick gauche](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/joystick_left.png) | Direction |
+| ![Bouton Select](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_select.png) | Insertion d'une pièce |
+| ![Bouton Start](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_start.png) | Démarrer le jeu |
+| ![Hotkey](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_hotkey.png) | Quitter |
+| ![Gachette droite](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_r.png) | Quitter (si hotkey non défini) |
 
 ## Où puis-je trouver les jeux ?
 Certains jeux peuvent être directement et légalement téléchargés par l'outil **DaphneLoader** de la [distribution Windows de Daphne](<http://www.daphne-emu.com/site3/index_hi.php>).<br/>
