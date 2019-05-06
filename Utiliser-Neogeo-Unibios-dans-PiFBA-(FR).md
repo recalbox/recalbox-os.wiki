@@ -2,7 +2,7 @@
 
 - Modifier la région (Europe/USA/Japan) et le mode (AES/MVS)
 - Accéder au « soft dip » pour modifier la difficulté/vie/temps etc … du jeu
-- Utiliser la base de donnée de cheats code
+- Utiliser la base de données de cheats code
 - Accéder au jukebox du jeudi
 
 ### Comment l'installer sur PiFBA/Recalbox :
