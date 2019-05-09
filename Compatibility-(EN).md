@@ -103,6 +103,7 @@ But beware of counterfeits!
 | SteelSeries Free Mobile Wireless | :white_check_mark: | v4.0.0 - rpi3B | require a bluetooth dongle
 | SteelSeries Stratus | :x: |  | Bluetooth can be "paired" but is not detected afterwards
 | Subsonic Bluetooth Controller PS3 | :white_check_mark: | | (gasia driver) see [[PS3 controllers|PS3-controllers-drivers-(EN)]]
+| Subsonic Nintendo Switch Wired Controller Colorz  | :white_check_mark: | v18.07.13 | 
 | Thrustmaster T-Wireless | :white_check_mark: | v17.11.10.2 | 
 | VZTEC USB Double Shock Controller Game Pad Joystick VZ-GA6002 | :white_check_mark: | v4.0.0-beta3 | 
 | Wii U Pro Controller (With bluetooth dongle) | :white_check_mark: | | 
