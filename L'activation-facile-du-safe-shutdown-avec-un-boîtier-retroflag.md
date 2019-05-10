@@ -10,6 +10,7 @@ Si vous ne connaissez pas le fichier recalbox.conf regardez ici : [recalbox.conf
 
 Au début du fichier recalbox.conf il y a une partie dédié à la gestion de l'alimentation de votre recalbox :
 
+```
 # ------------ A - System Options ----------- #
 #    Uncomment the system.power.switch you use
 ;system.power.switch=ATX_RASPI_R2_6      # http://lowpowerlab.com/atxraspi/#installation
@@ -29,25 +30,26 @@ Au début du fichier recalbox.conf il y a une partie dédié à la gestion de l'
 ;system.power.switch=PIN356ONOFFRESET    # https://github.com/recalbox/recalbox-os/wiki/Add-a-start-stop-button-to-your-recalbox-(EN)
 
 ;system.power.switch=PIN356PUSHRESET     # https://github.com/recalbox/recalbox-os/wiki/Add-a-start-stop-button-to-your-recalbox-(EN)
-
-
-.
-.
+```
 
 **C'est cette ligne qui gère l'interrupteur marche arrêt et reset qui nous intéresse :**
 
+```
 ;system.power.switch=PIN356ONOFFRESET # https://github.com/recalbox/recalbox-os/wiki/Add-a-start-stop-button-to-your-recalbox-(EN)
+```
 
-Enlever simplement le ; devant cette ligne et sauvegardez cette modification.
+Enlever simplement le `;` devant cette ligne et sauvegardez cette modification.
 
 Redémarrez votre recalbox, les boutons de votre boîtier sont a présent fonctionnels.
 
 Voici comment réagissent les boutons :
 on/off éteint ou allume le système
-RESET:
--appuis bref en jeu:= reboot du jeu
--appuis long en jeu= retour au menu ES
--appuis dans le menu ES (bref ou long)=Redémarrage système
-VOYANT :
--clignote lors du démarrage système
--fixe quand le système est en fonctionnement
+
+**RESET :**
+- appuis bref en jeu:= reboot du jeu
+- appuis long en jeu= retour au menu ES
+- appuis dans le menu ES (bref ou long)=Redémarrage système
+
+**VOYANT :**
+- clignote lors du démarrage système
+- fixe quand le système est en fonctionnement
