@@ -13,7 +13,13 @@ EXEMPLE :  **gba_bios.bin**
    
 <a href="http://www.zimagez.com/zimage/winmd5freev1200.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/winmd5freev1200.png" alt="Visionner l'image" /></a>   
 
+Méthode alternative :
 
+Depuis Powershell v4.0 (Windows 8.1 et supérieur), la commande get-filehash permet de vérifier nativement le checksum d'un fichier.
+1. Lancer powershell.exe
+2. Exécuter la commande : Get-FileHash "fichier à vérifier" -Algorithm MD5
+
+Tips : pour tester tous les fichiers d'un dossier, exécutez la commande "Get-ChildItem | % {Get-FileHash $_.Name -Algorithm MD5} | select Path,Hash | ft -AutoSize" après s'être positionné dans le répertoire.
 
 
 
