@@ -143,6 +143,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 
 ### Others
 - [[Add a start/stop button to your recalbox|Add-a-start-stop-button-to-your-recalbox-(EN)]]
+- [[Changing the bluetooth mac in Raspberry Pi3]]
 - [[Useful linux commands | Useful-linux-commands-(EN)]]
 - [[Configure recalbox for a Bartop/Cab|Configure-recalbox-for-a-Bartop-or-Arcade-Cab-(EN)]]
 - [[Setup a dual boot raspbian/recalboxOS|Setup a dual boot raspbian/recalboxOS-(EN)]]
