@@ -19,7 +19,7 @@ Depuis Powershell v4.0 (Windows 8.1 et supérieur), la commande get-filehash per
 1. Lancer powershell.exe
 2. Exécuter la commande : Get-FileHash "fichier à vérifier" -Algorithm MD5
 
-Tips : pour tester tous les fichiers d'un dossier, exécutez la commande "Get-ChildItem | % {Get-FileHash $_.Name -Algorithm MD5} | select Path,Hash | ft -AutoSize" après s'être positionné dans le répertoire.
+Tips : pour tester tous les fichiers d'un dossier (de manière récursive), exécutez la commande "Get-ChildItem -recurse | % {Get-FileHash $_.Fullname -Algorithm MD5} | select Path,Hash | ft -AutoSize" après s'être positionné dans le répertoire.
 
 
 
