@@ -13,11 +13,15 @@
 
 **Reboot Emulationstation**  
 
-    /etc/init.d/S31emulationstation start  
+    /etc/init.d/S31emulationstation start 
 
 **Change the Root password**
 
     passwd
+
+**Shutdown Recalbox**
+
+    poweroff
 
 **Reboot Recalbox**
 
