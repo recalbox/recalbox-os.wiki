@@ -19,6 +19,8 @@ Zuerst musst du die folgenden Schritte auf deinem NAS ausführen _(Getestet auf 
 _Du kannst das Ganze natürlich auch auf deinem Computer einrichten. Das Problem dabei ist einfach, dass du deinen Computer immer eingeschaltet haben musst um auf deine ROMs zugreifen zu können._  
   
 ##Vorgehen auf deiner _recalbox_
+
+# Recalbox Version <= 4.0.x
   
 * Erhalte Root-Zugriff auf deine ***recalbox***. Entweder mit PuTTy oder WinSCP:  
   
@@ -85,3 +87,6 @@ Füge _mount -a_ ein nach:
 **WARNUNG:**  
   
 Wenn du deine ***recalbox*** aktualisierst, wird eine neue _S31emulationstation_-Datei erzeugt. Befolge nach einer Aktualisierung also nochmals die Schritte ab: **Nun musst du die Datei _S31emulationstation_ bearbeiten.**
+
+# Recalbox Version >= 4.1
+Mit Recalbox Version 4.1 wird das alles einfacher. Genaue Anweisungen gibt es momentan leider nur auf englisch: https://github.com/recalbox/recalbox-os/wiki/Load-your-roms-from-a-network-shared-folder-%28EN%29/_edit
