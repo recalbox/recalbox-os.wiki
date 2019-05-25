@@ -31,6 +31,14 @@ ca30b50f880eb660a320674ed365ef7a  disksys.rom
 32736f17079d0b2b7024407c39bd3050  scph5502.bin
 
 
+- GAME BOY COLOR (optional) :
+dbfce9db9deaa2567f6a84fde55f9680  gbc_bios.bin
+
+
+- GAME BOY (optional):
+32fbbd84168d3482956eb3c5051637f5  gb_bios.bin
+
+
 - GAMEBOY ADVANCE : 
 a860e8c0b6d573d191e4ec7db1b1e4f6  gba_bios.bin
 
@@ -41,6 +49,8 @@ d574d4f9c12f305074798f54c091a8b4  sgb_bios.bin
 
 - SATELLAVIEW :
 fed4d8242cfbed61343d53d48432aced  BS-X.bin
+(Rename „BS-X - Sore wa Namae o Nusumareta Machi no Monogatari (Japan) (Rev 1)“)
+There is an english (patched) version called „BS-X BIOS (English) [No DRM] [2016 v1.3]“ wich can be renamed and used too.
 
 
 - SUFAMI TURBO :
@@ -56,7 +66,7 @@ ff1a674273fe3540ccef576376407d1d  syscard3.pce
 
 
 - NEC PC-98 : 
-Les fichiers bios doivent être placés dans un sous dossier nommé "np2kai"
+Bios files must be placed in a subfolder named "np2kai"
 
 7da1e5b7c482d4108d22a5b09631d967  np2kai/font.bmp
 38d32748ae49d1815b0614970849fd40  np2kai/FONT.ROM
@@ -89,8 +99,13 @@ aa95aea2563cd5ec0a0919b44cc17d47  MSX.ROM
 279efd1eae0d358eecd4edc7d9adedf3  RS232.ROM
 
 
-- BLUEMSX (EMULATEUR MSX PAR DEFAUT) :
-Merci de lire le fichier "lisezmoi.txt" présent dans le répertoire "/roms/msx" de votre recalbox.
+- BLUEMSX (DEFAULT MSX EMULATOR) :
+Requires the two folders named Machines/ and Databases/ from standalone blueMSX copied inside bios directory.
+Get these from the official windows standalone version: http://bluemsx.msxblue.com/rel_download/blueMSXv282full.zip
+
+
+- COLECOVISION :
+You must now download (see BLUEMSX) the coleco.rom file (md5sum = 2c66f5911e5b42b8ebe113403548eee7) and add it inside the folder /bios/Machines/COL - ColecoVision/
 
 
 - LYNX :
@@ -109,23 +124,19 @@ b2a8570de2e850c5acf81cb80512d9f6  tos.img
 562d5ebf9e030a40d6fabfc2f33139fd  o2rom.bin
 
 
-- COLECOVISION :
-Merci de lire le fichier "lisezmoi.txt" présent dans le répertoire "/roms/colecovision" de votre recalbox.
-
-
-- DREAMCAST only RPI3 :
+- DREAMCAST :
 e10c53c2f8b90bab96ead2d368858623  dc_boot.bin
-d6e11a23f1fa01cddb5dfccf7e4cc8d7  dc_flash.bin
+0a93f7940c455905bea6e392dfde92a4  dc_flash.bin
 
 
-- Nintendo DS (Uniquement X86/X86_64) :
+- Nintendo DS (X86/X86_64 Only) :
 df692a80a5b1bc90728bc3dfc76cd948  bios7.bin
 a392174eb3e572fed6447e956bde4b25  bios9.bin
 e45033d9b0fa6b0de071292bba7c9d13  firmware.bin
 
 
 - SHARP X68000 :
-Les fichiers bios doivent être placés dans un sous dossier nommé "keropi"
+Bios files must be placed in a subfolder named "keropi"
 
 7fd4caabac1d9169e289f0f7bbf71d8e  keropi/iplrom.dat
 cb0a5cfcf7247a7eab74bb2716260269  keropi/cgrom.dat
