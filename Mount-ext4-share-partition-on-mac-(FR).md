@@ -1,0 +1,1 @@
+Installer le logiciel Paragon ExtFS disponible en test gratuitement pendant 10 jours. Redémarrer votre Mac. Ensuite à l'insertion de votre SD, tous les volumes Ext4 vont monter automatiquement sur le bureau y compris la partition share. Le lien sur le site de Paragon https://www.paragon-software.com/fr/home/extfs-mac/#
