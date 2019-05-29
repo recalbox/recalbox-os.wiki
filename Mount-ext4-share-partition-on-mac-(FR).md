@@ -10,8 +10,8 @@ Si vous souhaitez modifier les partitions il faut faire une installation Recalbo
 
 Via le réseau
 -----------------------------------
-Démarrez la Recalbox. Menu du finder "Aller" faire défiler jusqu'à "Se connecter au serveur" ou cmd K, entrer l'IP de la Recalbox avec comme identifiants
-login: `root`"
+Démarrez la Recalbox. Menu du finder "Aller" faire défiler jusqu'à "Se connecter au serveur" ou `cmd K`, entrer l'IP de la Recalbox avec comme identifiants
+login: `root`
 mot de passe: `recalboxroot`
 choisissez de monter le volume share.
 
