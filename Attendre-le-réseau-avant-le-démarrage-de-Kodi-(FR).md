@@ -6,7 +6,7 @@ Lorsque Kodi est mode démarrage automatique sur recalbox, il est possible sur c
 
 Si vous utilisez une version inférieur au version 4.X.X, la solution la plus simple est de quitter puis relancer kodi depuis emulestation, le réseau devrait avoir eu le temps durant l'intervalle de démarrer.
 
-## Sur Recalbox 4.x (et version ultérieur)
+## Sur Recalbox 4.x (et versions ultérieures)
 
 Dans le fichier recalbox.conf, chercher dans la section A - System options :
 
