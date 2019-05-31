@@ -118,3 +118,38 @@ dpi_output_format=0x6f005
 hdmi_timings=800 0 40 48 88 480 0 13 3 32 0 0 0 60 0 32000000 6
 display_rotate=3
 ```
+## HyperPixel 4.0" Screen 
+thx glook pour this tuto https://forum.recalbox.com/topic/17854/ecran-hyperpixel-4-pouces/4
+
+This screen is available at https://shop.pimoroni.com/products/hyperpixel-4 with or without touchscreen.
+
+Start with reading the github here : https://github.com/pimoroni/hyperpixel4
+You'll need to :
+* compile hyperpixel4.dts to hyperpixel4.dtbo or find it on the web ``` dtc -@ -I dts –O dtb –o hyperpixel4.dtbo hyperpixel4.dts```
+* copy hyperpixel4.dtbo to /boot/overlays/
+* add configuration to config.txt :
+
+```
+# HyperPixel LCD Settings
+dtoverlay=hyperpixel4
+overscan_left=0
+overscan_right=0
+overscan_top=0
+overscan_bottom=0
+framebuffer_width=800
+framebuffer_height=480
+enable_dpi_lcd=1
+display_default_lcd=1
+dpi_group=2
+dpi_mode=87
+dpi_output_format=0x7f216
+display_rotate=3
+hdmi_timings=480 0 10 16 59 800 0 15 113 15 0 0 0 60 0 32000000 6
+```
+be sure that i2c and spi are deactivated :+1: 
+```
+dtparam=i2c_arm=off
+dtparam=spi=off
+```
+*copy hyperpixel4-init located in the dist /dist directory to /usr/bin/ on recalbox
+* finally be sure to run this programm at startup in recalbox, by adding the commandline ```hyperpixel4-init``` in one of the init script in /etc/init.d
