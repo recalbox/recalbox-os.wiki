@@ -129,7 +129,7 @@ You'll need to :
 * copy hyperpixel4.dtbo to /boot/overlays/
 * add configuration to config.txt :
 
-```
+```ini
 # HyperPixel LCD Settings
 dtoverlay=hyperpixel4
 overscan_left=0
@@ -147,7 +147,7 @@ display_rotate=3
 hdmi_timings=480 0 10 16 59 800 0 15 113 15 0 0 0 60 0 32000000 6
 ```
 be sure that i2c and spi are deactivated : 
-```
+```ini
 dtparam=i2c_arm=off
 dtparam=spi=off
 ```
