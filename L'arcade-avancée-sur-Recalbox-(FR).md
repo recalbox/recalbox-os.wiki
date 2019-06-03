@@ -22,7 +22,7 @@ Pour vérifier la compatibilité de vos jeux, vous pouvez utiliser clrmamepro et
 
 
 ## Tous les émulateurs arcades sur la Recalbox
-> Vous pouvez maintenant utiliser jusqu'à quatre émulateurs arcade différents dans la dernière version de Recalbox (mame, imame4all, piFba, fba libretro) and émulateur "simulé" Neogeo. Vous pouvez choisir le core que vous souhaitez utiliser dans [recalbox.conf](https://github.com/recalbox/recalbox-os/wiki/recalbox.conf-%28FR%29)
+> Vous pouvez maintenant utiliser jusqu'à quatre émulateurs arcade différents dans la dernière version de Recalbox (mame, imame4all, piFba, fba libretro) et l'émulateur "simulé" Neogeo. Vous pouvez choisir le core que vous souhaitez utiliser dans [recalbox.conf](https://github.com/recalbox/recalbox-os/wiki/recalbox.conf-%28FR%29)
 
 
 #### piFBA
