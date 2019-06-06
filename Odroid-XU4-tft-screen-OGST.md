@@ -63,6 +63,11 @@ After a Recalbox system update, you may have to do a re-installation. If you mad
 
 https://youtu.be/ZXZSbX--2xg
 
-## Videos in 320x240 format
+## Some Videos in 320x240 format
 Download this archive, and replace the default with the one you like :)
 https://mega.nz/#!Kp8BkYoD!SAeq9xcDUX4po_Xmhed_KypmycQ8iQRS1SZI9vBRb3Q
+
+## Completed video pack with all systems
+From https://forum.recalbox.com/topic/14391/ogst-odroid-n64-case/97 thanx to @kevinnash
+Completed video pack with all systems.
+Download https://uptobox.com/gsic8c6h72fq
