@@ -90,6 +90,7 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - Dreamcast
   - [[Dreamcast : Accéder au menu des cartes mémoires (FR)]]
   - [[Dreamcast : Convertir le format GDI en CDI (FR)]]
+  - [[Dreamcast : Multidisc (FR)]]
 - Moonlight
   - [[Configuration de Moonlight (3.3.X) | Configuration-moonlight-(FR)]]
 - Nintendo 64 (N64)
