@@ -273,13 +273,13 @@ system.splash.length=0
 
 ## Recalbox Manager (http manager)
 system.manager.enabled=1
-## 1 or 2, depending on the manager version you wish
+## Currently, only version 2 is available
 system.manager.version=2
 
 ## Recalbox security
 # enforce security
-#   samba password required
-#   disable virtual gamepads
+# samba password required
+# disable virtual gamepads
 system.security.enabled=0
 
 ## Recalbox API (REST)
@@ -299,7 +299,7 @@ emulationstation.menu=default
 emulationstation.selectedsystem=favorites
 ### Show the gamelist of the first or selected system on boot (0,1)
 emulationstation.bootongamelist=0
-### Disable system view ES will boot and show ONLY the first or selected system (0,1)
+### Disable system view. ES will boot and show ONLY the first or selected system (0,1)
 emulationstation.hidesystemview=0
 ### Parse Gamelists only. Show only games listed in gamelist.xml files (0,1)
 emulationstation.gamelistonly=0
@@ -333,11 +333,20 @@ kodi.videomode=default
 ;kodi.network.waittime=10
 ;kodi.network.waithost=192.168.0.50
 
+## Hyperion
+## Hyperion allows you to use an ambilight like led system on your recalbox
+## Use hypercon to create your configuration file, and copy it in /recalbox/share/system/configs/hyperion/hyperion.config.json
+hyperion.enabled=0
+
+
 # ------------ B - Network ------------ #
 ## Set system hostname
 system.hostname=RECALBOX
 ## Activate wifi (0,1)
 wifi.enabled=0
+## Set wifi region
+## More info here: https://github.com/recalbox/recalbox-os/wiki/Wifi-country-code-(EN)
+wifi.region=US
 ## Wifi SSID (string)
 ;wifi.ssid=new ssid
 ## Wifi KEY (string)
@@ -346,13 +355,29 @@ wifi.enabled=0
 ## Escape your special chars (# ; $) with a backslash : $ => \$
 ;wifi.key=new key
 
+## Wifi - static IP
+## if you want a static IP address, you must set all 3 values (ip, gateway, and netmask)
+## if any value is missing or all lines are commented out, it will fall back to the
+## default of DHCP
+;wifi.ip=manual ip address
+;wifi.gateway=new gateway
+;wifi.netmask=new netmask
+
 # secondary wifi (not configurable via the user interface)
 ;wifi2.ssid=new ssid
 ;wifi2.key=new key
+# defaults to dhcp. uncomment for static ip
+;wifi2.ip=manual ip address
+;wifi2.gateway=new gateway
+;wifi2.netmask=new netmask
 
 # third wifi (not configurable via the user interface)
 ;wifi3.ssid=new ssid
 ;wifi3.key=new key
+# defaults to dhcp. uncomment for static ip
+;wifi3.ip=manual ip address
+;wifi3.gateway=new gateway
+;wifi3.netmask=new netmask
 
 ## Samba share
 system.samba.enabled=1
@@ -393,10 +418,25 @@ controllers.ps3.driver=bluez
 controllers.gpio.enabled=0
 ## mk_gpio arguments, map=1 for one controller, map=1,2 for 2 (map=1,map=1,2)
 controllers.gpio.args=map=1,2
+## Custom mk_gpio arguments,
+## map=5 gpio1=Y-,Y+,X-,X+,start,select,a,b,tr,y,x,tl,hk  for one controller,
+## map=5 gpio1=pin1,pin2,pin3,.....,pin12,pin13
+## map=5,6 gpio1=Y-,Y+,X-,X+,start,select,a,b,tr,y,x,tl,hk gpio2=Y-,Y+,X-,X+,start,select,a,b,tr,y,x,tl,hk for 2 (map=5,map=5,6)
+## map=5,6 gpio1=gpiox,gpioy,gpioz,.....,gpiou,gpiov gpio2=gpiox,gpioy,gpioz,.....,gpiou,gpiov
+# where gpiox,gpioy,gpioz ... are NOT pin numbers on the connector, BUT location gpio numbered as in 
+# https://www.raspberrypi-spy.co.uk/wp-content/uploads/2012/06/Raspberry-Pi-GPIO-Layout-Model-B-Plus-rotated-2700x900.png
+## Set pin to -1 to disable it
+# controllers.gpio.args=map=5,6 gpio=4,17,27,22,10,9,25,24,23,18,15,14,2 gpio2=11,5,6,13,19,26,21,20,16,12,7,8,3
+## MCP configuration : GPIO and MCP can be used together. You can mix them.
+## map=0x20,0x21 for 2 mcp23017 on i2c bus
+#controllers.gpio.args=map=0x20,0x21,5,6 gpio=4,17,27,22,10,9,25,24,23,18,15,14,-1 gpio2=11,5,6,13,19,26,21,20,16,12,7,8,-1
+
+
 
 # ------------ D3 - Steam Controllers ------------ #
 ## Enable steam controller service
 controllers.steam.enabled=0
+
 
 ## DB9 Controllers
 ## Enable DB9 drivers for atari, megadrive, amiga controllers (0,1)
@@ -405,7 +445,7 @@ controllers.db9.enabled=0
 controllers.db9.args=map=1
 
 ## Gamecon controllers
-## Enable gamecon controllers, for nes, snes psx (0,1) 
+## Enable gamecon controllers, for nes, snes, psx (0,1) 
 controllers.gamecon.enabled=0
 ## gamecon_args
 controllers.gamecon.args=map=1
@@ -442,12 +482,13 @@ updates.type=stable
 ## CEA 5 HDMI : 1920x1080 @ 60Hz 16:9, clock:74MHz interlaced 
 ## CEA 4 HDMI : 1280x720 @ 60Hz 16:9, clock:74MHz progressive
 ## use 'default' for using the default resolution
+## use 'auto' : switches to CEA 4 HDMI if supported, else keep the current resolution
 ## (string)
 global.videomode=CEA 4 HDMI
 
 ## Shader set 
 ## Automatically select shaders for all systems
-## (none, retro, scanlines)
+## (none, retro, scanlines)
 global.shaderset=none
 
 ## Once enabled, your screen will be cropped, and you will have a pixel perfect image (0,1)
@@ -483,11 +524,21 @@ global.inputdriver=auto
 ## If you do not want recalboxOS to generate the configuration for all emulators (string)
 ;global.configfile=/path/to/my/configfile.cfg
 
+## Demo screensaver parameters
+## Set the system list from which ES will run random games.
+## Empty list or unexisting key means all available systems
+global.demo.systemlist=3do,amigacd32,atari2600,atari5200,atari7800,daphne,fba_libretro,fds,gamegear,gba,lynx,mame,mastersystem,megadrive,neogeo,nes,ngpc,pcengine,sega32x,sg1000,snes
+## Default demo game sessions last 90s. Change this value if you want shorter or longer sessions
+;global.demo.duration=90
+## Default game info screen duration lasts 6s. Change this value if you want shorter or longer info screens.
+;global.demo.infoscreenduration=6
+
+
 # ------------ I - EMULATORS CHOICES ----------- #
-## You can override the global configuration here
+## You can override the global configurations here
 ## Here is the snes example
 ;snes.videomode=CEA 4 HDMI
-;snes.core=snes9x_next
+;snes.core=snes9x2010
 ;snes.shaders=/recalbox/share/shaders/shaders_glsl/mysnesshader.gplsp
 ;snes.ratio=16/9
 ;snes.smooth=0
@@ -495,20 +546,17 @@ global.inputdriver=auto
 ;snes.autosave=0
 ;snes.emulator=libretro
 ;snes.integerscale=0
-## If you do not want recalboxOS to generate the configuration for the emulator : 
+## If you do not want recalboxOS to generate the configuration for the emulator: 
 ;snes.configfile=/path/to/my/configfile.cfg
 
 ## Default cores for RPi3
-snes.core=snes9x_next
-gba.core=mgba
-mame.core=mame078
-nes.core=fceunext
+snes.core=snes9x2010
 
 ## NeoGeo emulator 
 ## You can use pifba or a libretro core (fba2x,libretro)
 neogeo.emulator=libretro
-## If you set libretro as neogeo.emulator, the line below sets the retroarch core (fba,imame4all)
-neogeo.core=fba
+## If you set libretro as neogeo.emulator, the line below sets the retroarch core (fbneo, mame2000)
+neogeo.core=fbneo
 
 ## N64 emulator is configured to display a screen with a 640x480 resolution (native n64 resolution)
 ## So you must use one of these video modes (DMT 4 HDMI,CEA 1 HDMI).
@@ -522,19 +570,21 @@ n64.videomode=DMT 4 HDMI
 ## Consider DMT 4 HDMI (640*480) or DMT 9 HDMI (800*600). If you have a black screen on dreamcast, try DMT 9 HDMI here
 dreamcast.videomode=DMT 4 HDMI
 
+## Demo screensaver parameters
+## Include or exclude a particular system from the demo screensaver
+## You may change the global.demo.systemlist key or include/exclude every single system
+;snes.demo.include=0
+## Set the session duration for a particular system
+;snes.demo.duration=90
 
 # ------------ J - NETPLAY PARAMETERS ----------- #
-## All the valuez here are handled by Recalbox itself
+## All these values are handled by Recalbox itself
 global.netplay=1
-global.netplay.nickname=test
-global.netplay.port=55430
+global.netplay.nickname=
+global.netplay.port=55435
 global.netplay.relay=
 global.netplay.systems=fba_libretro,mame,mastersystem,megadrive,neogeo,nes,pcengine,sega32x,sg1000,snes,supergrafx
 global.netplay.lobby=http://lobby.libretro.com/list/
 
-
-
-
 ## Configurations generated by Recalbox
-
 ```
