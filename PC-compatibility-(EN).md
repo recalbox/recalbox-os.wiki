@@ -76,6 +76,7 @@ Please keep in mind a GPU driver is not enough, the kernel must also be able to 
 |Winfast A380DDR 64Mb (agp) | :x: | 4.1  | Not Working. Can't even boot |
 |ASUS V9250 128 Mb (AGP) | :x: | 4.1  | Not working (menu is very slow and unplayable FPS<=10 ES and missing images) |
 |NVIDIA GeForce 7500LE | :x: | 4.1  | Not working (menu is very slow and unplayable FPS<=5) |
+| NVIDIA GeForce GTX 780 | :white_check_mark: | 6.0 DragonBlaze   | GameCube and Wii slow fps  -  PSP random fps  -  the menu normally works  |
 
 * since version 6.0 Dragon Blaze an **unofficial** version of recalbox with **proprietary drivers** is available on the forum:[[Non officiel] Recalbox PC x86_64 avec les drivers Nvidia !!](https://forum.recalbox.com/topic/15914/non-officiel-recalbox-pc-x86_64-avec-les-drivers-nvidia)
 
