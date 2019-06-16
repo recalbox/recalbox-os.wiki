@@ -39,6 +39,7 @@ If you had any problem or any comment, put it in the notes section too.
 | Intel Core i5-6500  | :white_check_mark: | 4.1              |                                              |
 | Intel Core i5-7500  | :white_check_mark: | 4.1              |                                              |
 | Intel Core i7 2600K | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters |
+| Intel Core i7 2600 | :white_check_mark: | 6.0 DragonBlaze   |GameCube and Wii slow fps - PSP random fps|
 | Intel Core i7-6770HQ | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters |
 | Intel Core i7-7700HQ | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters |
 | Intel Pentium G2130 3.20GHZ | :white_check_mark: | 4.1              |  |
