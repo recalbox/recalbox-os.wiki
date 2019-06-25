@@ -24,4 +24,4 @@ Hier ist eine Übersicht der verfügbaren Emulatoren für _**recalboxOS**_:
 
 - **FBA** : 
  - piFBA portiert für das Raspberry Pi von Squid (https://code.google.com/p/pifba/) und modifiziert von digitalLumberjack (https://github.com/digitalLumberjack/pifba)  
- - libretro-fba (https://github.com/libretro/libretro-fba)
+ - libretro-fbneo (https://github.com/libretro/FBNeo)
