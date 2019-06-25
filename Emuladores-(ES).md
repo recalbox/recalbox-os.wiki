@@ -25,4 +25,4 @@ Aquí tienes una lista de los emuladores de recalboxOS y sus sistemas correspond
 
 - **FBA** : 
  - piFBA portado a Raspberry Pi por Squid (https://code.google.com/p/pifba/) y modificado por digitalLumberjack (https://github.com/digitalLumberjack/pifba)  
- - libretro-fba (https://github.com/libretro/libretro-fba)
+ - libretro-fbneo (https://github.com/libretro/FBNeo)
