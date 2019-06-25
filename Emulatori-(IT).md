@@ -25,7 +25,7 @@ RecalboxOS utilizza [**RetroArch**] (https://github.com/libretro/RetroArch), cre
 
 **versione originale su Raspberry Pi di Squid**: [piFBA] (https://code.google.com/p/pifba/)  
 **versione digitalLumberjack**: [piFBA] (https://github.com/digitalLumberjack/pifba)  
-**versione libretro** [fbalpha] (https://github.com/libretro/fbalpha)
+**versione libretro** [fbneo] (https://github.com/libretro/FBNeo)
 
  - **Game And Watch** : [gw](https://github.com/libretro/gw-libretro)
  - **Game Boy/Game Boy Color** : [gambatte](https://github.com/libretro/gambatte-libretro) / [mgba](https://github.com/libretro/mgba) / [tgbdual](https://github.com/libretro/tgbdual-libretro)
