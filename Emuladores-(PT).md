@@ -25,4 +25,4 @@ Aqui está a lista de todos os sistemas disponíveis no Recalbox:
  - ...
 - **FBA**
  - **piFBA** portado para Raspberry Pi por Squid (https://code.google.com/p/pifba/) e modificado por digitalLumberjack (https://github.com/digitalLumberjack/pifba)
- - **libretro-fba** (https://github.com/libretro/libretro-fba)
+ - **libretro-fbneo** (https://github.com/libretro/FBNeo)
