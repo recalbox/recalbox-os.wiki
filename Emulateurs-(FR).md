@@ -27,7 +27,7 @@ Voici la liste, des émulateurs disponibles sur les systèmes RecalboxOS:
 
 **version original porté sur Raspberry Pi par Squid** : [piFBA](https://code.google.com/p/pifba/)
 **version digitalLumberjack** : [piFBA](https://github.com/digitalLumberjack/pifba)  
-**version libretro** [fbalpha](https://github.com/libretro/fbalpha)
+**version libretro** [fbneo](https://github.com/libretro/FBNeo)
 
  - **Game And Watch** : [gw](https://github.com/libretro/gw-libretro)
  - **Game Boy/Game Boy Color** : [gambatte](https://github.com/libretro/gambatte-libretro) / [mgba](https://github.com/libretro/mgba) / [tgbdual](https://github.com/libretro/tgbdual-libretro)
