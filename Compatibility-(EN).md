@@ -65,6 +65,7 @@ But beware of counterfeits!
 | Freebox controller | :white_check_mark: | | analogique mode
 | Gen Game S3 | Wireless Bluethoot 3.0| v 18.04.20 |does not work properly with bluethoot connection (not tested with wire)
 | Gen Game S5 | :x: | 17.13.02 | Can be paired, but is acting weird in the configuration. Recognized as a keyboard, if both analog stick are pressed. In the configurations, it doubles the pressed button for every entry. Does not work in a game, just in the main menu
+| Hori Battle Pad USB for Nintendo Switch | :white_check_mark: | v6.0 |  
 | Hori Pokénn Tournament for Wii U | :white_check_mark: | v4.0.2 | 
 | iBuffalo SNES Classic USB Gamepad | :white_check_mark: | | The 2 Special Button "Turbo" and "Clear" works well
 | Konix PS3/PC | :white_check_mark: | | 
