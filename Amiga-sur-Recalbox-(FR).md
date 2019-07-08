@@ -1,3 +1,7 @@
+RECALBOX 6.XXX   
+   
+MERCI de consulter ce sujet : https://forum.recalbox.com/topic/16882/a-lire-emulateur-amiga-600-1200-amigacd32
+
 BIOS
 ----
 Pour utiliser l'émulateur amiga, vous aurez besoin des BIOS suivants, renommez les comme indiqué et copier les fichies dans `/recalbox/share/bios`.
