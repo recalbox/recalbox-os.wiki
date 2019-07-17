@@ -36,6 +36,7 @@ Since Recalbox v6, the controls have been standardized in ScummVM:
 | Control | Definition |
 |:-------:|------------|
 | ![Left joystick](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/joystick_left.png) | Mouse cursor movement |
+| ![Right shoulder](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_r.png) + ![Left joystick](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/joystick_left.png) | Precise mouse cursor movement |
 | ![B Button](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_b.png) | Standard action (left button of the mouse) |
 | ![A Button](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_a.png) | Alternate action (right button of the mouse) |
 | ![Y Button](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_y.png) | Skip dialog (period key) |
@@ -80,7 +81,7 @@ Some games which contain MIDI music data also have improved tracks designed for 
 #### Copy the MT32 and MT32 CM-32L ROMS
 You have to copy MT32 ROMs (**MT32_CONTROL.ROM**, **MT32_PCM.ROM**, **MT32_PCM.ROM**, CM32L_CONTROL.ROM) in one directory.
 
-* You can copy them directly to the scummvm folder :** /usr/share/scummvm**. You will need to mount the partition in RW mode to do that.
+* You can copy them directly to the scummvm folder: **/usr/share/scummvm**. You will need to mount the partition in RW mode to do that.
 
 * You can also simply copy the four ROM files in the game directory.
 
