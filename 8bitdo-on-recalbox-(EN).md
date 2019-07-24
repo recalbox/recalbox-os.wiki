@@ -14,6 +14,7 @@
 | [NES Joystick](http://www.8bitdo.com/fc30joystick/)      | [1.41](http://support.8bitdo.com/) | :white_check_mark: | :white_check_mark: | HOME | Hold Select for 3 seconds | Hold Select for 3 seconds | -- |
 | [FC30 Joystick](http://www.8bitdo.com/fc30joystick/)      | [1.42](http://support.8bitdo.com/) | :white_check_mark: | :white_check_mark: | HOME | Hold Select for 3 seconds | Hold Select for 3 seconds | -- |
 | [Zero](http://www.8bitdo.com/zero/)      | n/a | :x: | :white_check_mark: | START + R1 | Hold Select for 3 seconds | Hold Select for 3 seconds | Hold Select for 8 seconds |
+| [M30](http://www.8bitdo.com/m30/)      | [1.13](http://download.8bitdo.com/Firmware/Controller/M30/M30_Firmware_V1.13.zip) | :x: | :white_check_mark: | ? | ? | ? | ? |
 
 * FW = Firmware
 * min = minimum
