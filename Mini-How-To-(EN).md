@@ -157,3 +157,4 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[How to mount ext4 share partition on mac | Mount-ext4-share-partition-on-mac-(EN)]]
 - [[Scraping Artwork quickly using Fullscrape|Scraping-artwork-quickly-using-Fullscrape]]
 - [[Check MD5 checksum|Check MD5 checksum-(EN)]]
+- [[Configuration for Waveshare GameHat|Configuration for Waveshare GameHat-(EN)]]
