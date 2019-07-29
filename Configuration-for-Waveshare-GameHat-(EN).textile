@@ -17,3 +17,5 @@ Change statement **controllers.gpio.enabled=0** to **controllers.gpio.enabled=1*
 Change statement **controllers.gpio.args=map=1,2** to **controllers.gpio.args=map=5 gpio=5,6,13,19,21,4,26,12,23,20,16,18,-1**
 # Disconnect the gamepad and reboot the recalbox. 
 # After the reboot push one button and configure !
+
+Link to the GameHat Wiki : "https://www.waveshare.com/wiki/Game_HAT":https://www.waveshare.com/wiki/Game_HAT
