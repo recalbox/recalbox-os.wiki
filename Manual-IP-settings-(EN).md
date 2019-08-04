@@ -68,7 +68,7 @@ mount -o remount,rw /
 echo "nameserver 208.67.222.222" >> /etc/resolv.conf
 echo "nameserver 208.67.220.220" >> /etc/resolv.conf
 ```
-Replace ethernet*** by the value you've got previously and the IP address you want to give.
+Replace ethernet_*** by the value you've got previously and the IP address you want to give.
 You might wish to replace the DNS server IPs of the OpenDNS project, with the DNS servers (if any) provided by your own ISP.
 
 Then quit from nano text editor by `Ctrl X`, answer the saving question bu typing `Y` and then finally `Enter`. 
