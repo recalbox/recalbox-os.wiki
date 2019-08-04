@@ -52,7 +52,7 @@ THESE EDITS WILL BE OVERWRITTEN WITH EACH NEW UPDATE - You will have to repeat t
 
 - [[Get a root access from Terminal | Root-access-on-terminal-(EN)]]
 
-- Type `connmanctl services` and note what is returned, for exemple: 
+- Type `connmanctl services` and note what is returned, for example: 
 
 `*AO Wired ethernet_b827eb6462be_cable`
 
