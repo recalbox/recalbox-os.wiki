@@ -86,8 +86,6 @@ Wired and wireless _PS3 Dualshock_ and _Xbox 360_ controllers are supported. Man
 **Note:** By default the PS3 controller is selected in the config. If you are using other controllers it may be necessary to de-select the PS3 controller, select the controller you are using, save the config & reboot. Find your controller below for more specifics. 
 
 #### <a name='ps3controllers'></a>1 - PS3 controllers
-As of 4.0.0, the internal bluetooth device is not supported by recalbox for connecting to PS3 controllers wirelessly. If you want to use a PS3 controller wirelessly, you must use a compatible bluetooth dongle.
-
 In order to associate a _PS3 controller_, first connect the controller to the USB port and **wait 10 seconds**. After this you can now disconnect the controller and press the Home button to initiate the wireless connection.
 
 For asian copies of the PS3 DualShock 3 (such as GASIA or SHANWAN), you will need to adust some settings. See [[PS3 controllers drivers|PS3-controllers-drivers-(EN)]]
