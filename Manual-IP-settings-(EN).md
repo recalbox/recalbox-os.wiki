@@ -71,6 +71,6 @@ echo "nameserver 208.67.220.220" >> /etc/resolv.conf
 Replace ethernet_*** by the value you've got previously and the IP address you want to give.
 You might wish to replace the DNS server IPs of the OpenDNS project, with the DNS servers (if any) provided by your own ISP.
 
-Then quit from nano text editor by `Ctrl X`, answer the saving question bu typing `Y` and then finally `Enter`. 
+Then quit from nano text editor by `Ctrl X`, answer the saving question by typing `Y` and then finally `Enter`. 
 
 After quiting nano and back to terminal shell,  type the command `chmod +x custom.sh`, making it executable, then `reboot` to restart your Recalbox.
