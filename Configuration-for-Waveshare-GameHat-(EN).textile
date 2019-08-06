@@ -19,3 +19,4 @@ Change statement **controllers.gpio.args=map=1,2** to **controllers.gpio.args=ma
 # After the reboot push one button and configure !
 
 Link to the GameHat Wiki : "https://www.waveshare.com/wiki/Game_HAT":https://www.waveshare.com/wiki/Game_HAT
+Note : the official GameHat installation guide for Recalbox is only for pre-6.x Recalbox release. This how-to reflect the up to date instructions for 6.0 recalbox.
