@@ -1,5 +1,5 @@
-#recalbox 3.3.X
-#Notice v1.0.7
+# recalbox 3.3.X
+# Notice v1.0.7
 
 ![](http://blog.recalbox.com/wp-content/uploads/2015/01/retrobox-etiquette.png)
 
