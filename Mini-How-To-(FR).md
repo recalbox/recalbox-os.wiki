@@ -67,7 +67,7 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 
 ### Emulateurs
 - Guides
-  - [[Amiga sur Recalbox (FR)]]
+  - [[(old)Amiga sur Recalbox (FR)]]
   - [[Configuration boutons ATARI ST | ATARI-ST (FR)]]
   - [Daphne](/recalbox/recalbox-os/wiki/Daphne-(FR))
   - [DOSbox pour émuler des jeux DOS](https://github.com/recalbox/recalbox-os/wiki/DOSBox-pour-%C3%A9muler-des-jeux-DOS)
