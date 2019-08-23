@@ -1,4 +1,4 @@
-Pour vérifier la signature d'un fichier autrement dit son MD5 checksum.   
+Pour vérifier la somme de hachage MD5 (checksum) d'un fichier.
 
 ###Sous Windows :     
     
