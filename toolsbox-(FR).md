@@ -20,7 +20,7 @@ Utilisateurs de MacOS, linux si vous avez des équivalents, éditer cette page p
 * [Notepad++](https://notepad-plus-plus.org/download/v6.9.html)    
 Consulter le tutoriel de configuration de ces utilitaires [ici](https://github.com/recalbox/recalbox-os/wiki/acces-via-WinSCP-%28FR%29)
 
-### Utilitaire pour contrôler les signatures numériques des bios    
+### Utilitaire pour contrôler les sommes de hachage (checksum) des bios    
    
 * [winmd5free](http://www.winmd5.com/download/winmd5free.zip)   [wiki](https://github.com/recalbox/recalbox-os/wiki/Check-md5-checksum-%28FR%29)
     
