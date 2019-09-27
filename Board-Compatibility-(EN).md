@@ -7,8 +7,8 @@ see the legend below
 | :--------------: | :--------------: | :--------------: | :--------------: | :--------------: | :--------------: | :--------------: | :--------------: |
 | 3DO | :x: | :x:  | :white_check_mark: :up: | :white_check_mark: | :x: | :white_check_mark: | :white_check_mark: |
 | Advance Mame | :white_check_mark: | :white_check_mark:  | :white_check_mark: | :white_check_mark: | :x: | :x: | :x: |
-| Amiga 1200 | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: | :x: | :x: |
-| Amiga 600 | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: | :x: | :x: |
+| Amiga 1200 | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| Amiga 600 | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Amiga CD32 | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: | :x: | :x: |
 | Amstrad CPC | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Amstrad GX4000 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
