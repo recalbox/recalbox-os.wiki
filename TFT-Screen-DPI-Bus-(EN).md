@@ -150,6 +150,8 @@ be sure that i2c and spi are deactivated :
 ```ini
 dtparam=i2c_arm=off
 dtparam=spi=off
-```
+```   
+Mount partition : `mount -o remount,rw /`   
+
 *copy hyperpixel4-init located in the dist /dist directory to /usr/bin/ on recalbox
 * finally be sure to run this programm at startup in recalbox, by adding the commandline ```hyperpixel4-init``` in one of the init script in /etc/init.d
