@@ -40,8 +40,9 @@ curl -sL https://www.dropbox.com/s/9bhrq0bta8aah8o/install_6.1.sh | bash
 
 That's it. Enjoy!
 
-Note:
+Notes:
 After a Recalbox system update, you may have to do a re-installation. If you made some modifications (see the "Customization" section), make a backup of your `custom.sh` file and your 'tft_logos` folder before. Then restore them after installation.
+
 The `custom.sh` script has been updated for the v6.1. If you made a personalized `custom.sh` script for an older version, you'll need to rebuild it based on the "official" new one.
 
 
