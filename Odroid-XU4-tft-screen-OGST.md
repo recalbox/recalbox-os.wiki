@@ -9,7 +9,8 @@ This integration method is temporary, waiting for the full support of the OGST c
 
 Prerequisite:
 * An ODROID XU4(Q) with the OGST Gaming Concole kit.
-* Recalbox installed (tested on the stable version 18.07.13, 2018 christmas beta and V6-RC3).
+* Recalbox installed (tested on the stable version 18.07.13, 2018 christmas beta, v6
+0 and v6.1).
 * Recalbox connected to internet.
 
 The install script will:
@@ -27,15 +28,21 @@ Installation procedure:
 wget https://www.dropbox.com/s/jp85fh6j4lkoz8m/install.sh && chmod +x install.sh && ./install.sh
 ```
 
-* Copy/paste to your terminal and execute the following command line for **Recalbox V6**:
+* Copy/paste to your terminal and execute the following command line for **Recalbox v6.0**:
 ```
 wget https://www.dropbox.com/s/1c63n1kakkpylbw/install_6x.sh && chmod +x install_6x.sh && ./install_6x.sh
+```
+
+* Copy/paste to your terminal and execute the following command line for **Recalbox v6.1**:
+```
+curl -sL https://www.dropbox.com/s/9bhrq0bta8aah8o/install_6.1.sh | bash
 ```
 
 That's it. Enjoy!
 
 Note:
 After a Recalbox system update, you may have to do a re-installation. If you made some modifications (see the "Customization" section), make a backup of your `custom.sh` file and your 'tft_logos` folder before. Then restore them after installation.
+The `custom.sh` script has been updated for the v6.1. If you made a personalized `custom.sh` script for an older version, you'll need to rebuild it based on the "official" new one.
 
 
 # Some Information about how it works
