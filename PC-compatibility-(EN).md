@@ -29,7 +29,7 @@ If you had any problem or any comment, put it in the notes section too.
 # CPU
 | Name                | Status             | Recalbox version | Notes                                        |
 | :-----------------: | :----------------: | :--------------: | :------------------------------------------: |
-| Intel i3-4150T 3.00GHz |:white_check_mark:| 6.0 DragonBlaze    |  Around 60 FPS for all console on x64 version with defaults parameters dolphin work great with default parameters  |
+| Intel Core i3-4150T 3.00GHz |:white_check_mark:| 6.0 DragonBlaze    |  Around 60 FPS for all console on x64 version with defaults parameters dolphin work great with default parameters  |
 | Intel Core i3-7100T  | :white_check_mark: | 18.07.13        | Around 60 FPS for all console on x64 version with defaults parameters |
 | Intel Core i3-7100U | :white_check_mark: | 4.1              |                                              |
 | Intel Core i5 2400 3.10 GHz | :white_check_mark: | 4.1              | Working fine for all emulators except for gamecube's and wii's emulators (best perfomance with graphics card)|
@@ -41,6 +41,7 @@ If you had any problem or any comment, put it in the notes section too.
 | Intel Core i5-7500  | :white_check_mark: | 4.1              |                                              |
 | Intel Core i7 2600 | :white_check_mark: | 6.0 DragonBlaze   |GameCube and Wii slow fps - PSP random fps|
 | Intel Core i7 2600K | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters |
+| Intel Core i7-4790K 5GHz | :white_check_mark: | 6.1 DragonBlaze ||
 | Intel Core i7-6770HQ | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters |
 | Intel Core i7-7700HQ | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters |
 | Intel Pentium G2130 3.20GHZ | :white_check_mark: | 4.1              |  |
