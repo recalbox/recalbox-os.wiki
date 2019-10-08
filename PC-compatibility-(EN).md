@@ -66,25 +66,20 @@ Please keep in mind a GPU driver is not enough, the kernel must also be able to 
 
 | GPU Nvidia            | Status             | Recalbox version | Notes                                        | 
 | :-------------------- | :----------------: | :--------------: | :------------------------------------------: |
-| NVIDIA GeForce GTX 1050Ti | :x: | 18.07.13              | Not working (menu is very slow and unplayable) |
-| NVIDIA GeForce GTX 750         | :white_check_mark: | 4.1              |                                              |
-| NVIDIA Zotac GeForce GTX 980        | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters |
-| NVIDIA GeForce GT1030 | :x: | 4.1              | Not working (menu is very slow and unplayable) |
-| NVIDIA GeForce 750TI | :x: | 4.1              | Not working (menu is very slow and unplayable) |
 | NVIDIA GeForce GTX 460 | :x: | 18.04.20              | Not Working. Can't even boot. Add Grub Option `nomodeset` but the menu is very slow and unplayable |
-|Geforce GTX 660        |  :x:  | 13.07.18 | Not Woking ( Slow menu )
-|Winfast A380DDR 64Mb (agp) | :x: | 4.1  | Not Working. Can't even boot |
-|ASUS V9250 128 Mb (AGP) | :x: | 4.1  | Not working (menu is very slow and unplayable FPS<=10 ES and missing images) |
-|NVIDIA GeForce 7500LE | :x: | 4.1  | Not working (menu is very slow and unplayable FPS<=5) |
+| NVIDIA GeForce GTX 550M | :white_check_mark: | 6.0 DragonBlaze   | Works very well with gamecube  |
+| NVIDIA Geforce GTX 660        |  :x:  | 13.07.18 | Not Woking ( Slow menu )
+| NVIDIA GeForce GTX 750         | :white_check_mark: | 4.1              |                                              |
+| NVIDIA GeForce GTX 750TI | :x: | 4.1              | Not working (menu is very slow and unplayable) |
 | NVIDIA GeForce GTX 780 | :white_check_mark: | 6.0 DragonBlaze   | GameCube and Wii slow fps  -  PSP random fps  -  the menu normally works  |
-| NVIDIA GeForce GTX550M | :white_check_mark: | 6.0 DragonBlaze   | Works very well with gamecube  |
+| NVIDIA GeForce GTX 980 Zotac        | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters |
+| NVIDIA GeForce GT 1030 | :x: | 4.1              | Not working (menu is very slow and unplayable) |
+| NVIDIA GeForce GTX 1050Ti | :x: | 18.07.13              | Not working (menu is very slow and unplayable) |
+| NVIDIA GeForce 7500LE | :x: | 4.1  | Not working (menu is very slow and unplayable FPS<=5) |
+| Winfast A380DDR 64Mb (agp) | :x: | 4.1  | Not Working. Can't even boot |
+| ASUS V9250 128 Mb (AGP) | :x: | 4.1  | Not working (menu is very slow and unplayable FPS<=10 ES and missing images) |
 
-* since version 6.0 Dragon Blaze an **unofficial** version of recalbox with **proprietary drivers** is available on the forum:[[Non officiel] Recalbox PC x86_64 avec les drivers Nvidia !!](https://forum.recalbox.com/topic/15914/non-officiel-recalbox-pc-x86_64-avec-les-drivers-nvidia)
-* since version 6.1 Dragon Blaze Nvidia proprietary drivers are included
-
-for a list of GPUs go to the forum post
-
-**ATENTION no support would be possible by the team recalbox support this is only on the forum post**
+* since version 6.1 Dragon Blaze Nvidia proprietary drivers are included (was previously [unofficialy added to 6.0](https://forum.recalbox.com/topic/15914/non-officiel-recalbox-pc-x86_64-avec-les-drivers-nvidia) and very compatible)
 
 | GPU AMD               | Status             | Recalbox version | Notes                                        | 
 | :-------------------- | :----------------: | :--------------: | :------------------------------------------: |
