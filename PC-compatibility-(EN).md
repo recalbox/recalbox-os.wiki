@@ -75,6 +75,7 @@ Please keep in mind a GPU driver is not enough, the kernel must also be able to 
 | NVIDIA GeForce GTX 980 Zotac        | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters |
 | NVIDIA GeForce GT 1030 | :x: | 4.1              | Not working (menu is very slow and unplayable) |
 | NVIDIA GeForce GTX 1050Ti | :x: | 18.07.13              | Not working (menu is very slow and unplayable) |
+| NVIDIA GeForce GTX 1070 | :white_check_mark: | 6.1 DragonBlaze   | Works very well (with my I7 4790K@5Ghz  |
 | NVIDIA GeForce 7500LE | :x: | 4.1  | Not working (menu is very slow and unplayable FPS<=5) |
 | Winfast A380DDR 64Mb (agp) | :x: | 4.1  | Not Working. Can't even boot |
 | ASUS V9250 128 Mb (AGP) | :x: | 4.1  | Not working (menu is very slow and unplayable FPS<=10 ES and missing images) |
