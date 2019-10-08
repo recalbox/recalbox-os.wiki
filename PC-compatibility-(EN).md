@@ -33,17 +33,18 @@ If you had any problem or any comment, put it in the notes section too.
 | Intel Core i3-7100T  | :white_check_mark: | 18.07.13        | Around 60 FPS for all console on x64 version with defaults parameters |
 | Intel Core i3-7100U | :white_check_mark: | 4.1              |                                              |
 | Intel Core i5 2400 3.10 GHz | :white_check_mark: | 4.1              | Working fine for all emulators except for gamecube's and wii's emulators (best perfomance with graphics card)|
-|Intel Core i5-3470 3.20GHz | :white_check_mark: | 6.0 DragonBlaze ||
-|Intel Core i5-3570K 3.40 GHz |:white_check_mark:|  6.0 DragonBlaze   |Around 60 FPS for all console on x64 version with defaults parameters|
+| Intel Core i5-3470 3.20GHz | :white_check_mark: | 6.0 DragonBlaze ||
+| Intel Core i5-3570K 3.40 GHz |:white_check_mark:|  6.0 DragonBlaze   |Around 60 FPS for all console on x64 version with defaults parameters|
+| Intel Core i5-4200H 3.40GHz | :white_check_mark: | 6.1 DragonBlaze ||
 | Intel Core i5 4570S | :white_check_mark: | 4.1              |                                              |
 | Intel Core i5-6500  | :white_check_mark: | 4.1              |                                              |
 | Intel Core i5-7500  | :white_check_mark: | 4.1              |                                              |
-| Intel Core i7 2600K | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters |
 | Intel Core i7 2600 | :white_check_mark: | 6.0 DragonBlaze   |GameCube and Wii slow fps - PSP random fps|
+| Intel Core i7 2600K | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters |
 | Intel Core i7-6770HQ | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters |
 | Intel Core i7-7700HQ | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters |
 | Intel Pentium G2130 3.20GHZ | :white_check_mark: | 4.1              |  |
-| Intel G4600 | :white_check_mark: | 18.04.20              | Around 60 FPS for all console on x64 version with defaults parameters |
+| Intel Pentium G4600 3.60Ghz | :white_check_mark: | 18.04.20              | Around 60 FPS for all console on x64 version with defaults parameters |
 | AMD X2 4850B        | :white_check_mark: | 4.1              |                                              |
 
 # GPU
@@ -72,6 +73,7 @@ Please keep in mind a GPU driver is not enough, the kernel must also be able to 
 | NVIDIA GeForce GTX 750         | :white_check_mark: | 4.1              |                                              |
 | NVIDIA GeForce GTX 750TI | :x: | 4.1              | Not working (menu is very slow and unplayable) |
 | NVIDIA GeForce GTX 780 | :white_check_mark: | 6.0 DragonBlaze   | GameCube and Wii slow fps  -  PSP random fps  -  the menu normally works  |
+| NVIDIA GeForce GTX 850M | :white_check_mark: | 6.1 DragonBlaze   |  |
 | NVIDIA GeForce GTX 980 Zotac        | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters |
 | NVIDIA GeForce GT 1030 | :x: | 4.1              | Not working (menu is very slow and unplayable) |
 | NVIDIA GeForce GTX 1050Ti | :x: | 18.07.13              | Not working (menu is very slow and unplayable) |
