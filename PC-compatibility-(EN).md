@@ -93,3 +93,4 @@ for a list of GPUs go to the forum post
 | AMD Radeon HD 8280E | :x: | 18.07.13              | Not working (menu is very slow and unplayable) |
 | AMD Radeon Rx 480 8gb | :x: | 6.0 RC2              | Not working (menu is very slow and unplayable) |
 | AMD Vega11 (R5-2400G) | :x: | 6.0                  | Not working (menu is very slow and unplayable) |
+| AMD Radeon R9 200 | :x: | 6.1                  | Not working (menu is very slow and unplayable) |
