@@ -62,8 +62,9 @@ Please keep in mind a GPU driver is not enough, the kernel must also be able to 
 | Intel® Iris™ Pro Graphics 580 | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters |
 | Intel® HD Graphics 630         | :white_check_mark: | 4.1             | Around 60 FPS for all console on x64 version with defaults parameters |
 | Intel® HD Graphics 3000         | :white_check_mark: | 4.1            | Around 60 FPS for all console on x64 version with defaults parameters |
-| Intel® HD Graphics 4600        | :white_check_mark: | 4.1             | Around 60 FPS for all console on x64 version with defaults parameters |
 | Intel® HD Graphics 4400 | :white_check_mark: | 6.0 DragonBlaze | Around 60 FPS for all console on x64 version with defaults parameters |
+| Intel® HD Graphics 4600        | :white_check_mark: | 4.1             | Around 60 FPS for all console on x64 version with defaults parameters |
+| Intel® HD Graphics 4600        | :x: | 6.1 DragonBlaze             | Menu Ok but Nes/Snes unplayable with core I5 |
 |Intel® HD Graphics 4850 |:white_check_mark: | 6.0 DragonBlaze      | Around 60 FPS for all console on x64 version with defaults parameters |
 
 | GPU Nvidia            | Status             | Recalbox version | Notes                                        | 
