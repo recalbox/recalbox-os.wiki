@@ -22,12 +22,12 @@ Start your controller in pairing mode, make sure you previously resetted it and 
 Please note : for now, you must start your BT controller #AFTER# Emulationstation has started.
 
 ## Using simple-agent
-Find the mac address of your controller (in upper case format) using:
+Find the mac address of your controller (in upper case format) using :
 `/recalbox/scripts/bluetooth/test-device list`
 
 Try several times if your controller isn't listed. If after a few tries, your controller is still not listed, switch to method B.
 
-If your controller is listed, then type:
+If your controller is listed, then type :
 `/recalbox/scripts/bluetooth/simple-agent hci0 "AA:BB:CC:DD:EE:FF"`
 
 where AA:BB:CC:DD:EE:FF is the mac address of your peripheral in uppercase. It may ask you a PIN code, so refer to your pad documentation. If you still can't pair, try the next method.
