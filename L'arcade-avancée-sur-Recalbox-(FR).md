@@ -1,8 +1,5 @@
 Cette page est la suite de [[L'arcade facile pour Recalbox|L'arcade facile sur Recalbox (FR)]]
 
-## BestArcade4Recalbox
-Vous pouvez trouver ici la liste des jeux mame les plus importants et leur état de fonctionnement sur mame et fba_libretro :
-[BestArcade4Recalbox](https://docs.google.com/spreadsheets/d/1F5tBguhRxpj1AQcnDWF6AVSx4av_Gm3cDQedQB7IECk/edit#gid=131171669&vpid=A179)
 
 ## Type de romset : non-merged, split et merged
 
