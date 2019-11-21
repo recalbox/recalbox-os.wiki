@@ -77,10 +77,6 @@ _acpsx.zip, cpzn1.zip, cpzn2.zip, cvs.zip, decocass.zip, konamigx.zip, megaplay.
 
 - Récupérez les fichiers suivants du romset 0.189 (FBA 0.2.97.44) pour fba_libretro et copiez les dans le répertoire  des roms fba_libretro, je n'ai eu besoin que de deux d'entre eux : _neogeo.zip_ et _pgm.zip_
 
-### Copie des jeux
-
-- Vérifiez dans le document [BestArcade4Recalbox](https://docs.google.com/spreadsheets/d/1F5tBguhRxpj1AQcnDWF6AVSx4av_Gm3cDQedQB7IECk/edit?usp=sharing) quel est le bon 
-
 ## Trucs supplémentaires
 
 * Si vous voulez cacher vos fichiers de BIOS dans EmulationStation, cachez les en utilisant le menu select
