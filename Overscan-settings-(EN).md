@@ -11,3 +11,8 @@ overscan_bottom=24
 ``` 
 
 The value specifies the number of pixels to skip on the edge of the screen. **Increase** this value if the image _flows off_ the edge of the screen; **decrease** it if there's a _black border_ between the edge of the screen and the image.
+
+If those settings are not applied correctly in emulators or emulationstation, try to add this:
+``` 
+overscan_scale=1
+``` 
