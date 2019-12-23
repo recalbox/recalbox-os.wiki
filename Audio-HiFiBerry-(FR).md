@@ -1,5 +1,5 @@
 # General
-Pour obtenir un signal audio de qualité sur Pi, une solution consiste à utilister un HiFiBerry DAC (Digital - Analog Converter = CNA : Convertisseur Numérique-Analogique). Ces DAC existent en plusieurs versions :  
+Pour obtenir un signal audio de qualité sur Pi, une solution consiste à utiliser un HiFiBerry DAC (Digital - Analog Converter = CNA : Convertisseur Numérique-Analogique). Ces DAC existent en plusieurs versions :  
 
 **Raspberry Pi A+, B+, 2 et 3**  
 - DAC+ Light
