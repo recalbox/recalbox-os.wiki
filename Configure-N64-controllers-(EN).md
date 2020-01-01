@@ -2,7 +2,7 @@
 By default, /usr/share/mupen64plus is read-only, so this will not work unless you enable read-write mode by using this command `mount -o remount, rw /`
 
 ## EDIT FOR RECALBOX > V4.1
-jstest does not exit anymore -> use sdl2-jstest
+jstest does not exist anymore -> use sdl2-jstest
 
 In case your button 0 quit the emulator (as the Hotkey would do) you will have to modify the following file:
 ~/configs/mupen64/mupen64plus.cfg
