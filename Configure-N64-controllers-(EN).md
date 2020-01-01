@@ -21,7 +21,8 @@ Go in [[root acces|Root-access-on-terminal-(EN)]], and use the [[jstest command|
 
  or
 
-`sdl2-jstest -t 0`
+`sdl2-jstest -l`
+
 
 In my case, I get : 
 
