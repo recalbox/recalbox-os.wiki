@@ -18,7 +18,9 @@ To configure your controler, you'll need information about it.
 Go in [[root acces|Root-access-on-terminal-(EN)]], and use the [[jstest command|Test-your-joystick-with-jstest-(EN)]] :
 
 `jstest /dev/input/js0`
+
  or
+
 `sdl2-jstest -t 0`
 
 In my case, I get : 
