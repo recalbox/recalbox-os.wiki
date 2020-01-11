@@ -2,12 +2,12 @@
 PrBoom est un portage du moteur graphique de Doom. Il peut faire fonctionner **Doom 1** et **Doom 2**.
 
 ## Jouer rapidement à DOOM I ou II
-Placez  vos jeux DOOM 1 et/ou DOOM 2 dans **/recalbox/share_int/roms/prboom/**  
+Placez  vos jeux DOOM 1 et/ou DOOM 2 dans **/recalbox/share/roms/prboom/**  
 Les jeux DOOM doivent avoir l'extension "**.wad**"  
 NE PAS EFFACER LE FICHIER "prboom.wad" qui est nécessaire à l'émulation.  
 
 ## Avoir les musiques dans DOOM
-Placez vos soundtracks dans le répertoire **/recalbox/share_int/roms/prboom/game-musics**  
+Placez vos soundtracks dans le répertoire **/recalbox/share/roms/prboom/game-musics**  
 Compléter le fichier prboom.cfg  
 >\#Music  
 >mus_bunny                 "./bunny.mp3"  
@@ -101,8 +101,11 @@ Compléter le fichier prboom.cfg
 même si les fichiers portent tous l'extension .wad, il en existe de plusieurs sortes :  
 **IWAD** : c'est un wad qui contient toutes les données et fonctionne tout seul (par exemple: doom.wad, doom2.wad, tnt.wad, plutonia.wad)  
 **PWAD** : c'est un wad 'add-on' qui aura besoin d'un IWAD pour fonctionner (par exemple: quasi tous les niveaux amateurs créés par la communauté doom)  
+
 Les wad doivent aussi être compatibles avec PrBoom.  
 Certains mods vont très loin dans la modification **(comme Brutal Doom, Doom Raider, Golden Eye,...)** mais **ne** fonctionnent **pas** avec PrBoom.  
+Chercher les infos sur le wad auquel vous désirez jouer !  
+Si un wad remplace un seul niveau, ce ne sera pas forcément le niveau 1 de l'épisode 1. Il faudra atteindre le bon niveau ou utiliser un cheat pour y accéder directement.  
 
 ## Jouer à un IWAD
 Le fichier gamelist.xml peut pointer directement sur cet IWAD.  
@@ -122,6 +125,7 @@ Le fichier gamelist.xml va pointer sur un IWAD (doom.wad ou doom2.wad selon la v
 Pour mon exemple, on aura :  
 >\<game\>  
 >    \<path\>./sewers/doom.wad\</path\>  
+>    \<desc\>Remplace E3M1.\</desc\>  
 >    \<name\>(1994) E1M10: Sewers (Xbox Doom)\</name\>  
 >\</game\>
   
@@ -140,3 +144,177 @@ en
 >#wadfile_2                 ""  
 >#wadfile_3                 ""  
 >#wadfile_4                 ""  
+
+Relancez le jeu, choisissez l'épisode 3 Inferno, le 1er level devrait être Sewers.
+
+
+## Modifier les commandes de la manette
+Jouant sur une 8bitdo NES30, aucun bouton ne me permettait de switcher d'arme, plutôt gênant...  
+L'astuce consiste par passer par la config de Retroarch [hotkey] + [B]  
+puis Touches > Bouton B (ou Y) pour affecter une action.  
+Chez moi, [B]=Next Weapon et [Y]=Run.  
+Puis Sauvegarder le remappage pour le Cœur
+
+## Les cheats  
+Il faut regarder du côté de RetroArch.  
+Faire [hotkey] + [B] et choisir le menu Cheats.  
+Puis Charger des cheats (Remplacer) et chercher le fichier Computer - Games > DOOM.cht  
+Une liste de 14 cheats se charge.  
+Il suffit d’activer ou pas le cheat puis Appliquer les changements.  
+
+Parait que les cheats ne fonctionnent pas en mode NightMare!  
+Les codes de changement de niveaux IDCLEV ## (E#M# ou MAP##) ne sont pas implémentés.  
+J’avais créé à la main le fichier DOOM_levels.cht.  
+Les mettre par SSH dans //recalbox/share_init/cheats/cht/Computer - Games  
+
+Contenu de DOOM_levels.cht :  
+>\# Doom  
+>\# http://doom.wikia.com/wiki/Doom_cheat_codes  
+>  
+>cheats = 36  
+>  
+>cheat0_desc = "E1M1: Hangar"  
+>cheat0_code = "idclev11"  
+>cheat0_enable = false  
+>  
+>cheat1_desc = "E1M2: Nuclear Plant"  
+>cheat1_code = "idclev12"  
+>cheat1_enable = false  
+>  
+>cheat2_desc = "E1M3: Toxin Refinery"  
+>cheat2_code = "idclev13"  
+>cheat2_enable = false  
+>  
+>cheat3_desc = "E1M4: Command Control"  
+>cheat3_code = "idclev14"  
+>cheat3_enable = false  
+>  
+>cheat4_desc = "E1M5: Phobos Lab"  
+>cheat4_code = "idclev15"  
+>cheat4_enable = false  
+>  
+>cheat5_desc = "E1M6: Central Processing"  
+>cheat5_code = "idclev16"  
+>cheat5_enable = false  
+>  
+>cheat6_desc = "E1M7: Computer Station"  
+>cheat6_code = "idclev17"  
+>cheat6_enable = false  
+>  
+>cheat7_desc = "E1M8: Phobos Anomaly"  
+>cheat7_code = "idclev18"  
+>cheat7_enable = false  
+>  
+>cheat8_desc = "E1M9: Military Base (secret level)"  
+>cheat8_code = "idclev19"  
+>cheat8_enable = false  
+>  
+>cheat9_desc = "E2M1: Deimos Anomaly"  
+>cheat9_code = "idclev21"  
+>cheat9_enable = false  
+>  
+>cheat10_desc = "E2M2: Containment Area"  
+>cheat10_code = "idclev22"  
+>cheat10_enable = false  
+>  
+>cheat11_desc = "E2M3: Refinery"  
+>cheat11_code = "idclev23"  
+>cheat11_enable = false  
+>  
+>cheat12_desc = "E2M4: Deimos Lab"  
+>cheat12_code = "idclev24"  
+>cheat12_enable = false  
+>  
+>cheat13_desc = "E2M5: Command Center"  
+>cheat13_code = "idclev25"  
+>cheat13_enable = false  
+>  
+>cheat14_desc = "E2M6: Halls of the Damned"  
+>cheat14_code = "idclev26"  
+>cheat14_enable = false  
+>  
+>cheat15_desc = "E2M7: Spawning Vats"  
+>cheat15_code = "idclev27"  
+>cheat15_enable = false  
+>  
+>cheat16_desc = "E2M8: Tower of Babel"  
+>cheat16_code = "idclev28"  
+>cheat16_enable = false  
+>  
+>cheat17_desc = "E2M9: Fortress of Mystery (secret level)"  
+>cheat17_code = "idclev29"  
+>cheat17_enable = false  
+>  
+>cheat18_desc = "E3M1: Hell Keep"  
+>cheat18_code = "idclev31"  
+>cheat18_enable = false  
+>  
+>cheat19_desc = "E3M2: Slough of Despair"  
+>cheat19_code = "idclev32"  
+>cheat19_enable = false  
+>  
+>cheat20_desc = "E3M3: Pandemonium"   
+>cheat20_code = "idclev33"  
+>cheat20_enable = false  
+>  
+>cheat21_desc = "E3M4: House of Pain"  
+>cheat21_code = "idclev34"  
+>cheat21_enable = false  
+>  
+>cheat22_desc = "E3M5: Unholy Cathedral"  
+>cheat22_code = "idclev35"  
+>cheat22_enable = false  
+>  
+>cheat23_desc = "E3M6: Mt. Erebus"  
+>cheat23_code = "idclev36"  
+>cheat23_enable = false  
+>  
+>cheat24_desc = "E3M7: Limbo"  
+>cheat24_code = "idclev37"  
+>cheat24_enable = false  
+>  
+>cheat25_desc = "E3M8: Dis"  
+>cheat25_code = "idclev38"  
+>cheat25_enable = false  
+>  
+>cheat26_desc = "E3M9: Warrens (secret level)"  
+>cheat26_code = "idclev39"  
+>cheat26_enable = false  
+>  
+>cheat27_desc = "E4M1: Hell Beneath"  
+>cheat27_code = "idclev41"  
+>cheat27_enable = false  
+>  
+>cheat28_desc = "E4M2: Perfect Hatred"  
+>cheat28_code = "idclev42"  
+>cheat28_enable = false  
+>  
+>cheat29_desc = "E4M3: Sever the Wicked"  
+>cheat29_code = "idclev43"  
+>cheat29_enable = false  
+>  
+>cheat30_desc = "E4M4: Unruly Evil"  
+>cheat30_code = "idclev44"  
+>cheat30_enable = false  
+>  
+>cheat31_desc = "E4M5: They Will Repent"   
+>cheat31_code = "idclev45"  
+>cheat31_enable = false  
+>  
+>cheat32_desc = "E4M6: Against Three Wickedly"  
+>cheat32_code = "idclev46"  
+>cheat32_enable = false  
+>  
+>cheat33_desc = "E4M7: And Hell Followed"  
+>cheat33_code = "idclev47"  
+>cheat33_enable = false  
+>  
+>cheat34_desc = "E4M8: Unto the Cruel"  
+>cheat34_code = "idclev48"  
+>cheat34_enable = false  
+>  
+>cheat35_desc = "E4M9: Fear (secret level)"  
+>cheat35_code = "idclev49"  
+>cheat35_enable = false  
+
+
