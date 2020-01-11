@@ -87,7 +87,8 @@ Compléter le fichier prboom.cfg
 >mus_the_da                "./the_da.mp3"  
 >mus_ultima                "./ultima.mp3"`  
   
-## Principales versions de Doom
+## Principales versions de Doom  
+Afin de dégrossir tous les noms qu'on peut entendre, un petit récapitulatif :   
 **Doom**, sorti en 1993, par Id Software, comporte 3 épisodes de 9 niveaux chacun (Knee-Deep in the Dead, The Shores of Hell et Inferno)  
 **Doom1** est la version shareware librement téléchargeable, qui n'inclut que l'EP1.  
 **Doom II : Hell on Earth**, sorti en 1994, suite de Doom, avec 30 niveaux (+2 cachés) consécutifs.  
@@ -118,7 +119,7 @@ Par exemple, on aura :
 ## Jouer à un PWAD
 Si quelqu'un a une meilleure méthode que celle qui suit...  
 Prenons un exemple : je désire jouer à SEWERS.WAD  
-Il faut créer le sous-dossier **/recalbox/share_int/roms/prboom/sewers**  
+On va créer le sous-dossier **/recalbox/share/roms/prboom/sewers**  
 A l'intérieur, on y met SEWERS.WAD et doom.wad (et non doom2.wad car SEWERS.WAD est un level pour Doom premier du nom)  
 
 Le fichier gamelist.xml va pointer sur un IWAD (doom.wad ou doom2.wad selon la version du jeu nécessaire au fonctionnement du PWAD).  
@@ -130,19 +131,19 @@ Pour mon exemple, on aura :
 >\</game\>
   
 Lancez une fois le jeu, ce sera Doom qui devrait être démarré.  
-Quittez le jeu et allez dans le dossier **/recalbox/share_int/saves/prboom/doom** qui s'est créé en lançant le jeu.  
+Quittez le jeu et allez dans le dossier **/recalbox/share/saves/prboom/doom** qui s'est créé en lançant le jeu.  
 Dans ce dossier, il y a un fichier prboom.cfg, ouvrez-le et modifiez la ligne :  
->## Files  
->#wadfile_1                 ""  
->#wadfile_2                 ""  
->#wadfile_3                 ""  
->#wadfile_4                 ""  
+>\#\# Files  
+>\#wadfile_1                 ""  
+>\#wadfile_2                 ""  
+>\#wadfile_3                 ""  
+>\#wadfile_4                 ""  
 
 en  
->## Files  
->#wadfile_1                 "SEWERS.WAD"  <-- attention à respecter les majuscules/minuscules !  
->#wadfile_2                 ""  
->#wadfile_3                 ""  
+>\#\# Files  
+>\#wadfile_1                 "SEWERS.WAD"    <-- attention à respecter les majuscules/minuscules !  
+>\#wadfile_2                 ""  
+>\#wadfile_3                 ""  
 >#wadfile_4                 ""  
 
 Relancez le jeu, choisissez l'épisode 3 Inferno, le 1er level devrait être Sewers.
@@ -318,3 +319,88 @@ Contenu de DOOM_levels.cht :
 >cheat35_enable = false  
 
 
+## Organiser tout ça
+Si vous avez beaucoup de wad, ça va vite devenir le bazar dans vos dossiers.  
+De plus, dans le dossier **/recalbox/share/saves/prboom/doom**, il n'y a qu'un seul fichier prboom.cfg !  
+Alors on fait comment pour jouer à plusieurs wad ?!?  
+
+Si ça peut vous inspirer, voici mon rangement :  
+1. Dans **/recalbox/share/roms/prboom/**, j'ai créé deux dossiers DOOM et DOOM2 qui contiendront respectivement les wad pour DOOM et DOOM2
+2. Dans **/recalbox/share/roms/prboom/DOOM/**, je crée un dossier par wad, j'y copie doom.wad (que je renomme au passage)  et le wad add-on  
+
+Par exemple :    
+> roms  
+>> prboom  
+>>> DOOM  
+>>>> 1993_doom  
+>>>>> doom_1993.wad  
+
+>>>> 1994_sewers_(e1m10)  
+>>>>> doom_1994_sewers.wad  
+>>>>> SEWERS.WAD  
+
+>>>> 2019_doomep5    
+>>>>> doom_2019_sigil.wad  
+>>>>> SIGIL_v1_21.wad  
+
+>>> DOOM2  
+>>>> 1994_doom2  
+>>>>> doom2_1994.wad  
+
+>>>> 1996_plutonia  
+>>>>> doom2_1996_plutonia.wad  <---- ici c'est plutonia.wad et non doom2.wad
+
+>>>> 2011_nuts    
+>>>>> doom2_2001_nuts.wad  
+>>>>> NUTS.WAD  
+
+
+3. Mon fichier gamelist.xml ressemble à ça :  
+
+>\<?xml version="1.0" encoding="utf-8"?\>  
+>\<gameList\> 
+ 
+>  \<folder\>  
+>    \<path\>./DOOM\</path\>  
+>    \<name\>DOOM &amp; mods\</name\>  
+>    \<image\>./media/images/Doom_folder.png\</image\>  
+>  \</folder\>  
+  
+>  \<folder\>  
+>    \<path\>./DOOM2\</path\>  
+>    \<name\>DOOM II &amp; mods\</name\>  
+>    \<image\>./media/images/Doom2_folder.png\</image\>  
+>  \</folder\>  
+
+>\<game\>  
+>    \<path\>./DOOM/1993_doom/doom_1993.wad\</path\>  
+>    \<name\>(1993) The Ultimate Doom\</name\>  
+>  \</game\>  
+
+>\<game\>  
+>    \<path\>./DOOM/1994_sewers_(e1m10)/doom_1994_sewers.wad\</path\>  
+>    \<name\>(1994) E1M10: Sewers (Xbox Doom)\</name\>  
+>  \</game\> 
+
+>\<game\>  
+>    \<path\>./DOOM/2019_doomep5/doom_2019_sigil.wad\</path\>  
+>    \<name\>(2019) Doom EP5 SIGIL\</name\>  
+>  \</game\> 
+
+>\<game\>  
+>    \<path\>./DOOM2/1994_doom2/doom2_1994.wad\</path\>  
+>    \<name\>(1994) Doom II: Hell On Earth\</name\>  
+>  \</game\> 
+
+>\<game\>  
+>    \<path\>./DOOM2/1996_plutonia/doom2_1996_plutonia.wad\</path\>  
+>    \<name\>(1996) Final Doom: The Plutonia Experiment\</name\>  
+>  \</game\> 
+
+>\<game\>  
+>    \<path\>./DOOM2/2011_nuts/doom2_2001_nuts.wad\</path\>  
+>    \<name\>(2001) Nuts\</name\>  
+>  \</game\> 
+
+Dans **/recalbox/share/saves/prboom/**, on retrouvera autant de dossier une fois les wad lancés une première fois.  
+Modifiez ensuite prboom.cfg   
