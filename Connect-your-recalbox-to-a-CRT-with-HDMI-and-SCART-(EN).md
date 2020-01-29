@@ -9,7 +9,7 @@ you'll need a HDMI-VGA converter too.
 
 # Configuration
 
-Dans le config.txt on configure comme si on avait un ecran 1920x240
+In le config.txt on configure comme si on avait un ecran 1920x240
 ```
 hdmi_cvt=1920 240 60 1 1 0 0
 hdmi_disable_edid=0xa5000080 #Enables the ignoring of EDID/display data if your display doesn't have an accurate EDID.
