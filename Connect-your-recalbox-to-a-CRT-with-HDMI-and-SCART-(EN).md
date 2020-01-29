@@ -5,7 +5,7 @@ As a first step you need to create the great cable to convert VGA to SCART see t
 
 ![](https://s3-eu-west-1.amazonaws.com/forums.recalbox.com/ac9ba3d3-29fc-4ff2-8644-aee71b62f043.png)
 
-Second step you'll need a HDMI-VGA converter too and an 5-12V external power supply to activate the autoswitch to AV mode on the TV.
+Second step you'll need a HDMI-VGA converter too.
 
 # Configuration
 
