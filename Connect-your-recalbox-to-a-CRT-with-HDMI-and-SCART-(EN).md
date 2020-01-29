@@ -29,7 +29,7 @@ system.es.videomode=CEA 6 HDMI
 #global.videomode=CEA 4 HDMI
 global.videomode=DMT 87 HDMI
 ```
-ensuite il faut dire à libretro pour chaque émulateur de n'utiliser d'une partie de la fenetre 1920x240, pour cela il faut créer un fichier de config pour chaque emu : cf https://forum.recalbox.com/topic/18927/recalbox-6-1-sur-écran-crt/9 à placer dans /share/system/configs/retroarch
+ensuite il faut dire à libretro pour chaque émulateur de n'utiliser d'une partie de la fenetre 1920x240, pour cela il faut créer un fichier de config pour chaque emu : cf https://forum.recalbox.com/topic/18927/recalbox-6-1-sur-écran-crt/9 à placer dans `/share/system/configs/retroarch`
 
 Par exemple mon megadrive.cfg
 ```
