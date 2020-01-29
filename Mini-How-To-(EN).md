@@ -15,7 +15,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Change display resolution on x86 / x86_64]]
 - [[Connect an I2C CLCD Display to your recalbox (EN)]]
 - [[Connect your recalbox to a CRT with composite|Connect-your-recalbox-to-a-CRT-with-composite-(EN)]]
-- [[Connect your recalbox to a CRT with HDMI/GPIO|Connect-your-recalbox-to-a-CRT-with-HDMI-GPIO-(EN)]]
+- [[Connect your recalbox to a CRT with HDMI/GPIO|Connect-your-recalbox-to-a-CRT-with-HDMI-and-SCART-(EN)]]
 - [[Connect your recalbox to a DVI screen|Connect-your-recalbox-to-a-DVI-screen-(EN)]]
 - [[Configure your 5" HDMI TFT screen |TFT5-Screen-HDMI-(EN)]]
 - [[Configure your cathodic screen on DPI Bus|Cathodic-Screen-DPI-Bus-(EN)]]
