@@ -18,7 +18,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Connect your recalbox to a CRT with HDMI/GPIO|Connect-your-recalbox-to-a-CRT-with-HDMI-and-SCART-(EN)]]
 - [[Connect your recalbox to a DVI screen|Connect-your-recalbox-to-a-DVI-screen-(EN)]]
 - [[Configure your 5" HDMI TFT screen |TFT5-Screen-HDMI-(EN)]]
-- [[Configure your cathodic screen on DPI Bus|Cathodic-Screen-DPI-Bus-(VGA666/PiScart/RGBPi)(EN)]]
+- [[Configure your cathodic screen on DPI Bus (VGA666/PiScart/RGBPi)|Cathodic-Screen-DPI-Bus-(EN)]]
 - [[Configure your small TFT screen on SPI Bus |TFT-Screen-SPI-Bus-(EN)]]
 - [[Configure your small TFT screen on DPI Bus|TFT-Screen-DPI-Bus-(EN)]]
 - [[A complete guide about video configuration|Video-configuration-detailled-(EN)]]
