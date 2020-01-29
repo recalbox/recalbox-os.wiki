@@ -9,7 +9,7 @@ you'll need a HDMI-VGA converter too.
 
 # Configuration
 
-In le config.txt on configure comme si on avait un ecran 1920x240
+In the `config.txt` file, we set it up like we have a 1920x240 screen.
 ```
 hdmi_cvt=1920 240 60 1 1 0 0
 hdmi_disable_edid=0xa5000080 #Enables the ignoring of EDID/display data if your display doesn't have an accurate EDID.
@@ -22,16 +22,19 @@ hdmi_group=1
 hdmi_mode=6
 hdmi_force=1
 ```
-dans le recalbox.conf on force ES à s'afficher en 480 entrelacé, ça pique un peut les yeux, sinon on utiliser les CEA 8 HDMI un 240 non entrelacé, mais il faudra un thème adapté à cette faible resolution
+in the `recalbox.conf` we force ES to be displayed in 480 interlaced, it stings a little bit the eyes, otherwise we use the CEA 8 HDMI for 240 non-interlaced, but you'll need a theme adapted to this low resolution.
+
 ```
 system.es.videomode=CEA 6 HDMI
  
 #global.videomode=CEA 4 HDMI
 global.videomode=DMT 87 HDMI
 ```
-ensuite il faut dire à libretro pour chaque émulateur de n'utiliser d'une partie de la fenetre 1920x240, pour cela il faut créer un fichier de config pour chaque emu : cf https://forum.recalbox.com/topic/18927/recalbox-6-1-sur-écran-crt/9 à placer dans `/share/system/configs/retroarch`
+then you have to tell libretro for each emulator to use part of the 1920x240 window, for that you have to create a config file for each emu: cf https://forum.recalbox.com/topic/18927/recalbox-6-1-on-screen-crt/9 to place in `/share/system/configs/retroarch`
 
-Par exemple mon megadrive.cfg
+
+
+For example my `megadrive.cfg` file
 ```
 aspect_ratio_index = "23"
 custom_viewport_width = "1792"
@@ -39,6 +42,6 @@ custom_viewport_height = "224"
 custom_viewport_x = "104"
 custom_viewport_y = "16"
 ```
-il faut adapter les 4 dernière ligne en fonction de la géométrie de l'ecran. Il est possible de trouver les valeurs en reglant depuis le menu de retroarch
+the last 4 lines must be adapted according to the geometry of your screen. It is possible to find the values by adjusting from the retroarch menu.
 
 next is coming soon :)
