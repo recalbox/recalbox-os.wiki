@@ -16,7 +16,6 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 
 ### Audio
 - [[Audio HiFiBerry|Audio-HiFiBerry-(FR)]]
-- [[Sortie audio analogique sur Pi Zero|Sortie audio analogique sur Pi Zero (FR)]]
 
 ### Video
 - [[Guide complet sur la configuration video|Guide-complet-sur-la-configuration-video-(FR)]]
@@ -30,7 +29,6 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[Configurez votre petit écran TFT sur le bus SPI|Configurez votre petit écran TFT sur le bus SPI (FR)]]
 - [[Configurez votre petit écran TFT sur le bus DPI|Configurez votre petit écran TFT sur le bus DPI (FR)]]
 - [[Codeur rotatif via GPIO (Contrôle du volume numérique)|Codeur rotatif via GPIO (Contrôle du volume numérique) (FR)]]
-- [[Utilitaire et utilisation du programme fbcp (frame buffer copy)|Utilitaire et utilisation du programme fbcp (frame buffer copy) (FR)]]
 - [[Réglage de la taille de l'image en utilisant l'overscan|Overscan-settings-(FR)]]
 
 ### KODI
@@ -43,7 +41,6 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
   - [[Comment remapper son contrôleur sous FBA | Remapping controller FBA]]
 - GPIO
   - [[Brancher un Monnayeur Comparatif sur un Raspberry Pi (toutes versions) | Brancher un Monnayeur Comparatif sur un Raspberry Pi (toutes versions) (FR)]]
-  - [[Jouez avec votre manette originale en utilisant DB9 | DB9-controllers-(FR)]]
   - [[Les contrôleurs GPIO | GPIO-controllers-(FR)]]
   - [[Touches du clavier via GPIO | Touches-du-clavier-via-GPIO-(FR)]]
   - [[Jouez avec votre manette originale en utilisant Gamecon | Contrôleur-Gamecon-(FR)]]
@@ -52,8 +49,6 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
   - [[Configurez des contrôleurs sous N64 | Configuration-controleurs-n64-(FR)]]
 - Encodeurs USB
   - [[Configurez des contrôleurs Xin-mo | Xin-mo-(FR)]]
-  - [[Configuration des contrôleurs Juyao | Juyao- (EN)]]
-  - [[Recalbox pour votre encodeur de clavier USB | clavier-encoder-configuration- (EN)]]
 - Manettes
   - [[Connecter Nintendo Joycon | Connecter-Nintendo-joycon-(FR)]]   
   - [[Connecter Manette IPEGA | Connecter-manette-ipega-(FR)]]
@@ -62,7 +57,6 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
   - [[Utilisation de votre périphérique XArcade | XArcade-configuration- (EN)]]
 - Divers
   - [[Manettes PS4 blacklist audio|PS4-controllers-blacklist-audio-(FR)]]
-  - [[Jouez en utilisant une PSP avec la manette de jeu FuSa | Jouez en utilisant une PSP avec la manette de jeu FuSa]]
 
 
 ### Emulateurs
@@ -79,7 +73,6 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 ### Jeux
 - Généralité
   - [[Ajoutez des bios | Ajoutez des bios (FR)]]
-  - [[Romulus - Guide pour trier et mettre à jour ses roms]]
   - [[Configuration des shaders | Shaders-configuration-(FR)]]
   - [[Configuration des shaders (old 3.2.11) | Configuration shaders]]
   - [[Les codes et tags (US, J, ! etc)  dans les noms de roms | Les codes et tags dans les noms de roms]]
@@ -89,7 +82,6 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
   - [[Dolphin Mettre les jeux Wii/GameCube multi-langues en français | Mettre-les-jeux-wii-gamecube-multilangues-en-français-(FR)]] 
 - Dreamcast
   - [[Dreamcast : Accéder au menu des cartes mémoires (FR)]]
-  - [[Dreamcast : Convertir le format GDI en CDI (FR)]]
   - [[Dreamcast : Multidisc (FR)]]
 - Moonlight
   - [[Configuration de Moonlight (3.3.X) | Configuration-moonlight-(FR)]]
@@ -108,9 +100,7 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
   - [[Utiliser vos sauvegarde .mcr (ePsxe) dans retroarch PSX | Utiliser-vos-sauvegarde-mcr-(ePsxe)-dans-retroarch-PSX-(srm)-(FR)]]
   - [[PSX : Activation de la carte mémoire 2 (FR)]]
   - [Playstation](/recalbox/recalbox-os/wiki/Playstation-(FR))  
-  - [[PSX - Guide Définitif]]
 - Ports
-  - [[Cave Story - Installation]]
   - [[Jouer à Doom en utilisant PRBOOM|PRBOOM-(FR)]]
 
 ### Netplay
@@ -123,12 +113,10 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[Attendre le réseau avant le démarrage de Kodi|Attendre le réseau avant le démarrage de Kodi (FR)]]
 - [[Blacklist wifi intégré du RPI 3|blacklist-wifi-rpi3-(FR)]]
 - [[Connaitre l'IP sur son réseau | Know-IP-reseau (FR)]]
-- [[Interactions d'émulateur via un mappage GPIO (FR)]]
 - [[Debugger WIFI | debug-wifi (FR)]]X
 - [[Paramètres IP Manuel | Paramètres IP manuels (FR)]]
 - [[Wifi country code|Wifi country code (EN)]]
 - [[Windows 10 - impossible d'accéder à Recalbox depuis le partage réseau|Windows-10---impossible-d'accéder-à-Recalbox-depuis-le-partage-réseau]]
-- [[Chargez vos roms depuis un dossier partagé du réseau (FR)]]
 - [[Montez le dossier share de recalbox à distance sur votre linux |Montez-le-dossier-share-de-recalbox-à-distance-sur-votre-linux-(FR)]]
 - [[[4.1.0] Partager un disque dur externe sur le réseau|Partager-un-disque-dur-externe-sur-le-réseau-(4.1)-(FR)]]
 - [[Stockez vos Roms sur un NAS ou un partage réseau Samba | Charger-ses-rom-depuis-un-partage-réseau-Samba-(par-exemple-un-NAS)-(FR)]]
@@ -147,8 +135,6 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[Ajoutez votre propre script de démarrage | Ajouter-votre-propre-script-au-demarrage (FR)]]
 - [[Clonez votre carte SD | Clonez votre carte SD (FR)]]
 - [[Editer le fichier config.txt | Editer le fichier config.txt (FR)]]
-- [[Modifier Recalbox en éditant le dossier système|Customizer-le-dossier-systeme-(FR)]]
-- [[Montage automatique de l'USB à la place de la partition share | Auto-montage-de-usb-en-place-du-part-partitionnement (FR)]]
 - [[Passer en une partition en écriture | partition-en-ecriture (FR)]]
 - [[Passer l'écran de démarrage noobs | Passer l'écran de démarrage noobs (FR)]]
 - [[Sauvegardez vos données de scrape | Sauvegardez vos données de scrape (FR)]]
@@ -164,7 +150,6 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - Logfiles
 - [[Recalbox.log | Dépannage-recalbox.log- (FR)]]
 - [[Recalbox Support|Recalbox-support- (FR)]]
-- [[Récupérer les informations sur les manettes|Récupérer-les-informations-sur-les-manettes(FR)]]
 
 ### Autres
 - [[Ajouter un bouton on/off a votre recalbox|Ajouter-un-bouton-on-off-a-votre-recalbox-(FR)]]
@@ -175,7 +160,6 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[Dépanner un crash de sa clé usb | corruption-usb-(FR)]]
 - [[Mausberry-Switch-Power-On-off | Mausberry-Switch-Power-On-off-(FR)]]
 - [[Monter la partition share au format ext4 sur un mac | Mount-ext4-share-partition-on-mac-(FR)]]
-- [[Scraper les artworks avec Fullscrape|Scraper-les-artworks-avec-Fullscrape-(FR)]]
 
 ### Obsolète
 - [[Migration des données scrap v3.0.0 vers 4.0.0| deplacer-scrap data-3.0.0-vers-4.0.0-(FR)]]
