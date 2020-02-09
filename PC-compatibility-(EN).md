@@ -8,6 +8,7 @@ If you had any problem or any comment, put it in the notes section too.
 # PC Model
 | Name                  | Status             | Recalbox version | Notes                                        | 
 | :-------------------- | :----------------: | :--------------: | :------------------------------------------: |
+| ASUS FX505DT | :x: | 6.1.1 | Kernel Panic on Boot |
 | HP Slim Desktop 270-P026 i3-7100T | :white_check_mark: | 18.07.13  | 100% Compatible         |
 | Dell Optiplex 390 i5-2400 3.10GHz | :white_check_mark: | 6.0 DragonBlaze   | 100% Compatible         |
 | Dell Optiplex 990 i3 2100         | :white_check_mark: | 13.07.18  | 100% Compatible         |
