@@ -1,3 +1,8 @@
+# The project has been moved to gitlab.
+This is the most updated repository: https://gitlab.com/recalbox/recalbox
+The following document refers to github repositories, which are not kept up-to-date.
+
+
 # Introduction
 You want to contribute to Recalbox ?
 
