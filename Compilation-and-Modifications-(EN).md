@@ -1,3 +1,7 @@
+This page is outdated. Recalbox is now moved onto gitlab: https://gitlab.com/recalbox/recalbox/-/wikis/compile-with-docker
+
+--
+
 So here we are. You want to compile the recalboxOS. Maybe you even want to add you own components to the OS.
 Be sure you understand the different projects composing the recalboxOS : [[recalboxOS detailed|recalboxOS-detailed-(EN)]]
 
