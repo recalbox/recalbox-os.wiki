@@ -1,3 +1,5 @@
+## Outdated content
+
 This page is outdated. Recalbox is now moved onto gitlab: https://gitlab.com/recalbox/recalbox/-/wikis/compile-with-docker
 
 --
