@@ -245,6 +245,12 @@ But beware of counterfeits!
 | VIVANCO USB Bluetooth Dongle v4.0 (30447) | :white_check_mark: | |  |
 
 
+### Wifi mini-PCIe card 
+| Device | Status | Chipset | Last tested version | Shop
+| :--------------: | :--------------: | :--------------: | :--------------: | :--------------: |
+| Atheros/AzureWave AR5B22 WiFi+BT4.0 Combo | :x: | AR9462 | 6.1.1_x64, 6.1.1_x86 | Bluetooth works fine, WiFi doesn’t work 
+
+
 ### Wifi Dongle
 | Device | Status | Chipset | Last tested version | Shop
 | :--------------: | :--------------: | :--------------: | :--------------: | :--------------: |
