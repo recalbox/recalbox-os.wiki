@@ -1,8 +1,8 @@
-###Connect Nintendo Joycon with Recalbox
+### Connect Nintendo Joycon with Recalbox
 
 Attention this technique takes load every joycon as two independent levers, no possibility of gathering joycon in a single lever.
 
-- Remove the joycons of the nintendo Switch, then press the small black button place between buttons L and R.
+- Remove the joycons of the Nintendo Switch, then press the small black button placed between buttons L and R.
 
 This operation will be to renew when the lever goes out.
 
@@ -20,19 +20,19 @@ Via putty online of order, seize this order by validating by enter.
 
 Note the PIMP address of your lever ! !
 
-- Then seize the following commands(orders) one after the other:
+- Then type the following commands one after the other:
 
 ```
-Agent one
-Default-agent
-Power one
-Scan one
+agent on
+default-agent
+power on
+scan on
 ```
-- Wait that bluetoothctl post(show) your device, then bang(type) these commands(orders):
+- Wait until bluetoothctl shows your device, then type these commands:
 ```
-Peer AA:88:EB:D2:59:34
-AA:88:EB:D2:59:34 connect
-Trust AA:88:EB:D2:59:34
+pair AA:88:EB:D2:59:34
+connect AA:88:EB:D2:59:34
+trust AA:88:EB:D2:59:34
 ```
-- If these commands(orders) return ``` successfull ```, then your joycon is connected to your recalbox.
+- If these commands(orders) return ``` successful ```, then your joycon is connected to your recalbox.
 Meeting(Appointment) in the option of levers to configure touches.
