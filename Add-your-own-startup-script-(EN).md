@@ -30,5 +30,5 @@ The start method of a script will be executed at startup and the stop method at 
   
 * Once your script is ready, save and close it with `STRG + X`.
 * Make it executable with the command `chmod +x S99MyScript.py` (Or whatever you called your script).
-* Now you can restart ***recalbox*** or start the script on your own with `/etc/init.d/S99MyScript start`
+* Now you can restart ***recalbox*** or start the script on your own with `/etc/init.d/S99MyScript.py start`
 * You are ready :)
