@@ -25,4 +25,4 @@
 
 8Bitdo controllers must be unpaired before pairing again. If you have a pairing issue, try "Bluetooth reset" method, or if it doesn't work try the "Factory reset" method.
 
-You can find many manuels and drivers here: http://support.8bitdo.com/
+You can find many manuals and drivers here: http://support.8bitdo.com/
