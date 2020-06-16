@@ -1,3 +1,9 @@
+**Bonjour à tous le contenu du wiki a été déplacé à cette adresse https://recalbox.gitbook.io/documentation/   **
+**Celui du github n'est plus maintenant et est considéré comme obsolète. **
+
+**Rendez vous sur : https://recalbox.gitbook.io/documentation/**
+
+
 Voici la liste de mini tutoriels.
 Ces contenus n'apparaissent pas dans le [manuel](https://github.com/recalbox/recalbox-os/wiki/Notice-%28FR%29), car ils ne seront pas utilisés par la plupart d'entre nous.
 
