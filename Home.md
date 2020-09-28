@@ -1,1 +1,1 @@
-Welcome to the recalbox-os wiki!
+Recalbox documentation moved to https://recalbox.gitbook.io/documentation/
