@@ -1,2 +1,0 @@
-La documentation de Recalbox a été migrée sous Gitbook.
-Le contenu de cette page se trouve à cette adresse : https://app.gitbook.com/@recalbox/s/documentation/v/francais/emulateurs/ordinosaures/thomson-t08
